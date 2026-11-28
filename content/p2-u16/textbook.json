@@ -1,0 +1,214 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 16 exercises, page 111, Q1",
+  "q": "1. Opposite each of the following statements, place a tick (✓) if it is true and a cross ( X ) if it is false.",
+  "parts": [
+   {
+    "q": "i. Melting of wax is a chemical change. ( )"
+   },
+   {
+    "q": "ii. A chemical change occurs in a fire place burning firewood. ( )"
+   },
+   {
+    "q": "iii. Evaporation of Eau de cologne is a physical change. ( )"
+   },
+   {
+    "q": "iv. Rusting of iron is not a chemical change. ( )"
+   },
+   {
+    "q": "v. A chemical change occurs when a salt solution is made by dissolving crystals of salt in water. ( )"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 16 exercises, page 111, Q2",
+  "q": "2. Identify each of the following reactions as combination, decomposition, single displacement and double displacement.",
+  "parts": [
+   {
+    "q": "i. 4Na + O₂ → 2Na₂O"
+   },
+   {
+    "q": "ii. 2Ag₂CO₃ → 4Ag + 2CO₂ + O₂"
+   },
+   {
+    "q": "iii. Zn + H₂SO₄ → ZnSO₄ + H₂"
+   },
+   {
+    "q": "iv. NaCl + AgNO₃ → AgCl + NaNO₃"
+   },
+   {
+    "q": "v. 2Na + 2H₂O → 2NaOH + H₂"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 16 exercises, page 111, Q3",
+  "q": "3. Write balanced chemical equations for the following reactions.",
+  "parts": [
+   {
+    "q": "i. Sodium and hydrochloric acid react to produce sodium chloride and hydrogen."
+   },
+   {
+    "q": "ii. Lead nitrate and dilute sulphuric acid react forming lead sulphate and nitric acid."
+   },
+   {
+    "q": "iii. Calcium reacts with water giving calcium hydroxide and hydrogen gas."
+   },
+   {
+    "q": "iv. Aluminum and dilute hydrochloric acid react giving aluminum chloride and hydrogen."
+   },
+   {
+    "q": "v. Sodium carbonate reacts with dilute hydrochloric acid forming sodium chloride, water and carbon dioxide."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 16 exercises, page 112, Q4",
+  "q": "4. Answer the following questions that are based on the metals given below.\nCa, Mg, Cu, Zn, Al, Fe",
+  "parts": [
+   {
+    "q": "i. What is the metal that reacts fastest with water?"
+   },
+   {
+    "q": "ii. What is the metal that does not react with dilute hydrochloric acid?"
+   },
+   {
+    "q": "iii. Which metal effervesces fastest with dilute hydrochloric acid?"
+   },
+   {
+    "q": "iv. What is the metal that tarnishes fastest when exposed to air?"
+   },
+   {
+    "q": "v. What are the metals that would not react if put into a copper sulphate solution?"
+   },
+   {
+    "q": "vi. What are the metals that burn easily with a flame forming the oxide?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 16 exercises, page 112, Q5",
+  "q": "5. Explain the followings scientifically.",
+  "parts": [
+   {
+    "q": "i. Metals like sodium and potassium are stored in kerosene or liquid paraffin."
+   },
+   {
+    "q": "ii. Copper metal has been in use from ancient times."
+   },
+   {
+    "q": "iii. Special methods are not essential to prevent tarnishing of objects made of aluminum."
+   },
+   {
+    "q": "iv. Metals like sodium and potassium have the shortest history of usage."
+   },
+   {
+    "q": "v. When zinc is added to a copper sulphate solution copper is precipitated. But when copper is added to zinc sulphate solution zinc is not precipitated."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb6",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 16 exercises, page 112, Q6",
+  "q": "6. Describe the meaning of the following.\nElectrolysis, Reduction, Corrosion of metals, Tarnishing of metals, Extraction of metals",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb7",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 16 exercises, page 112, Q7",
+  "q": "7. Answer the following questions on extraction of iron.",
+  "parts": [
+   {
+    "q": "i. Write separately the raw materials, main product and by products."
+   },
+   {
+    "q": "ii. What are the two methods by which carbon is obtained to produce carbon monoxide that reduces haematite?"
+   },
+   {
+    "q": "iii. How the temperature in the blast furnace rises to 1700 °C though the gas admitted to it is heated to about 650 °C?"
+   },
+   {
+    "q": "iv. Iron is formed from hematite by the following reaction. Fe₂O₃ + 3CO → 2Fe + 3CO₂. If the mass of haematite reduced is 100 kg, calculate, a. the mass of iron produced; b. the mass of carbon monoxide used up; and c. the mass of carbon dioxide released to the atmosphere."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb8",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 16 exercises, page 113, Q8",
+  "q": "8. Some instances which use gases are given below. Write the gas used in each of these instances.",
+  "parts": [
+   {
+    "q": "i. Formation of carbonic acid ( )"
+   },
+   {
+    "q": "ii. Facilitating respiration of critically ill patients ( )"
+   },
+   {
+    "q": "iii. Making dry ice ( )"
+   },
+   {
+    "q": "iv. Using as raw materials to produce ammonia ( )"
+   },
+   {
+    "q": "v. Making margarine from vegetable oils ( )"
+   },
+   {
+    "q": "vi. Aiding respiration during diving ( )"
+   },
+   {
+    "q": "vii. Supporting combustion of firewood ( )"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb9",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 16 exercises, page 113, Q9",
+  "q": "9. The figure illustrates a part of a set of apparatus assembled to collect a certain gas.\n[Figure as printed: a conical flask closed with a cork; a thistle funnel and a bent delivery tube pass through the cork, and the delivery tube reaches down near the bottom of the flask; X points to the top, above the thistle funnel, and Y points to the solid at the bottom of the flask.]",
+  "parts": [
+   {
+    "q": "i. There is a fault in this set of apparatus. What is it?"
+   },
+   {
+    "q": "ii. Write two ways of setting this apparatus overcoming the fault."
+   },
+   {
+    "q": "iii. Suggest another method to collect the gas without changing the arrangement of equipment."
+   },
+   {
+    "q": "iv. Adding a rubber tube, a gas jar and a trough of water, draw the figure of a complete set of apparatus that can be used to collect hydrogen gas."
+   },
+   {
+    "q": "v. Name a substance each for X and Y that can be used to prepare hydrogen."
+   },
+   {
+    "q": "vi. What gas could be expected to form if X is egg shells and Y is a solution of vinegar?"
+   },
+   {
+    "q": "vii. A sample of the gas in part (vi) is collected in a test tube. Write how it could be identified."
+   }
+  ],
+  "answer": null
+ }
+]

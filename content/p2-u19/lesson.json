@@ -1,0 +1,695 @@
+{
+ "id": "p2-u19",
+ "book": 2,
+ "unit": 19,
+ "title": "Current electricity",
+ "subject": "Physics",
+ "pages": "Textbook pages 140 to 168",
+ "short": {
+  "intro": "Electricity has two forms: static and current. Current flows only when there is a potential difference, and resistors control how much flows.",
+  "branches": [
+   {
+    "id": "static",
+    "label": "Static electricity",
+    "color": "#7a5af8",
+    "points": [
+     "Charges on the surfaces of insulators; they do not flow",
+     "Rubbing moves electrons from one object to the other",
+     "Loses electrons: + charged; gains electrons: - charged",
+     "Only electrons can be removed from an atom easily",
+     "Charged PVC rod lights a neon bulb (Activity 19.1)"
+    ]
+   },
+   {
+    "id": "current",
+    "label": "Electric current",
+    "color": "#e2365b",
+    "points": [
+     "A current of electric charges through a conductor",
+     "Metals conduct because of free electrons",
+     "Electrons flow - to + through the conductor",
+     "Conventional current flows + to -",
+     "Unit: Ampere (A); measured with an ammeter"
+    ]
+   },
+   {
+    "id": "pd",
+    "label": "Potential difference",
+    "color": "#2f6fd6",
+    "points": [
+     "Electric pressure difference, like water tank height",
+     "Unit: Volt (V); also called voltage",
+     "Measured with a voltmeter across two points",
+     "No potential difference means no current",
+     "EMF = terminal p.d. when no current is drawn"
+    ]
+   },
+   {
+    "id": "ohm",
+    "label": "Ohm's law",
+    "color": "#0f8a8c",
+    "points": [
+     "At constant temperature, I ∝ V",
+     "V/I = constant = resistance R",
+     "V = IR; unit of R: Ohm (Ω)",
+     "1 Ω: 1 A flows for 1 V",
+     "V against I: straight line through the origin",
+     "Measured with an Ohm meter"
+    ]
+   },
+   {
+    "id": "factors",
+    "label": "Resistance factors",
+    "color": "#d98a1c",
+    "points": [
+     "Longer wire: resistance increases",
+     "Larger cross-sectional area: resistance decreases",
+     "Material matters: resistivity",
+     "Same length and area, different metal: different current"
+    ]
+   },
+   {
+    "id": "resistors",
+    "label": "Resistors",
+    "color": "#1f9d55",
+    "points": [
+     "Increase resistance to decrease current",
+     "Fixed: carbon film or nichrome winding",
+     "Variable: rheostat, pre adjustment, volume control",
+     "LDR (cadmium sulfide): dark = high resistance",
+     "More resistance: dimmer bulb"
+    ]
+   },
+   {
+    "id": "code",
+    "label": "Colour code",
+    "color": "#f2a516",
+    "points": [
+     "Band 1 and 2: first and second digit",
+     "Band 3: power of ten (gold -1, silver -2)",
+     "Band 4: tolerance interval",
+     "Brown 1%, red 2%, gold 5%, silver 10%, none 20%",
+     "Brown black red silver = 1000 Ω ± 10%"
+    ]
+   },
+   {
+    "id": "combo",
+    "label": "Combinations",
+    "color": "#ff7a1a",
+    "points": [
+     "Series: same current through each resistor",
+     "Series: R = R₁ + R₂ + R₃",
+     "Parallel: total current divides, I = I₁ + I₂ + I₃",
+     "Parallel: 1/R = 1/R₁ + 1/R₂ + 1/R₃",
+     "Equivalent resistance: one resistor that replaces all"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Electrostatic charges",
+    "Charges found stationary on an object"
+   ],
+   [
+    "Electric current",
+    "A current of electric charges flowing through a conductor"
+   ],
+   [
+    "Free electrons",
+    "Detached outer shell electrons moving randomly between metal atoms"
+   ],
+   [
+    "Conductors",
+    "Materials that let a current of electrons pass easily"
+   ],
+   [
+    "Potential difference",
+    "The electric pressure difference between two points; unit Volt"
+   ],
+   [
+    "Electromotive force",
+    "Potential difference across a cell's terminals when no current is drawn"
+   ],
+   [
+    "Resistance",
+    "The property that obstructs the flow of current; V/I"
+   ],
+   [
+    "Tolerance interval",
+    "The range the resistor value can vary, shown by the fourth band"
+   ],
+   [
+    "Equivalent resistance",
+    "A single resistance equal to the total resistance of a system of resistors"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Ohm's law",
+    "reagent": "V = IR",
+    "result": "V in V, I in A, R in Ω",
+    "from": "#0f8a8c",
+    "to": "#0f8a8c"
+   },
+   {
+    "name": "Resistance",
+    "reagent": "R = V / I",
+    "result": "Ω (Ohm)",
+    "from": "#2f6fd6",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Current",
+    "reagent": "I = V / R",
+    "result": "A (Ampere)",
+    "from": "#e2365b",
+    "to": "#e2365b"
+   },
+   {
+    "name": "Series combination",
+    "reagent": "R = R₁ + R₂ + R₃",
+    "result": "same current through each",
+    "from": "#ff7a1a",
+    "to": "#ff7a1a"
+   },
+   {
+    "name": "Parallel combination",
+    "reagent": "1/R = 1/R₁ + 1/R₂ + 1/R₃",
+    "result": "I = I₁ + I₂ + I₃",
+    "from": "#7a5af8",
+    "to": "#7a5af8"
+   },
+   {
+    "name": "Colour code value",
+    "reagent": "(1st digit, 2nd digit) × 10^(3rd band)",
+    "result": "Ω; 4th band gives tolerance",
+    "from": "#f2a516",
+    "to": "#f2a516"
+   },
+   {
+    "name": "Tolerance range",
+    "reagent": "value ± (value × tolerance / 100)",
+    "result": "e.g. 1000 Ω ± 10% = 900 Ω to 1100 Ω",
+    "from": "#1f9d55",
+    "to": "#1f9d55"
+   }
+  ],
+  "testsTitle": "Key formulas",
+  "testsKind": "formula"
+ },
+ "flashcards": [
+  [
+   "What are the two basic forms of electricity?",
+   "Static electricity and current electricity"
+  ],
+  [
+   "What is static electricity?",
+   "Charges deposited on the surfaces of insulators that do not flow"
+  ],
+  [
+   "Why does a rubbed straw attract bits of paper?",
+   "Static electric charges are generated on it by rubbing"
+  ],
+  [
+   "Which particle can be removed from an atom easily?",
+   "The electron"
+  ],
+  [
+   "Charge of a proton, electron and neutron",
+   "Proton positive, electron negative, neutron no charge (neutral)"
+  ],
+  [
+   "An object loses electrons when rubbed. Its charge?",
+   "Positive (+)"
+  ],
+  [
+   "An object receives electrons from the cloth. Its charge?",
+   "Negative (-)"
+  ],
+  [
+   "What are electrostatic charges?",
+   "Charges found stationary on an object"
+  ],
+  [
+   "What happens when electrostatic charges begin to move?",
+   "They give rise to an electric current"
+  ],
+  [
+   "Why does the neon bulb light up in Activity 19.1?",
+   "The stored static charges flow through the bulb to the earth"
+  ],
+  [
+   "Define electric current",
+   "A current of electric charges flowing through a conductor"
+  ],
+  [
+   "What are conductors?",
+   "Materials that allow a current of electrons to pass easily through them"
+  ],
+  [
+   "What are free electrons?",
+   "Electrons detached from the outer shell of metal atoms, in random motion between the atoms"
+  ],
+  [
+   "Why does electricity flow easily through metals?",
+   "Because of the free electrons"
+  ],
+  [
+   "Direction of electron flow through the conductor",
+   "From the negative terminal to the positive terminal"
+  ],
+  [
+   "Direction of the conventional current",
+   "From the positive terminal to the negative terminal"
+  ],
+  [
+   "SI unit of electric current",
+   "Ampere (A)"
+  ],
+  [
+   "Instrument used to measure current",
+   "Ammeter (a digital multimeter can also be used)"
+  ],
+  [
+   "How is an ammeter connected?",
+   "So that the entire current through the conductor passes through it"
+  ],
+  [
+   "What is potential difference?",
+   "The electric pressure difference that pushes electrons through a conductor"
+  ],
+  [
+   "Unit of potential difference",
+   "Volt (V)"
+  ],
+  [
+   "Another name for potential difference",
+   "Voltage"
+  ],
+  [
+   "How is a voltmeter connected?",
+   "Across the two points (its terminals to the two points)"
+  ],
+  [
+   "Define electromotive force (EMF)",
+   "The force by which the negative terminal of a source releases electrons to the external circuit"
+  ],
+  [
+   "EMF of a cell equals...",
+   "The potential difference between its terminals when no current is drawn"
+  ],
+  [
+   "Why is the terminal p.d. less than the EMF when current flows?",
+   "The cell has resistance, so some p.d. arises across the cell itself"
+  ],
+  [
+   "Activity 19.2: bulb with both positive terminals at it. Does it light?",
+   "No. There is no potential difference, so no current"
+  ],
+  [
+   "What is needed for a current to flow through a conductor?",
+   "A potential difference across it"
+  ],
+  [
+   "State Ohm's law",
+   "At constant temperature, the current through a conductor is directly proportional to the p.d. across it"
+  ],
+  [
+   "Who discovered Ohm's law?",
+   "The German scientist George Simon Ohm"
+  ],
+  [
+   "What is V/I for a conductor called?",
+   "Its electrical resistance"
+  ],
+  [
+   "Unit of resistance",
+   "Ohm (Ω)"
+  ],
+  [
+   "Define 1 Ω",
+   "The resistance when 1 A flows for a p.d. of 1 V"
+  ],
+  [
+   "Instrument used to measure resistance",
+   "Ohm meter"
+  ],
+  [
+   "Why switch off quickly in Activity 19.3?",
+   "To stop the nichrome coil's temperature rising; it must stay constant"
+  ],
+  [
+   "What does the rheostat do in Activity 19.3?",
+   "Varies the current and the p.d. across the nichrome coil"
+  ],
+  [
+   "Shape of the V against I graph",
+   "A straight line through the origin"
+  ],
+  [
+   "1.5 A through a 6 Ω bulb. Voltage?",
+   "V = IR = 1.5 × 6 = 9 V"
+  ],
+  [
+   "12 V gives 0.5 A in a bulb. Resistance?",
+   "R = V/I = 12/0.5 = 24 Ω"
+  ],
+  [
+   "Three factors affecting resistance",
+   "Cross-sectional area, length and material of the conductor"
+  ],
+  [
+   "Effect of a larger cross-sectional area",
+   "Resistance decreases"
+  ],
+  [
+   "Effect of a longer wire",
+   "Resistance increases"
+  ],
+  [
+   "The material factor in resistance is called...",
+   "Resistivity"
+  ],
+  [
+   "What happens to a bulb's brightness as the resistor value increases?",
+   "It decreases (less current)"
+  ],
+  [
+   "Three types of resistors",
+   "Fixed value, variable and light dependent resistors"
+  ],
+  [
+   "How are fixed value resistors made?",
+   "Thin carbon films on insulators, or winding a high resistance material like nichrome"
+  ],
+  [
+   "Three kinds of variable resistors",
+   "Pre adjustment resistors, rheostats and volume control resistors"
+  ],
+  [
+   "Uses of variable resistors",
+   "Volume of radios, adjusting electronic circuits, varying currents in lab experiments"
+  ],
+  [
+   "LDR is made using...",
+   "Chemicals such as cadmium sulfide"
+  ],
+  [
+   "LDR resistance in the dark",
+   "High"
+  ],
+  [
+   "What do the first two colour bands show?",
+   "The first and second digits of the value"
+  ],
+  [
+   "What does the third colour band show?",
+   "The power of ten (index of the tenth power)"
+  ],
+  [
+   "Index for gold and silver as third band",
+   "Gold -1, silver -2"
+  ],
+  [
+   "Tolerance of gold, silver and no fourth band",
+   "± 5%, ± 10%, ± 20%"
+  ],
+  [
+   "Brown, black, red, silver resistor",
+   "1000 Ω, ± 10%, 900 Ω to 1100 Ω"
+  ],
+  [
+   "Series combination: what is the same in each resistor?",
+   "The current"
+  ],
+  [
+   "Equivalent resistance of 10 Ω and 2 Ω in series",
+   "12 Ω"
+  ],
+  [
+   "Equivalent resistance of 12 Ω and 6 Ω in parallel",
+   "4 Ω"
+  ],
+  [
+   "Define equivalent resistance",
+   "A single resistance equal to the total resistance of a system of resistors"
+  ],
+  [
+   "Why can a bird sit safely on a power line?",
+   "The two points it touches have the same voltage"
+  ]
+ ],
+ "game": {
+  "name": "Circuit Sort Surge",
+  "bins": [
+   {
+    "id": "stat",
+    "label": "Static electricity",
+    "color": "#7a5af8"
+   },
+   {
+    "id": "cur",
+    "label": "Current and p.d.",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "ohm",
+    "label": "Ohm's law and resistance",
+    "color": "#0f8a8c"
+   },
+   {
+    "id": "res",
+    "label": "Types of resistors",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "code",
+    "label": "Colour code",
+    "color": "#f2a516"
+   },
+   {
+    "id": "comb",
+    "label": "Series and parallel",
+    "color": "#ff7a1a"
+   }
+  ],
+  "items": [
+   [
+    "Charges on insulator surfaces",
+    "stat"
+   ],
+   [
+    "Straw rubbed with cotton cloth",
+    "stat"
+   ],
+   [
+    "Comb rubbed on hair",
+    "stat"
+   ],
+   [
+    "Rigifoam pieces attracted",
+    "stat"
+   ],
+   [
+    "Object loses electrons: + charged",
+    "stat"
+   ],
+   [
+    "Object gains electrons: - charged",
+    "stat"
+   ],
+   [
+    "Stationary charges on an object",
+    "stat"
+   ],
+   [
+    "PVC rod rubbed with polythene",
+    "stat"
+   ],
+   [
+    "Neon bulb lights up",
+    "stat"
+   ],
+   [
+    "Free electrons",
+    "cur"
+   ],
+   [
+    "Electrons flow - to +",
+    "cur"
+   ],
+   [
+    "Conventional current + to -",
+    "cur"
+   ],
+   [
+    "Ampere (A)",
+    "cur"
+   ],
+   [
+    "Ammeter",
+    "cur"
+   ],
+   [
+    "Volt (V)",
+    "cur"
+   ],
+   [
+    "Voltmeter across two points",
+    "cur"
+   ],
+   [
+    "Electromotive force",
+    "cur"
+   ],
+   [
+    "Electric pressure difference",
+    "cur"
+   ],
+   [
+    "Water tank analogy",
+    "cur"
+   ],
+   [
+    "George Simon Ohm",
+    "ohm"
+   ],
+   [
+    "V = IR",
+    "ohm"
+   ],
+   [
+    "I ∝ V at constant temperature",
+    "ohm"
+   ],
+   [
+    "Ohm (Ω)",
+    "ohm"
+   ],
+   [
+    "Ohm meter",
+    "ohm"
+   ],
+   [
+    "Straight line V against I",
+    "ohm"
+   ],
+   [
+    "Longer wire, more resistance",
+    "ohm"
+   ],
+   [
+    "Thicker wire, less resistance",
+    "ohm"
+   ],
+   [
+    "Resistivity",
+    "ohm"
+   ],
+   [
+    "Nichrome coil kept at constant temperature",
+    "ohm"
+   ],
+   [
+    "Carbon film resistor",
+    "res"
+   ],
+   [
+    "Rheostat",
+    "res"
+   ],
+   [
+    "Pre adjustment resistor",
+    "res"
+   ],
+   [
+    "Volume controller",
+    "res"
+   ],
+   [
+    "Cadmium sulfide",
+    "res"
+   ],
+   [
+    "High resistance in the dark",
+    "res"
+   ],
+   [
+    "Controls radio volume",
+    "res"
+   ],
+   [
+    "Resistance cannot be changed",
+    "res"
+   ],
+   [
+    "First digit band",
+    "code"
+   ],
+   [
+    "Index of the tenth power",
+    "code"
+   ],
+   [
+    "Gold: ± 5%",
+    "code"
+   ],
+   [
+    "Silver: ± 10%",
+    "code"
+   ],
+   [
+    "No fourth band: ± 20%",
+    "code"
+   ],
+   [
+    "Gold as third band: 10⁻¹",
+    "code"
+   ],
+   [
+    "Tolerance interval",
+    "code"
+   ],
+   [
+    "Brown black red = 1000 Ω",
+    "code"
+   ],
+   [
+    "Same current through each",
+    "comb"
+   ],
+   [
+    "R = R₁ + R₂ + R₃",
+    "comb"
+   ],
+   [
+    "Total current divides",
+    "comb"
+   ],
+   [
+    "1/R = 1/R₁ + 1/R₂ + 1/R₃",
+    "comb"
+   ],
+   [
+    "I = I₁ + I₂ + I₃",
+    "comb"
+   ],
+   [
+    "10 Ω + 2 Ω = 12 Ω",
+    "comb"
+   ],
+   [
+    "12 Ω and 6 Ω gives 4 Ω",
+    "comb"
+   ],
+   [
+    "Three 9 Ω resistors give 3 Ω",
+    "comb"
+   ],
+   [
+    "Equivalent resistance",
+    "comb"
+   ]
+  ]
+ }
+}

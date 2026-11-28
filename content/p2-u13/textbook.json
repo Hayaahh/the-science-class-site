@@ -1,0 +1,42 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 13 exercises, page 26, Q1",
+  "q": "(1) State different classification systems of organisms and the scientists who introduced them. [Table to fill as printed: Classification System | Scientist, with three blank rows]",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 13 exercises, page 26, Q2",
+  "q": "(2) Compare differences between natural and artificial classification systems.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 13 exercises, page 26, Q3",
+  "q": "(3) State 3 domains and organisms belong to them. [Table to fill as printed: Domains | Organisms, with three blank rows]",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 13 exercises, page 26, Q4",
+  "q": "(4) State the uses of the coral reefs which is a creation of an organism belong to phylum Cnidaria.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 13 exercises, page 26, Q5",
+  "q": "(5) Classify below mammals using a tree diagram. Bat, Whale, Monkey, Rat, Bear",
+  "parts": [],
+  "answer": null
+ }
+]

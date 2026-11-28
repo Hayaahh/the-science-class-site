@@ -1,0 +1,111 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 10 exercises, page 187, Q01",
+  "q": "01. Define an ion.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 10 exercises, page 187, Q02",
+  "q": "02. Write the electronic configurations of the following ions and illustrate them by diagrams.",
+  "parts": [
+   {
+    "q": "(a) Na⁺"
+   },
+   {
+    "q": "(b) Mg²⁺"
+   },
+   {
+    "q": "(c) O²⁻"
+   },
+   {
+    "q": "(d) N³⁻"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 10 exercises, page 187, Q03",
+  "q": "03. What is meant by an ionic bond?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 10 exercises, page 187, Q04",
+  "q": "04. Illustrate by diagrams how the compound calcium oxide is formed.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 10 exercises, page 187, Q05",
+  "q": "05. Draw the dot and cross diagrams of the following molecules.",
+  "parts": [
+   {
+    "q": "(a) Chlorine"
+   },
+   {
+    "q": "(b) Oxygen"
+   },
+   {
+    "q": "(c) Water"
+   },
+   {
+    "q": "(d) Methane"
+   },
+   {
+    "q": "(e) Ammonia"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb6",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 10 exercises, page 187, Q06",
+  "q": "06. What is meant by a covalent bond?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb7",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 10 exercises, page 187, Q07",
+  "q": "07. Give two properties of ionic compounds and covalent compounds.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb8",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 10 exercises, page 187, Q08",
+  "q": "08. Carbon is an element in Group IV. Why carbon has a high melting point and a high boiling point.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb9",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 10 exercises, page 187, Q09",
+  "q": "09. Explain scientifically why common salt is readily soluble in water.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb10",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 10 exercises, page 187, Q10",
+  "q": "10. Give reason to the existance [sic] of high boiling point, 100 °C to water though it is a covalent compound.",
+  "parts": [],
+  "answer": null
+ }
+]

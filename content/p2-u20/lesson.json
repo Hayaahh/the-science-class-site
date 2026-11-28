@@ -1,0 +1,726 @@
+{
+ "id": "p2-u20",
+ "book": 2,
+ "unit": 20,
+ "title": "Inheritance",
+ "subject": "Biology",
+ "pages": "Textbook pages 169 to 192",
+ "short": {
+  "intro": "Inherited characters pass from generation to generation through genes, the DNA in chromosomes.",
+  "branches": [
+   {
+    "id": "diversity",
+    "label": "Diversity",
+    "color": "#0f8a8c",
+    "points": [
+     "Inherited characters transmit from generation to generation",
+     "Organisms of one species are not all similar",
+     "Common: complexion, curly hair, earlobes, tongue folding, dimples",
+     "Rare: widow's peak, syndactyly, polydactyly, albinism",
+     "Muscles from exercise, corns, scars: not inherited"
+    ]
+   },
+   {
+    "id": "mendel",
+    "label": "Mendel",
+    "color": "#1f9d55",
+    "points": [
+     "Gregor Mendel: father of genetics",
+     "Garden pea, Pisum sativum, 1865",
+     "Pure breeding, contrasting characters, self pollinating",
+     "7 contrasting characters, one at a time",
+     "F1 all tall; F2 tall : short = 3 : 1"
+    ]
+   },
+   {
+    "id": "cross",
+    "label": "Monohybrid cross",
+    "color": "#f2a516",
+    "points": [
+     "One pair of contrasting characters",
+     "Dominant = capital letter (T), recessive = simple letter (t)",
+     "TT x tt gives F1 Tt",
+     "F2 genotypes TT : Tt : tt = 1 : 2 : 1",
+     "Punnett square: introduced by Punnett"
+    ]
+   },
+   {
+    "id": "prob",
+    "label": "Probability",
+    "color": "#ff7a1a",
+    "points": [
+     "(x + y)(x + y) = xx + xy + xy + yy",
+     "One coin: head or tail = 1/2",
+     "Two coins: multiply, 1/2 x 1/2 = 1/4",
+     "Same incident two ways: add, 1/4 + 1/4 = 1/2",
+     "Bead experiment RR : RW : WW = 1 : 2 : 1"
+    ]
+   },
+   {
+    "id": "genes",
+    "label": "Genes and DNA",
+    "color": "#7a5af8",
+    "points": [
+     "Mendel's factors are now called genes",
+     "Homozygous RR, rr; heterozygous Rr",
+     "Phenotype: seen outside; genotype: the genes",
+     "Gene: a specific base sequence (segment) of DNA",
+     "DNA double helix: Watson and Crick, 1953",
+     "Base pairs A - T and C - G"
+    ]
+   },
+   {
+    "id": "linkage",
+    "label": "Chromosomes",
+    "color": "#2f6fd6",
+    "points": [
+     "Number of chromosomes is constant for a species",
+     "Human 46, garden pea 14, onion 16",
+     "Homologous: same length, width, centromere position",
+     "One of each pair from mother, one from father",
+     "Linked genes: same chromosome, not independent; Morgan"
+    ]
+   },
+   {
+    "id": "sex",
+    "label": "Sex determination",
+    "color": "#e2365b",
+    "points": [
+     "23 pairs: 22 autosomal + 1 sex pair",
+     "Female XX; male XY; Y smaller than X",
+     "Egg: X only; sperm: X or Y",
+     "XX girl, XY boy; boy's factor from father",
+     "Girl or boy: 50%"
+    ]
+   },
+   {
+    "id": "disorders",
+    "label": "Inherited disorders",
+    "color": "#d98a1c",
+    "points": [
+     "Haemophilia: X linked recessive, blood does not clot",
+     "Colour blindness: red and green, most common sex linked",
+     "Females can be carriers (XᴴXʰ)",
+     "Albinism: no melanin, recessive homozygous",
+     "Thalassemia: less haemoglobin, anaemia; Tt carrier",
+     "Blood relative marriages raise the risk"
+    ]
+   },
+   {
+    "id": "engineering",
+    "label": "Gene technology",
+    "color": "#3d7a3a",
+    "points": [
+     "Recombinant DNA: DNA fragments of different sources",
+     "Changes the genotype by adding or removing DNA",
+     "Golden rice: carrot vitamin A gene in paddy",
+     "Insulin: human gene in E coli",
+     "Gene therapy; DNA in forensic medicine"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Inherited characters",
+    "Features that transmit from generation to generation"
+   ],
+   [
+    "Genetics",
+    "The field that studies how inherited characters are transmitted"
+   ],
+   [
+    "Monohybrid cross",
+    "A cross using a single pair of contrasting characters"
+   ],
+   [
+    "Homozygous",
+    "The two genes (factors) for a feature are similar: TT or tt"
+   ],
+   [
+    "Heterozygous",
+    "The two genes for a feature are not similar: Tt"
+   ],
+   [
+    "Phenotype",
+    "The feature that appears externally"
+   ],
+   [
+    "Genotype",
+    "The gene composition that determines a feature"
+   ],
+   [
+    "Gene",
+    "A specific base sequence (segment) of DNA for a particular character"
+   ],
+   [
+    "Gene expression",
+    "The combination of a gene pair for a particular character"
+   ],
+   [
+    "Homologous chromosomes",
+    "A chromosome pair alike in length, width and centromere position"
+   ],
+   [
+    "Linked genes",
+    "Genes on the same chromosome that do not segregate independently"
+   ],
+   [
+    "Heredity",
+    "Transmission of inherited characters to the next generation"
+   ],
+   [
+    "Gene mutation",
+    "A mutation in a single gene due to a change in DNA"
+   ],
+   [
+    "Recombinant DNA technology",
+    "Combining DNA fragments of different sources; genetic engineering"
+   ]
+  ],
+  "testsTitle": "Crosses",
+  "testsKind": "formula",
+  "tests": [
+   {
+    "name": "Pure tall x pure short (P)",
+    "reagent": "TT x tt",
+    "result": "F1: all Tt, all tall",
+    "from": "#d7f0dc",
+    "to": "#1f9d55"
+   },
+   {
+    "name": "F1 self-pollinated",
+    "reagent": "Tt x Tt",
+    "result": "F2: TT : Tt : tt = 1 : 2 : 1; tall : short = 3 : 1",
+    "from": "#fde7c2",
+    "to": "#f2a516"
+   },
+   {
+    "name": "Sex determination",
+    "reagent": "XX x XY",
+    "result": "XX girl : XY boy = 50% : 50%",
+    "from": "#f9c6d3",
+    "to": "#e2365b"
+   },
+   {
+    "name": "Haemophilia",
+    "reagent": "XᴴXʰ x XᴴY",
+    "result": "Healthy daughter, healthy son, carrier daughter, diseased son",
+    "from": "#f4f6b0",
+    "to": "#b5a800"
+   },
+   {
+    "name": "Colour blindness",
+    "reagent": "XᶜXᶜ (colour blind) x healthy male",
+    "result": "All daughters carriers, all sons colour blind",
+    "from": "#cfe3f5",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Thalassemia genotypes",
+    "reagent": "TT, Tt, tt",
+    "result": "tt diseased; Tt carrier",
+    "from": "#f6d5cc",
+    "to": "#a63a1d"
+   }
+  ]
+ },
+ "flashcards": [
+  [
+   "What are inherited characters?",
+   "Features that transmit from generation to generation"
+  ],
+  [
+   "Why can one species be identified from another?",
+   "Because the species possess inherited features seen in their external features"
+  ],
+  [
+   "Name 3 common inherited characteristics in humans",
+   "Any 3: skin colour, curly or straight hair, fused or free earlobes, folding the tongue, thumb position when fingers are crossed, dimpled cheeks"
+  ],
+  [
+   "Name 3 rare inherited characteristics in humans",
+   "Any 3: straight and curved thumb, widow's peak, syndactyly, polydactyly, albinism, brown or blue eyes"
+  ],
+  [
+   "Give 2 examples of non inherited characteristics",
+   "Growth of muscles by exercises, corns in toes, scars on skin"
+  ],
+  [
+   "Who is the father of genetics?",
+   "Gregor Mendel, an Austrian priest and science graduate"
+  ],
+  [
+   "Which plant did Mendel use?",
+   "The garden pea, Pisum sativum"
+  ],
+  [
+   "In which year did Mendel do his experiments?",
+   "1865"
+  ],
+  [
+   "How many contrasting characters did Mendel observe?",
+   "7, one character at a time"
+  ],
+  [
+   "Give 3 reasons Mendel chose the garden pea",
+   "Any 3: easily grown, yield in a short time, pure breeding plants, easily observable contrasting characters, naturally self pollinating, can continue generations"
+  ],
+  [
+   "What is a pure breeding plant?",
+   "A plant whose selected characteristics do not change for many generations"
+  ],
+  [
+   "Mendel's P generation for height",
+   "Pure breeding tall and pure breeding short plants"
+  ],
+  [
+   "What were the F1 plants in the tall x short cross?",
+   "All tall"
+  ],
+  [
+   "F2 ratio of tall to short",
+   "3 : 1"
+  ],
+  [
+   "What is a monohybrid cross?",
+   "A cross using a single pair of contrasting characters at a time"
+  ],
+  [
+   "Which feature is hidden in F1 and reappears in F2?",
+   "The recessive feature"
+  ],
+  [
+   "Dominant flower colour of the pea",
+   "Purple (white is recessive)"
+  ],
+  [
+   "Dominant seed colour of the pea",
+   "Yellow (green is recessive)"
+  ],
+  [
+   "Dominant seed shape",
+   "Round (wrinkled is recessive)"
+  ],
+  [
+   "How is a dominant factor written?",
+   "With a capital letter, e.g. T"
+  ],
+  [
+   "Genotype of a pure breeding tall plant",
+   "TT"
+  ],
+  [
+   "Genotype of a pure breeding short plant",
+   "tt"
+  ],
+  [
+   "What does homozygous mean?",
+   "The two factors (genes) are similar: TT or tt"
+  ],
+  [
+   "What does heterozygous mean?",
+   "The two factors (genes) are not similar: Tt"
+  ],
+  [
+   "Who introduced the Punnett square?",
+   "A scientist called Punnett"
+  ],
+  [
+   "F2 genotype ratio TT : Tt : tt",
+   "1 : 2 : 1"
+  ],
+  [
+   "Probability of a head when tossing a coin",
+   "1/2"
+  ],
+  [
+   "Probability of getting Head - Tail or Tail - Head",
+   "1/4 + 1/4 = 1/2"
+  ],
+  [
+   "Ratio RR : RW : WW in the bead experiment",
+   "1 : 2 : 1"
+  ],
+  [
+   "What did Mendel's factors later get named?",
+   "Genes"
+  ],
+  [
+   "What is phenotype?",
+   "The feature that appears externally"
+  ],
+  [
+   "What is genotype?",
+   "The gene composition that determines a feature"
+  ],
+  [
+   "Phenotype and genotype of a round seed heterozygote",
+   "Round; Rr"
+  ],
+  [
+   "What is gene expression?",
+   "The combination of a gene pair for a particular character"
+  ],
+  [
+   "What is the genetic material in chromosomes?",
+   "DNA, Deoxy ribo Nucleic Acid"
+  ],
+  [
+   "Who discovered the double helix of DNA, and when?",
+   "Watson and Crick, 1953"
+  ],
+  [
+   "What is a gene?",
+   "A specific base sequence in DNA (a segment of DNA) for a particular character"
+  ],
+  [
+   "The base pairs in DNA",
+   "A - T and C - G (Adenine - Thymine, Cytosine - Guanine)"
+  ],
+  [
+   "What are homologous chromosomes?",
+   "A chromosome pair arranged to the same sequence of characters, alike in length, width and centromere position"
+  ],
+  [
+   "What are linked genes?",
+   "Genes on the same chromosome that do not segregate independently"
+  ],
+  [
+   "Who discovered gene linkage?",
+   "Morgan"
+  ],
+  [
+   "Heredity vs inheritance",
+   "Heredity: transmission of characters to the next generation. Inheritance: the process by which they transmit"
+  ],
+  [
+   "Number of chromosomes in a human cell",
+   "46, that is 23 pairs"
+  ],
+  [
+   "Human autosomal and sex chromosome pairs",
+   "22 pairs autosomal, 1 pair sex chromosomes"
+  ],
+  [
+   "Sex chromosomes of a female and a male",
+   "Female XX; male XY"
+  ],
+  [
+   "Which is smaller, X or Y?",
+   "Y"
+  ],
+  [
+   "Sex chromosome in an egg; in a sperm",
+   "Egg: X only. Sperm: X or Y"
+  ],
+  [
+   "Who decides that the baby is a boy?",
+   "The father, through a Y sperm"
+  ],
+  [
+   "Probability of a girl or a boy",
+   "50%"
+  ],
+  [
+   "What is haemophilia?",
+   "An X linked recessive disorder in which blood does not clot"
+  ],
+  [
+   "What is red - green colour blindness?",
+   "The most common sex linked disease; the sufferer cannot tell red from green"
+  ],
+  [
+   "What causes albinism?",
+   "A mutated autosomal gene for the pigment melanin, in the recessive homozygous condition"
+  ],
+  [
+   "Main symptom of thalassemia, and why",
+   "Anaemia, because less haemoglobin is produced"
+  ],
+  [
+   "Thalassemia carrier genotype",
+   "Tt (tt is diseased)"
+  ],
+  [
+   "Name 3 causes of gene mutations",
+   "Spontaneous, radiations, chemicals"
+  ],
+  [
+   "Why do blood relative marriages raise inherited disorders?",
+   "The partner is most probably a carrier of the same recessive gene"
+  ],
+  [
+   "What is recombinant DNA technology?",
+   "Making a DNA molecule by combining DNA fragments of different sources; genetic engineering"
+  ],
+  [
+   "What is golden rice?",
+   "Rice enriched with vitamin A, using a vitamin A gene from carrot"
+  ],
+  [
+   "How is insulin made by gene technology?",
+   "The human insulin gene is inserted into E coli bacteria"
+  ],
+  [
+   "What is gene therapy?",
+   "Replacing a diseased gene with a healthy gene"
+  ]
+ ],
+ "game": {
+  "name": "Gene Pool Sort",
+  "bins": [
+   {
+    "id": "mendel",
+    "label": "Mendel's crosses",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "dna",
+    "label": "Genes and DNA",
+    "color": "#7a5af8"
+   },
+   {
+    "id": "chrom",
+    "label": "Chromosomes and sex",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "dis",
+    "label": "Inherited disorders",
+    "color": "#e2365b"
+   },
+   {
+    "id": "tech",
+    "label": "Gene technology",
+    "color": "#f2a516"
+   },
+   {
+    "id": "char",
+    "label": "Characteristics",
+    "color": "#0f8a8c"
+   }
+  ],
+  "items": [
+   [
+    "Pisum sativum",
+    "mendel"
+   ],
+   [
+    "1865",
+    "mendel"
+   ],
+   [
+    "7 contrasting characters",
+    "mendel"
+   ],
+   [
+    "Tall : short = 3 : 1",
+    "mendel"
+   ],
+   [
+    "Pure breeding plants",
+    "mendel"
+   ],
+   [
+    "Monohybrid cross",
+    "mendel"
+   ],
+   [
+    "Punnett square",
+    "mendel"
+   ],
+   [
+    "TT x tt",
+    "mendel"
+   ],
+   [
+    "Purple x white flowers",
+    "mendel"
+   ],
+   [
+    "Recessive reappears in F2",
+    "mendel"
+   ],
+   [
+    "Watson and Crick",
+    "dna"
+   ],
+   [
+    "Double helix",
+    "dna"
+   ],
+   [
+    "A - T and C - G",
+    "dna"
+   ],
+   [
+    "Specific base sequence",
+    "dna"
+   ],
+   [
+    "Genotype Rr",
+    "dna"
+   ],
+   [
+    "Phenotype",
+    "dna"
+   ],
+   [
+    "Gene expression",
+    "dna"
+   ],
+   [
+    "Sugar and phosphate groups",
+    "dna"
+   ],
+   [
+    "Linked genes",
+    "dna"
+   ],
+   [
+    "46 in a human cell",
+    "chrom"
+   ],
+   [
+    "22 autosomal pairs",
+    "chrom"
+   ],
+   [
+    "XX",
+    "chrom"
+   ],
+   [
+    "XY",
+    "chrom"
+   ],
+   [
+    "Y is smaller than X",
+    "chrom"
+   ],
+   [
+    "Garden pea: 14",
+    "chrom"
+   ],
+   [
+    "Homologous chromosomes",
+    "chrom"
+   ],
+   [
+    "Boy's factor from father",
+    "chrom"
+   ],
+   [
+    "50% girl or boy",
+    "chrom"
+   ],
+   [
+    "Haemophilia",
+    "dis"
+   ],
+   [
+    "Colour blindness",
+    "dis"
+   ],
+   [
+    "Thalassemia",
+    "dis"
+   ],
+   [
+    "Albinism",
+    "dis"
+   ],
+   [
+    "Carrier mother",
+    "dis"
+   ],
+   [
+    "Blood does not clot",
+    "dis"
+   ],
+   [
+    "Lack of melanin",
+    "dis"
+   ],
+   [
+    "Down's syndrome",
+    "dis"
+   ],
+   [
+    "Turner's syndrome",
+    "dis"
+   ],
+   [
+    "Golden rice",
+    "tech"
+   ],
+   [
+    "Insulin from E coli",
+    "tech"
+   ],
+   [
+    "Recombinant DNA",
+    "tech"
+   ],
+   [
+    "Gene therapy",
+    "tech"
+   ],
+   [
+    "DNA in forensic medicine",
+    "tech"
+   ],
+   [
+    "Weedicide resistant crops",
+    "tech"
+   ],
+   [
+    "Cold resistant tomato",
+    "tech"
+   ],
+   [
+    "MSG from bacteria",
+    "tech"
+   ],
+   [
+    "Vitamin B12 by Cyanobacteria",
+    "tech"
+   ],
+   [
+    "Widow's peak",
+    "char"
+   ],
+   [
+    "Fused earlobes",
+    "char"
+   ],
+   [
+    "Folding the tongue",
+    "char"
+   ],
+   [
+    "Dimpled cheeks",
+    "char"
+   ],
+   [
+    "Polydactyly",
+    "char"
+   ],
+   [
+    "Syndactyly",
+    "char"
+   ],
+   [
+    "Curly hair",
+    "char"
+   ],
+   [
+    "Colour of flowers",
+    "char"
+   ],
+   [
+    "Shape of a beak",
+    "char"
+   ]
+  ]
+ }
+}

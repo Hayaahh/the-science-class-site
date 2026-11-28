@@ -1,0 +1,106 @@
+[
+ {
+  "id": "tb1",
+  "type": "mcq",
+  "source": "Grade 10 Science Part I textbook, Unit 8 exercises, page 154, Q01",
+  "q": "Select the correct term for the gap.\nCell → Tissue → [ ] → System",
+  "options": [
+   "1. Organism",
+   "2.Organ",
+   "3. Organelle",
+   "4. Structure"
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "mcq",
+  "source": "Grade 10 Science Part I textbook, Unit 8 exercises, page 154, Q02",
+  "q": "What is the process that produces energy for cells?",
+  "options": [
+   "1. Nutrition",
+   "2. Reproduction",
+   "3. Excretion",
+   "4. Respiration"
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "mcq",
+  "source": "Grade 10 Science Part I textbook, Unit 8 exercises, page 154, Q03",
+  "q": "Select the plant that is not photoautotrophic",
+  "options": [
+   "1. Acalypha (Kuppamenia)",
+   "2. Asparagus",
+   "3. Loranthus",
+   "4. Cuscuta"
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "mcq",
+  "source": "Grade 10 Science Part I textbook, Unit 8 exercises, page 154, Q04",
+  "q": "Which organ does not act as an excretory organ ?",
+  "options": [
+   "1. Kidney",
+   "2. Skin",
+   "3. Stomach",
+   "4. Lungs"
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "mcq",
+  "source": "Grade 10 Science Part I textbook, Unit 8 exercises, page 154, Q05",
+  "q": "Few statements about viruses are given below\nA - Virus is a species of organism\nB - Virus possess DNA or RNA\nC - Virus multiply only within living cells\nCorrect statements are,",
+  "options": [
+   "1. A and B",
+   "2. B and C",
+   "3. C and A",
+   "4. All above"
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb6",
+  "type": "mcq",
+  "source": "Grade 10 Science Part I textbook, Unit 8 exercises, page 154, Q06",
+  "q": "What is the term used to explain all the bio chemical reactions take place in living body?",
+  "options": [
+   "1. Metabolism",
+   "2. Co-ordination",
+   "3. Respiration",
+   "4. Growth"
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb7",
+  "type": "mcq",
+  "source": "Grade 10 Science Part I textbook, Unit 8 exercises, page 154, Q07",
+  "q": "To which group of organisms do Yeast belong?",
+  "options": [
+   "1. Bacteria",
+   "2. Fungi",
+   "3. Algae",
+   "4. Protozoa"
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb8",
+  "type": "mcq",
+  "source": "Grade 10 Science Part I textbook, Unit 8 exercises, page 154, Q08",
+  "q": "Select the most appropriate term to define a stimulus.",
+  "options": [
+   "1. Maintenance of a constant internal environment",
+   "2. A change takes place in internal and external environment",
+   "3. A change in the external or internal environment that is strong enough to bring about a response",
+   "4. Co-ordination between different organs during responding"
+  ],
+  "answer": null
+ }
+]

@@ -1,0 +1,659 @@
+{
+ "id": "p2-u18",
+ "book": 2,
+ "unit": 18,
+ "title": "Work, energy and power",
+ "subject": "Physics",
+ "pages": "Textbook pages 125 to 139",
+ "short": {
+  "intro": "Work is force × distance in the direction of the force. Energy is the ability to do work. Power is the rate of doing work.",
+  "branches": [
+   {
+    "id": "work",
+    "label": "Work",
+    "color": "#2f6fd6",
+    "points": [
+     "Position or shape changes under a force",
+     "Work = force × distance moved in the direction of the force",
+     "1 N moving an object 1 m = 1 J",
+     "Lifting: force = weight = mg, distance = height",
+     "Change cm to m first"
+    ]
+   },
+   {
+    "id": "energy",
+    "label": "Energy",
+    "color": "#f2a516",
+    "points": [
+     "The ability to do work",
+     "Unit: Joule (J), same as work",
+     "Heat, electric, magnetic, mechanical, light, sound",
+     "No energy loss: work done = energy expended",
+     "Mechanical energy: potential and kinetic"
+    ]
+   },
+   {
+    "id": "kinetic",
+    "label": "Kinetic energy",
+    "color": "#e2365b",
+    "points": [
+     "Energy possessed due to motion",
+     "Depends on mass and velocity",
+     "Ek = ½ m v²",
+     "kg and m s⁻¹ give J",
+     "Trolley moves further with higher velocity or larger mass"
+    ]
+   },
+   {
+    "id": "potential",
+    "label": "Gravitational potential energy",
+    "color": "#0f8a8c",
+    "points": [
+     "Stored due to position or change in form",
+     "Work done lifting is stored as potential energy",
+     "Work against gravity: gravitational potential energy",
+     "Ep = mgh",
+     "Factors: mass, gravitational acceleration, height"
+    ]
+   },
+   {
+    "id": "activities",
+    "label": "Clay activities",
+    "color": "#d98a1c",
+    "points": [
+     "Clay about 3 cm thick on the floor",
+     "18.1: higher release, deeper depression",
+     "PE increases in proportion to height",
+     "18.2: ¼, ½, full bottle of sand from about 1 m",
+     "Larger mass, deeper depression"
+    ]
+   },
+   {
+    "id": "elastic",
+    "label": "Elastic potential energy",
+    "color": "#7a5af8",
+    "points": [
+     "Stretching a rubber band or a spring",
+     "Its shape changes",
+     "Work done is stored in it",
+     "Called elastic potential energy",
+     "PE changes when shape changes"
+    ]
+   },
+   {
+    "id": "change",
+    "label": "KE and PE change",
+    "color": "#1f9d55",
+    "points": [
+     "Bicycle up a hill: KE decreases, PE increases",
+     "Hilltop: KE minimum, PE maximum",
+     "Going down: PE decreases, KE increases",
+     "Swing A to B: KE changes to PE",
+     "At B velocity is zero, all KE is PE"
+    ]
+   },
+   {
+    "id": "uses",
+    "label": "Uses of potential energy",
+    "color": "#ff7a1a",
+    "points": [
+     "Reservoir water falls: PE to KE",
+     "Falling water rotates a turbine for electricity",
+     "Pile and tower tighten loose soil",
+     "Sledge hammer: PE to KE, hits the wedge",
+     "Wedge splits the wood"
+    ]
+   },
+   {
+    "id": "power",
+    "label": "Power",
+    "color": "#b23a8f",
+    "points": [
+     "Work done in a unit time",
+     "The rate of doing work",
+     "Power = work done ÷ time spent",
+     "Unit: Watt (W) = J s⁻¹",
+     "Work = power × time; 1 minute = 60 s"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Work",
+    "Magnitude of the force × distance moved in the direction of the force; unit J"
+   ],
+   [
+    "Joule (J)",
+    "Work done when 1 N moves an object 1 m in the direction of the force; unit of work and energy"
+   ],
+   [
+    "Energy",
+    "The ability to do work"
+   ],
+   [
+    "Mechanical energy",
+    "Energy with two forms: potential energy and kinetic energy"
+   ],
+   [
+    "Kinetic energy",
+    "The energy possessed by an object due to its motion"
+   ],
+   [
+    "Potential energy",
+    "The energy stored in an object due to its position or due to a change in its form"
+   ],
+   [
+    "Gravitational potential energy",
+    "Potential energy stored when work is done against gravitational attraction; mgh"
+   ],
+   [
+    "Elastic potential energy",
+    "Energy stored in a stretched rubber band or spring as its shape changes"
+   ],
+   [
+    "Power",
+    "The amount of work done in a unit time, or the rate of doing work"
+   ],
+   [
+    "Watt (W)",
+    "One Joule per second (1 J s⁻¹), the unit of power"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Work",
+    "reagent": "Work = F × d",
+    "result": "J (d = distance moved in the direction of the force)",
+    "from": "#2f6fd6",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Weight",
+    "reagent": "W = mg",
+    "result": "N (g = 10 m s⁻²)",
+    "from": "#d98a1c",
+    "to": "#d98a1c"
+   },
+   {
+    "name": "Kinetic energy",
+    "reagent": "Ek = ½ m v²",
+    "result": "J (m in kg, v in m s⁻¹)",
+    "from": "#e2365b",
+    "to": "#e2365b"
+   },
+   {
+    "name": "Gravitational potential energy",
+    "reagent": "Ep = mgh",
+    "result": "J (h = vertical height in m)",
+    "from": "#0f8a8c",
+    "to": "#0f8a8c"
+   },
+   {
+    "name": "Power",
+    "reagent": "P = work done ÷ time spent",
+    "result": "W = J s⁻¹",
+    "from": "#b23a8f",
+    "to": "#b23a8f"
+   },
+   {
+    "name": "Work from power",
+    "reagent": "Work = power × time",
+    "result": "J (time in s)",
+    "from": "#1f9d55",
+    "to": "#1f9d55"
+   }
+  ],
+  "testsTitle": "Key formulas",
+  "testsKind": "formula"
+ },
+ "flashcards": [
+  [
+   "When is an object said to have done work?",
+   "When its position or shape changed under the action of a force applied on it"
+  ],
+  [
+   "Formula for work done by a force",
+   "Work = magnitude of the force × distance moved in the direction of the force"
+  ],
+  [
+   "Unit of work",
+   "Joule (J)"
+  ],
+  [
+   "Define one Joule",
+   "Work done by a constant force of 1 N moving an object 1 m along the direction of the force"
+  ],
+  [
+   "Work done by a 3 N force moving an object 1 m in its direction",
+   "3 J"
+  ],
+  [
+   "Work done when a 7.5 N force moves an object 8 m in its direction",
+   "7.5 N × 8 m = 60 J"
+  ],
+  [
+   "Work done lifting a 40 N weight by 2 m",
+   "40 N × 2 m = 80 J"
+  ],
+  [
+   "Force needed to lift an object vertically upwards",
+   "A force equal to its weight (mg)"
+  ],
+  [
+   "Work done lifting a 5 kg mass by 3 m (g = 10 m s⁻²)",
+   "50 N × 3 m = 150 J"
+  ],
+  [
+   "What is energy?",
+   "The ability to do work"
+  ],
+  [
+   "Unit of energy",
+   "Joule (J), the same unit as work"
+  ],
+  [
+   "Six forms of energy named in the book",
+   "Heat, electric, magnetic, mechanical, light and sound energy"
+  ],
+  [
+   "Two forms of mechanical energy",
+   "Potential energy and kinetic energy"
+  ],
+  [
+   "If there is no energy loss, work done equals...",
+   "The energy expended"
+  ],
+  [
+   "Define kinetic energy",
+   "The energy possessed by an object due to its motion"
+  ],
+  [
+   "Two factors kinetic energy depends on",
+   "Mass and velocity"
+  ],
+  [
+   "Formula for kinetic energy",
+   "Ek = ½ m v²"
+  ],
+  [
+   "Units that give kinetic energy in joules",
+   "Mass in kg and velocity in m s⁻¹"
+  ],
+  [
+   "Trolley activity: what happens when object A hits trolley B faster?",
+   "More energy is transferred and the trolley moves a longer distance"
+  ],
+  [
+   "Trolley activity: same velocity, larger mass?",
+   "The trolley moves further"
+  ],
+  [
+   "KE of a 6 kg object moving at 4 m s⁻¹",
+   "½ × 6 × 4² = 48 J"
+  ],
+  [
+   "KE of a 4 kg object moving at 2 m s⁻¹",
+   "½ × 4 × 2² = 8 J"
+  ],
+  [
+   "Define potential energy",
+   "The energy stored in an object due to its position or due to a change in its form"
+  ],
+  [
+   "Where does the work done in lifting an object go?",
+   "It is stored in the object as potential energy"
+  ],
+  [
+   "Why is it called gravitational potential energy?",
+   "Because the work is done against gravitational attraction"
+  ],
+  [
+   "Formula for gravitational potential energy",
+   "mgh"
+  ],
+  [
+   "In mgh, what are m, g and h?",
+   "Mass, acceleration due to gravity, vertical height"
+  ],
+  [
+   "Three factors affecting gravitational potential energy",
+   "Mass, gravitational acceleration and height"
+  ],
+  [
+   "Energy needed to lift 3 kg by 2 m",
+   "30 N × 2 m = 60 J, stored as potential energy"
+  ],
+  [
+   "PE of 7.5 kg at 4 m",
+   "7.5 × 10 × 4 = 300 J"
+  ],
+  [
+   "PE of a 200 g fruit 4 m above the ground",
+   "0.2 kg × 10 × 4 = 8 J"
+  ],
+  [
+   "What happens to potential energy when a lifted object is released?",
+   "It is converted back into kinetic energy"
+  ],
+  [
+   "Activity 18.1: thickness of clay",
+   "About 3 cm"
+  ],
+  [
+   "Activity 18.1: what is changed?",
+   "The height from which the weight is released"
+  ],
+  [
+   "Activity 18.1: result",
+   "The depression gets deeper as the height of release increases"
+  ],
+  [
+   "Activity 18.1 conclusion",
+   "Potential energy increases in proportion to the height"
+  ],
+  [
+   "Activity 18.2: what is changed?",
+   "The mass (bottle ¼, ½ and fully filled with sand), height kept the same"
+  ],
+  [
+   "Activity 18.2 conclusion",
+   "Potential energy increases with increasing mass"
+  ],
+  [
+   "Energy stored in a stretched spring or rubber band",
+   "Elastic potential energy"
+  ],
+  [
+   "Why does a stretched spring store energy?",
+   "Its shape changes and the work done is stored in it"
+  ],
+  [
+   "Bicycle going up a hill without pedalling: KE?",
+   "Decreases gradually as velocity decreases"
+  ],
+  [
+   "Bicycle at the hilltop",
+   "KE at a minimum, PE at a maximum"
+  ],
+  [
+   "Bicycle going down the hill",
+   "PE decreases, KE increases"
+  ],
+  [
+   "Swing from A (lowest) to B (highest)",
+   "Kinetic energy is converted into potential energy"
+  ],
+  [
+   "Velocity of the swing at B",
+   "Zero; all the kinetic energy has transformed into potential energy"
+  ],
+  [
+   "Object moving upwards under gravity",
+   "Loses kinetic energy, which is transformed into potential energy"
+  ],
+  [
+   "How is reservoir water used to make electricity?",
+   "Its PE becomes KE as it falls and turns a turbine"
+  ],
+  [
+   "Use of a pile and tower",
+   "To tighten loose soil before laying building foundations"
+  ],
+  [
+   "Sledge hammer energy change",
+   "Potential energy at release changes to kinetic energy"
+  ],
+  [
+   "What splits the wood when a sledge hammer is used?",
+   "The iron wedge, driven by the hammer's kinetic energy"
+  ],
+  [
+   "Define power",
+   "The amount of work done in a unit time, or the rate of doing work"
+  ],
+  [
+   "Formula for power",
+   "Power = work done ÷ time spent"
+  ],
+  [
+   "Unit of power",
+   "Watt (W)"
+  ],
+  [
+   "Define one Watt",
+   "One Joule per second (1 J s⁻¹)"
+  ],
+  [
+   "Power when 600 J is done in 10 s",
+   "60 J s⁻¹ = 60 W"
+  ],
+  [
+   "Power to lift 5 kg by 8 m in 10 s",
+   "400 J ÷ 10 s = 40 W"
+  ],
+  [
+   "Work done in 1 minute by a 100 W machine",
+   "100 J s⁻¹ × 60 s = 6000 J"
+  ]
+ ],
+ "game": {
+  "name": "Energy Sort Dash",
+  "bins": [
+   {
+    "id": "work",
+    "label": "Work",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "ke",
+    "label": "Kinetic energy",
+    "color": "#e2365b"
+   },
+   {
+    "id": "pe",
+    "label": "Potential energy",
+    "color": "#0f8a8c"
+   },
+   {
+    "id": "change",
+    "label": "KE and PE change",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "power",
+    "label": "Power",
+    "color": "#b23a8f"
+   }
+  ],
+  "items": [
+   [
+    "Force × distance in its direction",
+    "work"
+   ],
+   [
+    "1 N moving 1 m",
+    "work"
+   ],
+   [
+    "Position changed by a force",
+    "work"
+   ],
+   [
+    "Shape changed by a force",
+    "work"
+   ],
+   [
+    "Lifting 40 N by 2 m: 80 J",
+    "work"
+   ],
+   [
+    "7.5 N × 8 m = 60 J",
+    "work"
+   ],
+   [
+    "20 N over 2 m: 40 J",
+    "work"
+   ],
+   [
+    "80 cm = 0.8 m before calculating",
+    "work"
+   ],
+   [
+    "Lifting force equals weight",
+    "work"
+   ],
+   [
+    "Energy due to motion",
+    "ke"
+   ],
+   [
+    "½ m v²",
+    "ke"
+   ],
+   [
+    "Depends on mass and velocity",
+    "ke"
+   ],
+   [
+    "Trolley knocked further",
+    "ke"
+   ],
+   [
+    "6 kg at 4 m s⁻¹: 48 J",
+    "ke"
+   ],
+   [
+    "4 kg at 2 m s⁻¹: 8 J",
+    "ke"
+   ],
+   [
+    "Only the velocity is squared",
+    "ke"
+   ],
+   [
+    "A dog running at a velocity",
+    "ke"
+   ],
+   [
+    "kg and m s⁻¹ give J",
+    "ke"
+   ],
+   [
+    "Energy due to position",
+    "pe"
+   ],
+   [
+    "mgh",
+    "pe"
+   ],
+   [
+    "Work done against gravity",
+    "pe"
+   ],
+   [
+    "Stretched rubber band",
+    "pe"
+   ],
+   [
+    "Stretched spring",
+    "pe"
+   ],
+   [
+    "Deeper depression in clay",
+    "pe"
+   ],
+   [
+    "Bottle full of sand falls",
+    "pe"
+   ],
+   [
+    "7.5 kg at 4 m: 300 J",
+    "pe"
+   ],
+   [
+    "200 g fruit at 4 m: 8 J",
+    "pe"
+   ],
+   [
+    "Change in form or shape",
+    "pe"
+   ],
+   [
+    "Mass, g and height",
+    "pe"
+   ],
+   [
+    "Bicycle climbing a hill",
+    "change"
+   ],
+   [
+    "Hilltop: KE minimum",
+    "change"
+   ],
+   [
+    "Going down: PE to KE",
+    "change"
+   ],
+   [
+    "Swing from A to B",
+    "change"
+   ],
+   [
+    "Velocity zero at B",
+    "change"
+   ],
+   [
+    "Reservoir water turning a turbine",
+    "change"
+   ],
+   [
+    "Pile falling on the ground",
+    "change"
+   ],
+   [
+    "Sledge hammer hitting a wedge",
+    "change"
+   ],
+   [
+    "Released object speeds up",
+    "change"
+   ],
+   [
+    "Rate of doing work",
+    "power"
+   ],
+   [
+    "Work done in a unit time",
+    "power"
+   ],
+   [
+    "Watt (W)",
+    "power"
+   ],
+   [
+    "1 J s⁻¹",
+    "power"
+   ],
+   [
+    "Work done ÷ time spent",
+    "power"
+   ],
+   [
+    "600 J in 10 s: 60 W",
+    "power"
+   ],
+   [
+    "5 kg to 8 m in 10 s: 40 W",
+    "power"
+   ],
+   [
+    "100 W for 1 minute: 6000 J",
+    "power"
+   ],
+   [
+    "Child climbing stairs in 1 minute",
+    "power"
+   ]
+  ]
+ }
+}

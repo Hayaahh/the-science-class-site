@@ -1,0 +1,707 @@
+{
+ "id": "p2-u13",
+ "book": 2,
+ "unit": 13,
+ "title": "The world of life",
+ "subject": "Biology",
+ "pages": "Textbook pages 1 to 26",
+ "short": {
+  "intro": "About 8.7 million species live on earth. Classification groups them by common characteristics so they are easy to study.",
+  "branches": [
+   {
+    "id": "classify",
+    "label": "Classification",
+    "color": "#0f8a8c",
+    "points": [
+     "Grouping organisms into levels by common characteristics",
+     "Aristotle (4th B.C.): first scientific classification",
+     "Artificial: wings, habitats; no evolutionary relationships",
+     "Natural: shows evolutionary relationships",
+     "Domain, Kingdom, Phylum (Division), Class, Order, Family, Genus, Species"
+    ]
+   },
+   {
+    "id": "domains",
+    "label": "Three domains",
+    "color": "#2f6fd6",
+    "points": [
+     "Carl Woese, 1990: Archaea, Bacteria, Eukarya",
+     "Robert Whittaker, 1969: five kingdoms",
+     "Archaea: prokaryotes in extreme places",
+     "Archaea: not sensitive to most antibiotics",
+     "Methanogens, Halophiles"
+    ]
+   },
+   {
+    "id": "bacteria",
+    "label": "Bacteria",
+    "color": "#e2365b",
+    "points": [
+     "Prokaryotes, sensitive to antibiotics",
+     "Most abundant group; found everywhere",
+     "Coccus, bacillus, spirillum, vibrio",
+     "Curd, yoghurt, cheese; fix nitrogen",
+     "Cause TB, pneumonia, tetanus, leprosy",
+     "Viruses: only living feature is multiplying in a host cell"
+    ]
+   },
+   {
+    "id": "protista",
+    "label": "Protista",
+    "color": "#1f9d55",
+    "points": [
+     "Eukaryotes, no specialized tissues",
+     "Algae (Ulva) and protozoans (Paramecium)",
+     "Algae: primary producers; lichens with fungi",
+     "Agar for culture media; alginic acid for ice cream",
+     "Protozoans: amoebiosis, malaria, sleeping sickness"
+    ]
+   },
+   {
+    "id": "fungi",
+    "label": "Fungi",
+    "color": "#a16207",
+    "points": [
+     "Chitinous cell walls; mycelium",
+     "All heterotrophic, mostly saprophytic",
+     "Agaricus (protein), yeast (bread, alcohol)",
+     "Penicillium gives antibiotics",
+     "Candida: Pityriasis (Aluham); potato late blight",
+     "Mucor grows on wet bread"
+    ]
+   },
+   {
+    "id": "plants",
+    "label": "Plantae",
+    "color": "#7a5af8",
+    "points": [
+     "Cellulose cell walls, chlorophyll, photosynthesis",
+     "Seedless: Marchantia, Selaginella, Salvinia",
+     "Gymnosperms: naked seeds, Cycas, Pinus",
+     "Angiosperms: flowers, seeds covered by a fruit",
+     "Monocot: 1 cotyledon, fibrous root, parallel veins",
+     "Dicot: 2 cotyledons, tap root, reticulate veins"
+    ]
+   },
+   {
+    "id": "invert",
+    "label": "Invertebrates",
+    "color": "#d98a1c",
+    "points": [
+     "Cnidaria: diploblastic, radial, coelenteron",
+     "Annelida: first coelom, segmented",
+     "Mollusca: head, muscular foot, visceral mass",
+     "Arthropoda: jointed limbs, 75% of animal species",
+     "Echinodermata: all marine, tube feet, penta radial"
+    ]
+   },
+   {
+    "id": "vert",
+    "label": "Vertebrates",
+    "color": "#ff7a1a",
+    "points": [
+     "Notochord, gill slits, post anal tail, ventral heart",
+     "Pisces: gills, scales, 2 chambered heart",
+     "Amphibia: moist skin, 3 chambered heart",
+     "Reptilia: dry scaly skin, internal fertilization",
+     "Aves and Mammalia: 4 chambers, warm blooded"
+    ]
+   },
+   {
+    "id": "names",
+    "label": "Scientific names",
+    "color": "#c2185b",
+    "points": [
+     "Binomial nomenclature: Carolus Linnaeus, 1753",
+     "Generic name + specific epithet, Latin or Greek",
+     "Genus starts with a capital letter",
+     "Printed in italics; underlined when hand written",
+     "Homo sapiens, Cocos nucifera, Mangifera indica"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Classification",
+    "Grouping of organisms into different levels based on their common characteristics"
+   ],
+   [
+    "Artificial classification",
+    "Uses features like wings or habitats; does not show evolutionary relationships"
+   ],
+   [
+    "Natural classification",
+    "Shows evolutionary relationships; uses morphological, physiological, cytological and molecular features"
+   ],
+   [
+    "Domain",
+    "First level in the hierarchy: Archaea, Bacteria, Eukarya"
+   ],
+   [
+    "Prokaryote",
+    "An organism without an organized nucleus"
+   ],
+   [
+    "Gymnosperms",
+    "Non-flowering seed plants with naked seeds"
+   ],
+   [
+    "Angiosperms",
+    "Flowering plants with seeds covered by a fruit"
+   ],
+   [
+    "Diploblastic",
+    "Body made of two germinal layers"
+   ],
+   [
+    "Triploblastic",
+    "Body made of three germinal layers"
+   ],
+   [
+    "Coelom",
+    "Fluid filled cavity between the body wall and the digestive tract"
+   ],
+   [
+    "Poikilothermic",
+    "Cold blooded: body temperature changes with the environment"
+   ],
+   [
+    "Homoiothermic",
+    "Warm blooded: body temperature does not change with the environment"
+   ],
+   [
+    "Binomial nomenclature",
+    "Naming with two epithets: generic name and specific epithet"
+   ]
+  ],
+  "testsTitle": "Vertebrate classes",
+  "testsKind": "formula",
+  "tests": [
+   {
+    "name": "Pisces",
+    "reagent": "Scales, fins, gills, 2 chambered heart",
+    "result": "Cold blooded, lateral line, no eye lids. E.g. Butterfly fish, Skate, Sea horse",
+    "from": "#cfe3f5",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Amphibia",
+    "reagent": "Moist mucous skin, 3 chambered heart (2 atria, 1 ventricle)",
+    "result": "Cold blooded, metamorphosis, needs water. E.g. Frog, Toad, Salamander, Ichthyophis",
+    "from": "#d7f0dc",
+    "to": "#1f9d55"
+   },
+   {
+    "name": "Reptilia",
+    "reagent": "Dry scaly skin, 2 atria and an incompletely divided ventricle",
+    "result": "Cold blooded, lungs, internal fertilization. E.g. Tortoise, Crocodile, Cobra",
+    "from": "#efe4cf",
+    "to": "#a16207"
+   },
+   {
+    "name": "Aves",
+    "reagent": "Feathers, beak, wings, 4 chambered heart",
+    "result": "Warm blooded, light bony skeleton, no teeth. E.g. Ostrich, Penguin, Jungle fowl",
+    "from": "#fde3cf",
+    "to": "#ff7a1a"
+   },
+   {
+    "name": "Mammalia",
+    "reagent": "Hair, mammary glands, pinnae, 4 chambered heart",
+    "result": "Warm blooded, red blood cells without a nucleus, placenta. E.g. Bat, Dolphin, Rilawa",
+    "from": "#f7d6e2",
+    "to": "#c2185b"
+   }
+  ]
+ },
+ "flashcards": [
+  [
+   "When is life believed to have originated on earth?",
+   "About 3.6 billion years ago"
+  ],
+  [
+   "About how many species live on earth today?",
+   "About 8.7 million"
+  ],
+  [
+   "Define classification",
+   "Grouping of organisms into different levels based on their common characteristics"
+  ],
+  [
+   "Give two uses of classifying organisms",
+   "Easier to study organisms; reveals relationships between groups (also: identify distinguishing features, understand the biosphere, find organisms with economical uses)"
+  ],
+  [
+   "Who introduced the first scientific classification?",
+   "Aristotle, in 4th B.C."
+  ],
+  [
+   "Who introduced a successful classification in 18th A.D.?",
+   "Carolus Linnaeus"
+  ],
+  [
+   "Which classification shows evolutionary relationships?",
+   "Natural classification"
+  ],
+  [
+   "Weakness of artificial classification, with the book's example",
+   "It ignores evolutionary relationships: birds and insects go into one group because both have wings"
+  ],
+  [
+   "Features used in natural classification",
+   "Morphological, physiological, cytological and molecular biological features"
+  ],
+  [
+   "The 8 taxonomic levels in order",
+   "Domain, Kingdom, Phylum (Division for plants), Class, Order, Family, Genus, Species"
+  ],
+  [
+   "Class and order of modern human",
+   "Class Mammalia, Order Primates"
+  ],
+  [
+   "Who introduced the five kingdom system, and when?",
+   "Robert Whittaker, 1969"
+  ],
+  [
+   "Who introduced the three domain system, and when?",
+   "Carl Woese, 1990"
+  ],
+  [
+   "Name the three domains",
+   "Archaea, Bacteria, Eukarya"
+  ],
+  [
+   "Where do Archaea live?",
+   "Extreme places: volcanoes, deserts, hot springs, ocean beds, high saline places, polar ice caps"
+  ],
+  [
+   "Two examples of Archaea",
+   "Methanogens and Halophiles"
+  ],
+  [
+   "Which domain is sensitive to antibiotics?",
+   "Domain Bacteria"
+  ],
+  [
+   "What two groups belong to Domain Bacteria?",
+   "Bacteria and Cyanobacteria"
+  ],
+  [
+   "Most abundant group of organisms",
+   "Bacteria"
+  ],
+  [
+   "Four shapes of bacteria",
+   "Coccus (spherical), bacillus (rod), spirillum (spiral), vibrio (comma)"
+  ],
+  [
+   "How do bacteria reproduce?",
+   "Mostly asexually, by binary fission"
+  ],
+  [
+   "Name three useful effects of bacteria",
+   "Curd, yoghurt and cheese; fibres from coconut husk and tanning leather; fixing atmospheric nitrogen; decomposing dead bodies"
+  ],
+  [
+   "Two diseases caused by bacteria",
+   "Any two: Tuberculosis, Pneumonia, Diarrhoea, Tetanus, Leprosy"
+  ],
+  [
+   "Who first observed a virus, and when?",
+   "Russian scientist D.J. Ivonouski, 1892"
+  ],
+  [
+   "The only living feature of a virus",
+   "Multiplication within a host cell"
+  ],
+  [
+   "Four kingdoms of Domain Eukarya",
+   "Protista, Fungi, Plantae, Animalia"
+  ],
+  [
+   "Examples of algae and protozoa given in the book",
+   "Ulva (alga), Paramecium (protozoan)"
+  ],
+  [
+   "What is agar used for?",
+   "To prepare culture media to grow bacteria"
+  ],
+  [
+   "What is alginic acid used for?",
+   "To make ice cream"
+  ],
+  [
+   "What are lichens?",
+   "Mutualistic associations of algae with fungi"
+  ],
+  [
+   "Diseases caused by protozoans",
+   "Amoebiosis, Malaria, Sleeping sickness"
+  ],
+  [
+   "What makes the fungal cell wall?",
+   "Chitin (chitinous cell walls)"
+  ],
+  [
+   "Mode of nutrition of fungi",
+   "All heterotrophic; most are saprophytic"
+  ],
+  [
+   "Fungus used as a protein supplement",
+   "Agaricus (mushroom)"
+  ],
+  [
+   "Fungus used for bread and alcohol fermentation",
+   "Yeast"
+  ],
+  [
+   "Fungus that produces antibiotics",
+   "Penicillium"
+  ],
+  [
+   "What causes Pityriasis (Aluham)?",
+   "The fungus Candida"
+  ],
+  [
+   "Which fungus is observed on wet bread in Activity 13.2?",
+   "Mucor"
+  ],
+  [
+   "Name three non-flowering seedless plants",
+   "Any three: Marchantia, Pogonatum, Selaginella, Nephrolepis, Salvinia, Acrosticum, Drynaria"
+  ],
+  [
+   "What is a thallus?",
+   "A plant body without stem, leaves and roots"
+  ],
+  [
+   "Why are Cycas and Pinus called Gymnosperms?",
+   "Their seeds are naked, not covered by a fruit"
+  ],
+  [
+   "Why are flowering plants called Angiosperms?",
+   "Their seeds are covered by a fruit"
+  ],
+  [
+   "Monocot root system and leaf venation",
+   "Fibrous root system, parallel venation"
+  ],
+  [
+   "Dicot root system and leaf venation",
+   "Tap root with lateral roots, reticulate venation"
+  ],
+  [
+   "Five main invertebrate phyla",
+   "Cnidaria, Annelida, Mollusca, Arthropoda, Echinodermata"
+  ],
+  [
+   "What is diploblastic? Which phylum?",
+   "Body made of two germinal layers; Cnidaria"
+  ],
+  [
+   "Two forms of cnidarians",
+   "Medusa (moves) and Polyp (attached to a surface)"
+  ],
+  [
+   "How do cnidarians paralyze prey?",
+   "With Nematocyst / Cnidocyst"
+  ],
+  [
+   "First organisms to evolve a coelom",
+   "Annelida"
+  ],
+  [
+   "Three body parts of a mollusc",
+   "Head, muscular foot, visceral mass"
+  ],
+  [
+   "Phylum with the highest number of species",
+   "Arthropoda (75% of animal species)"
+  ],
+  [
+   "What is a Tagma?",
+   "Several segments forming a functional segment: head, thorax, abdomen"
+  ],
+  [
+   "Echinoderm organs for locomotion and respiration",
+   "Tube feet"
+  ],
+  [
+   "Which phylum is related to phylum Chordata?",
+   "Echinodermata"
+  ],
+  [
+   "Chordate features shown in Fig. 13.26",
+   "Notochord, spinal chord, gill slits, post anal tail, ventral heart"
+  ],
+  [
+   "Heart of fish, amphibians and reptiles",
+   "Fish: 1 atrium, 1 ventricle. Amphibian: 2 atria, 1 ventricle. Reptile: 2 atria, incompletely divided ventricle"
+  ],
+  [
+   "Which vertebrate classes are warm blooded?",
+   "Aves and Mammalia (homoiothermic)"
+  ],
+  [
+   "Chondrichthyes vs Osteichthyes",
+   "Cartilage skeleton, no operculum (shark, skate) vs bony skeleton, operculum (tilapia, sea horse)"
+  ],
+  [
+   "Who introduced binomial nomenclature, and when?",
+   "Swedish scientist Carolus Linnaeus, 1753"
+  ],
+  [
+   "How is a scientific name written?",
+   "Generic name (capital first letter) + specific epithet; italics when printed, underlined when hand written"
+  ]
+ ],
+ "game": {
+  "name": "Kingdom Sort Rush",
+  "bins": [
+   {
+    "id": "bac",
+    "label": "Bacteria",
+    "color": "#e2365b"
+   },
+   {
+    "id": "pro",
+    "label": "Protista",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "fun",
+    "label": "Fungi",
+    "color": "#a16207"
+   },
+   {
+    "id": "pla",
+    "label": "Plantae",
+    "color": "#7a5af8"
+   },
+   {
+    "id": "ani",
+    "label": "Animalia",
+    "color": "#ff7a1a"
+   }
+  ],
+  "items": [
+   [
+    "Cyanobacteria",
+    "bac"
+   ],
+   [
+    "Coccus",
+    "bac"
+   ],
+   [
+    "Bacillus",
+    "bac"
+   ],
+   [
+    "Vibrio",
+    "bac"
+   ],
+   [
+    "Spirillum",
+    "bac"
+   ],
+   [
+    "Fixes atmospheric nitrogen",
+    "bac"
+   ],
+   [
+    "Makes curd and yoghurt",
+    "bac"
+   ],
+   [
+    "Causes tuberculosis",
+    "bac"
+   ],
+   [
+    "Causes tetanus",
+    "bac"
+   ],
+   [
+    "Prokaryotic, binary fission",
+    "bac"
+   ],
+   [
+    "Ulva",
+    "pro"
+   ],
+   [
+    "Paramecium",
+    "pro"
+   ],
+   [
+    "Amoeba",
+    "pro"
+   ],
+   [
+    "Source of agar",
+    "pro"
+   ],
+   [
+    "Source of alginic acid",
+    "pro"
+   ],
+   [
+    "Causes malaria",
+    "pro"
+   ],
+   [
+    "Causes sleeping sickness",
+    "pro"
+   ],
+   [
+    "Red algae",
+    "pro"
+   ],
+   [
+    "Causes amoebiosis",
+    "pro"
+   ],
+   [
+    "Agaricus (mushroom)",
+    "fun"
+   ],
+   [
+    "Yeast",
+    "fun"
+   ],
+   [
+    "Penicillium",
+    "fun"
+   ],
+   [
+    "Mucor",
+    "fun"
+   ],
+   [
+    "Candida",
+    "fun"
+   ],
+   [
+    "Potato late blight",
+    "fun"
+   ],
+   [
+    "Chitinous cell wall",
+    "fun"
+   ],
+   [
+    "Mycelium",
+    "fun"
+   ],
+   [
+    "Marchantia",
+    "pla"
+   ],
+   [
+    "Pogonatum",
+    "pla"
+   ],
+   [
+    "Selaginella",
+    "pla"
+   ],
+   [
+    "Salvinia",
+    "pla"
+   ],
+   [
+    "Nephrolepis",
+    "pla"
+   ],
+   [
+    "Cycas",
+    "pla"
+   ],
+   [
+    "Pinus",
+    "pla"
+   ],
+   [
+    "Mango",
+    "pla"
+   ],
+   [
+    "Coconut",
+    "pla"
+   ],
+   [
+    "Paddy",
+    "pla"
+   ],
+   [
+    "Cellulose cell wall",
+    "pla"
+   ],
+   [
+    "Hydra",
+    "ani"
+   ],
+   [
+    "Jellyfish",
+    "ani"
+   ],
+   [
+    "Earthworm",
+    "ani"
+   ],
+   [
+    "Leech",
+    "ani"
+   ],
+   [
+    "Snail",
+    "ani"
+   ],
+   [
+    "Octopus",
+    "ani"
+   ],
+   [
+    "Starfish",
+    "ani"
+   ],
+   [
+    "Sea urchin",
+    "ani"
+   ],
+   [
+    "Scorpion",
+    "ani"
+   ],
+   [
+    "Butterfly",
+    "ani"
+   ],
+   [
+    "Sea horse",
+    "ani"
+   ],
+   [
+    "Ichthyophis",
+    "ani"
+   ],
+   [
+    "Cobra",
+    "ani"
+   ],
+   [
+    "Ostrich",
+    "ani"
+   ],
+   [
+    "Bat",
+    "ani"
+   ],
+   [
+    "Dolphin",
+    "ani"
+   ]
+  ]
+ }
+}

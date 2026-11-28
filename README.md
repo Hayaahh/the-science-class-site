@@ -18,8 +18,8 @@ A learning site for Grade 10 Science, lesson by lesson. Students earn flowers fo
 - `assets/js/flowers.js` - the 12 flowers, their rarity, and how the bouquet is drawn.
 - `assets/js/store.js` - accounts and progress. Right now they are saved in the browser on one device only.
 - `assets/flowers/` - the flower photos, paper wrap and ribbon.
-- `data/catalog.js` - the books and units list. `data/p1-u01.js` - Unit 1 content: short notes, past paper questions, flashcards, game, quiz.
-- `lessons/p1-u01/` - Unit 1 notes, short notes, past papers and the question bank paper, as pages and PDFs.
+- `data/catalog.js` - the books and units list. `data/p1-u01.js` to `data/p2-u20.js` - one file per unit: short notes, past paper questions, flashcards, game, quiz.
+- `lessons/<unit>/` - each unit's notes, short notes, past papers and the question bank paper, as pages and PDFs.
 - `tools/mockup.py` - builds the single-file version (run `python3 tools/mockup.py`).
 
 ## Adding the next unit
@@ -32,7 +32,7 @@ A learning site for Grade 10 Science, lesson by lesson. Students earn flowers fo
 
 - O/L paper structure, and a per-lesson set of O/L past questions.
 - 3D effects and a 3D bouquet you can spin.
-- Units 8 to 20 (units 1 to 7 are done).
+- All 20 units are in (Part 1 units 1 to 12, Part 2 units 13 to 20).
 - Real accounts for students on their own phones need an online database (for example Supabase). `store.js` is written so it can be swapped for one.
 
 ## Asking Cursor for changes

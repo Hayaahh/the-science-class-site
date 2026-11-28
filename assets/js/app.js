@@ -217,7 +217,7 @@
         <h1>Learn a lesson. Grow a bouquet.<small>Grade 10 Science, lesson by lesson: notes, short notes, past papers, flashcards, a game and quizzes. Every part you finish adds a flower.</small></h1>
         <div class="cta"><a class="btn teal" href="#/signup">Create a student account</a><a class="btn ghost" href="#/login">Log in</a></div>
         <p class="teacher"><a class="btn small ghost" href="#/home?demo=student" onclick="location.hash='#/home?demo=student';location.reload();return false">Just look around</a></p>
-        <p class="teacher muted"><a href="#/teacher">Admin log in</a> · <a href="#/admin?demo=teacher" onclick="location.hash='#/admin?demo=teacher';location.reload();return false">Sample class</a></p>
+        <p class="teacher muted">Teacher? <a href="#/teacher">Open the class view</a> or <a href="#/admin?demo=teacher" onclick="location.hash='#/admin?demo=teacher';location.reload();return false">peek at a sample class</a></p>
       </div><div class="art">${F.bouquet(demo, { animate: true })}</div></div></div>`;
   }
   function authForm(kind) {
@@ -226,9 +226,9 @@
       const tSetup = isT && !tExists;
       app.innerHTML = `<div class="welcome"><header class="topbar"><a class="brandmark" href="#/">The Science Class<span class="dots">.!!</span></a></header>
       <div class="panel authcard">
-        <h1>${isT ? (tSetup ? "Set up the class view" : "Admin log in") : isUp ? "Create your account" : "Welcome back"}</h1>
-        <p class="muted" style="margin:0">${isT ? (tSetup ? "Make the teacher account for this class." : "Log in to see your class.") : isUp ? "Pick a display name. A nickname is fine." : "Log in with your display name."}</p>
-        <div class="note">${isUp || tSetup ? "Only a display name and grade are kept. Do not use your full name, phone number or email." : (S.mode === "local-demo" ? "This demo keeps accounts on this device only." : "Log in with the name and password for this class.")}</div>
+        <h1>${isT ? (tSetup ? "Set up the class view" : "Teacher log in") : isUp ? "Create your account" : "Welcome back"}</h1>
+        <p class="muted" style="margin:0">${isT ? (tSetup ? "Make the teacher account for this class." : "Log in to see your students.") : isUp ? "Pick a display name. A nickname is fine." : "Log in with your display name."}</p>
+        <div class="note">${isUp || tSetup ? "Only a display name and grade are kept. Do not use your full name, phone number or email." : "This demo keeps accounts on this device only."}</div>
         <form id="f" novalidate>
           <label class="field"><span>Display name</span><input name="displayName" autocomplete="username" maxlength="24" required></label>
           ${isUp ? `<label class="field"><span>Grade</span><select name="grade"><option value="10" selected>Grade 10</option><option value="11">Grade 11</option></select></label>` : ""}
@@ -237,7 +237,7 @@
           <p class="err" id="err" role="alert"></p>
           <button class="btn ${isT ? "iris" : "teal"}" style="width:100%">${isT ? (tSetup ? "Create teacher account" : "Log in") : isUp ? "Create account" : "Log in"}</button>
         </form>
-        <p class="tiny" style="text-align:center;margin-top:14px">${isUp ? `Have an account? <a href="#/login">Log in</a>` : isT ? `<a href="#/">Back</a>` : `New here? <a href="#/signup">Create an account</a> · <a href="#/teacher">Admin log in</a>`}</p>
+        <p class="tiny" style="text-align:center;margin-top:14px">${isUp ? `Have an account? <a href="#/login">Log in</a>` : isT ? `<a href="#/">Back</a>` : `New here? <a href="#/signup">Create an account</a>`}</p>
       </div></div>`;
       $("#f").onsubmit = async e => {
         e.preventDefault(); const fd = Object.fromEntries(new FormData(e.target)); const er = $("#err");
@@ -608,7 +608,7 @@
     const rw = ME.role === "student" ? await S.getRewards(ME.id) : null;
     await shell("#/me", `<div class="pagehead"><h1>Your profile</h1></div>
       <div class="panel" style="max-width:520px;margin-top:16px">
-        <div class="row" style="margin-bottom:16px"><span class="avatar av${ME.avatar || 0}" style="width:64px;height:64px;font-size:26px">${esc(initials(ME.displayName))}</span><div><h2 style="font-size:24px">${esc(ME.displayName)}</h2><div class="tiny">${ME.role === "teacher" ? (ME.builtin ? "Admin" : "Teacher") : "Grade " + esc(ME.grade)}${rw ? ", " + rw.flowers.length + " flowers" : ""}</div></div></div>
+        <div class="row" style="margin-bottom:16px"><span class="avatar av${ME.avatar || 0}" style="width:64px;height:64px;font-size:26px">${esc(initials(ME.displayName))}</span><div><h2 style="font-size:24px">${esc(ME.displayName)}</h2><div class="tiny">${ME.role === "teacher" ? "Teacher" : "Grade " + esc(ME.grade)}${rw ? ", " + rw.flowers.length + " flowers" : ""}</div></div></div>
         <form id="pf">
           <label class="field"><span>Display name</span><input name="displayName" value="${esc(ME.displayName)}" maxlength="24"></label>
           ${ME.role === "student" ? `<label class="field"><span>Grade</span><select name="grade"><option value="10"${ME.grade === "10" ? " selected" : ""}>Grade 10</option><option value="11"${ME.grade === "11" ? " selected" : ""}>Grade 11</option></select></label>` : ""}
@@ -616,7 +616,7 @@
           <p class="err" id="err" role="alert"></p>
           <button class="btn teal">Save changes</button>
         </form>
-        <p class="tiny" style="margin-top:16px">We keep only your display name and grade.</p>
+        <p class="tiny" style="margin-top:16px">We keep only your display name and grade. In this version they stay on this device.</p>
         <button class="btn ghost" id="lo" style="margin-top:8px">Log out</button>
       </div>`);
     $$('input[name="avatar"]').forEach(r => r.onchange = () => $$('input[name="avatar"]').forEach(x => x.nextElementSibling.style.outline = x.checked ? "3px solid var(--ink)" : "none"));
@@ -637,10 +637,9 @@
         <div class="mini" aria-label="${UL} parts">${PARTS.map(pt => { const pc = partPct(L, pt.id, lp[pt.id]); return `<i class="${pc >= 1 ? "on" : pc > 0 ? "half" : ""}" title="${pt.label}"></i>`; }).join("")}</div></div>
         <div class="pts">${(r.rewards.points || {})[mk] || 0}<small>points</small></div></summary>
         <div class="partgrid" style="margin-top:12px">${PARTS.map(pt => `<div class="partcell t-${pt.tone}" style="box-shadow:none;background:var(--paper)"><span class="nm">${pt.label}</span><div class="bar"><i style="width:${Math.round(partPct(L, pt.id, lp[pt.id]) * 100)}%"></i></div><span class="sv">${esc(partSummary(L, pt.id, lp[pt.id]))}</span></div>`).join("")}</div></details>`;
-    }).join("") : `<div class="empty">${S.mode === "local-demo" ? "No students on this device yet. Students sign up from the first screen." : "No students yet. Students create an account from the first screen."}</div>`;
+    }).join("") : `<div class="empty">No students on this device yet. Students sign up from the first screen.</div>`;
     const top = lb[0];
-    const demoNote = S.mode === "local-demo" ? `<div class="demo-banner" role="note">${I.info}<span>Demo on this device. Student accounts, progress and announcements are saved in this browser only. Students on other phones will not show here until the site is connected to a real backend.</span></div>` : "";
-    await shell("#/admin", `${demoNote}
+    await shell("#/admin", `<div class="demo-banner" role="note">${I.info}<span>Demo on this device. Student accounts, progress and announcements are saved in this browser only. Students on other phones will not show here until the site is connected to a real backend.</span></div>
       <div class="pagehead"><h1>Your class</h1><p>${rows.length} student${rows.length === 1 ? "" : "s"}. Tap a student to see each part.</p>
         ${ids.length > 1 ? `<label class="field" style="max-width:420px;margin-top:12px"><span>Showing</span><select id="unitpick">${ids.map(id => `<option value="${id}"${id === L.id ? " selected" : ""}>${esc(unitLabel(id))}: ${esc(LESSONS[id].title)}</option>`).join("")}</select></label>` : ""}</div>
       <div class="statgrid" style="margin-top:16px">
@@ -715,5 +714,5 @@
       activity: [{ userId: "u1", text: "scored 100% in the quiz", at: now - 6e5 }, { userId: "u0", text: "earned a Lily", at: now - 18e5 }, { userId: "u2", text: "scored 950 in Molecule Sort Rush", at: now - 54e5 }, { userId: "u3", text: "joined the class", at: now - 864e5 }] }, prog, rew));
   }
   const demo = FLAGS.get("demo");
-  (demo ? seedDemo(demo) : S.ensureAdmin()).then(route);
+  (demo ? seedDemo(demo) : Promise.resolve()).then(route);
 })();

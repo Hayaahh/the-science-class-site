@@ -1,0 +1,625 @@
+{
+ "id": "p1-u11",
+ "book": 1,
+ "unit": 11,
+ "title": "Turning effect of a force",
+ "subject": "Physics",
+ "pages": "Textbook pages 189 to 200",
+ "short": {
+  "intro": "A force can rotate an object around an axis. Its turning effect, the moment, is force × perpendicular distance, and two equal opposite forces form a couple.",
+  "branches": [
+   {
+    "id": "rotate",
+    "label": "Rotating with a force",
+    "color": "#0f8a8c",
+    "points": [
+     "Forces can push, pull, lift and also rotate objects",
+     "Door rotates around the axis through its hinges",
+     "Force far from the axis: easier to open the door",
+     "Force close to the axis: more force needed",
+     "Force needed depends on perpendicular distance from the axis"
+    ]
+   },
+   {
+    "id": "moment",
+    "label": "Moment of a force",
+    "color": "#2f6fd6",
+    "points": [
+     "Moment = force × perpendicular distance to the line of action",
+     "Distance measured from the axis of rotation",
+     "Unit: N m",
+     "Straight line motion needs a force; rotation needs a moment",
+     "Turning effect: the tendency for rotation due to a force"
+    ]
+   },
+   {
+    "id": "magnitude",
+    "label": "Depends on the force",
+    "color": "#f2a516",
+    "points": [
+     "Activity 2: stick screwed to a table at O",
+     "Holes A, B, C, D spaced 15 cm apart",
+     "Balance kept at D, perpendicular to the stick",
+     "Screw tightened: 2 N, then 5 N, then 9 N needed",
+     "Same distance, more force: moment depends on the force"
+    ]
+   },
+   {
+    "id": "distance",
+    "label": "Depends on the distance",
+    "color": "#e2365b",
+    "points": [
+     "Activity 3: force kept constant at 1.5 N",
+     "Screw tightened by quarter turns",
+     "Balance moved towards D: 15 cm, 32 cm, 55 cm",
+     "Same force, larger distance needed as it tightens",
+     "Moment depends on the perpendicular distance"
+    ]
+   },
+   {
+    "id": "direction",
+    "label": "Clockwise and anticlockwise",
+    "color": "#7a5af8",
+    "points": [
+     "Moments are clockwise or anticlockwise",
+     "Clockwise moment = F1 × d1",
+     "Anticlockwise moment = F2 × d2",
+     "Resultant moment = F1 × d1 - F2 × d2",
+     "Clockwise moment taken as positive"
+    ]
+   },
+   {
+    "id": "balance",
+    "label": "Equilibrium",
+    "color": "#d98a1c",
+    "points": [
+     "Opposite moments equal: F1 × d1 = F2 × d2",
+     "Then the object does not rotate",
+     "It is in equilibrium",
+     "Example 1: 4 N at 0.5 m balanced by 5 N at 0.4 m",
+     "Change cm to m before calculating"
+    ]
+   },
+   {
+    "id": "couple",
+    "label": "Couple of forces",
+    "color": "#1f9d55",
+    "points": [
+     "Two coplanar forces, equal in magnitude",
+     "Opposite directions, lines of action spaced apart",
+     "Resultant force is zero: no linear displacement",
+     "Object rotates around a point between the forces",
+     "Two balances need only F/2 each, not F",
+     "Rotates even a free object that is not pivoted"
+    ]
+   },
+   {
+    "id": "couplemoment",
+    "label": "Moment of a couple",
+    "color": "#ff7a1a",
+    "points": [
+     "Moment = one force × perpendicular distance between lines of action",
+     "Unit: N m",
+     "10 N, 0.4 m + 0.3 m apart: 10 × 0.7 = 7 N m",
+     "Single force rotation needs a pivot",
+     "Pivot reaction and applied force form a couple (Newton's third law)"
+    ]
+   },
+   {
+    "id": "uses",
+    "label": "In daily life",
+    "color": "#c0392b",
+    "points": [
+     "Moment: spanner on a nut",
+     "Moment: bicycle pedal",
+     "Moment: wheel barrow",
+     "Couple: opening or closing a tap",
+     "Couple: screw driver handle",
+     "Couple: steering wheel turned with both hands"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Moment of force",
+    "Force × perpendicular distance from the axis of rotation to the line of action of the force"
+   ],
+   [
+    "Turning effect of a force",
+    "The tendency for rotation due to the action of a force"
+   ],
+   [
+    "Couple of forces",
+    "Two coplanar forces of equal magnitude acting in opposite directions along lines of action spaced apart"
+   ],
+   [
+    "Axis of rotation",
+    "The axis an object rotates around, e.g. the axis through the hinges of a door"
+   ],
+   [
+    "Line of action",
+    "The line along which a force acts; the distance for a moment is measured perpendicular to it"
+   ],
+   [
+    "Clockwise moment",
+    "A moment that tends to turn an object clockwise; taken as positive"
+   ],
+   [
+    "Anticlockwise moment",
+    "A moment that tends to turn an object anticlockwise"
+   ],
+   [
+    "Resultant moment",
+    "Clockwise moment minus anticlockwise moment, F1 × d1 - F2 × d2"
+   ],
+   [
+    "Equilibrium",
+    "Opposite moments are equal, so the object does not rotate"
+   ],
+   [
+    "N m",
+    "Newton metre, the unit of moment and of the moment of a couple"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Moment of a force",
+    "reagent": "Moment = F × d",
+    "result": "N m (d = perpendicular distance from the axis to the line of action)",
+    "from": "#2f6fd6",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Clockwise moment",
+    "reagent": "F1 × d1",
+    "result": "N m",
+    "from": "#e2365b",
+    "to": "#e2365b"
+   },
+   {
+    "name": "Anticlockwise moment",
+    "reagent": "F2 × d2",
+    "result": "N m",
+    "from": "#7a5af8",
+    "to": "#7a5af8"
+   },
+   {
+    "name": "Resultant moment",
+    "reagent": "F1 × d1 - F2 × d2",
+    "result": "clockwise taken as positive",
+    "from": "#d98a1c",
+    "to": "#d98a1c"
+   },
+   {
+    "name": "Equilibrium (no rotation)",
+    "reagent": "F1 × d1 = F2 × d2",
+    "result": "clockwise moment = anticlockwise moment",
+    "from": "#0f8a8c",
+    "to": "#0f8a8c"
+   },
+   {
+    "name": "Moment of a couple",
+    "reagent": "Moment = F × d",
+    "result": "N m (d = perpendicular distance between the two lines of action)",
+    "from": "#1f9d55",
+    "to": "#1f9d55"
+   }
+  ],
+  "testsTitle": "Key formulas",
+  "testsKind": "formula"
+ },
+ "flashcards": [
+  [
+   "Besides pushing, pulling and lifting, what else can a force do to an object?",
+   "Rotate or turn it around a given point"
+  ],
+  [
+   "Around what does a door rotate?",
+   "Around an axis passing through its hinges, the axis of rotation"
+  ],
+  [
+   "What is the axis of rotation of a door?",
+   "The axis passing through the hinges of the door"
+  ],
+  [
+   "In Activity 1, at which point (nearest or farthest from the hinges) is the force needed to open the door a minimum?",
+   "At the point farthest from the hinges (point A)"
+  ],
+  [
+   "In Activity 1, at which point is the force needed to open the door a maximum?",
+   "At the point nearest the hinges (point D)"
+  ],
+  [
+   "Is it easier to open a door with the force far from or close to the rotation axis?",
+   "Far from the rotation axis"
+  ],
+  [
+   "What happens to the force needed to rotate the door when the perpendicular distance from the axis increases?",
+   "It decreases"
+  ],
+  [
+   "Which instrument is used to measure the forces in the activities?",
+   "A Newton balance"
+  ],
+  [
+   "Why is the Newton balance kept perpendicular to the door or stick?",
+   "So the distance used is the perpendicular distance to the line of action of the force"
+  ],
+  [
+   "Define the moment of a force about an axis.",
+   "The product of the force and the perpendicular distance to the line of action of the force from the axis of rotation"
+  ],
+  [
+   "What is the unit of moment of a force?",
+   "N m"
+  ],
+  [
+   "What is needed to move a body in a straight line?",
+   "A force"
+  ],
+  [
+   "What is needed to rotate an object around an axis?",
+   "Not just a force but a moment"
+  ],
+  [
+   "How is a moment created?",
+   "By applying a force at a certain distance from the rotation axis"
+  ],
+  [
+   "What is the turning effect of a force?",
+   "The tendency for rotation due to the action of a force"
+  ],
+  [
+   "Write the equation for the moment due to a force.",
+   "Moment = force × perpendicular distance from the rotational axis to the line of action of the force"
+  ],
+  [
+   "Into which two directions are moments classified?",
+   "Clockwise and anticlockwise"
+  ],
+  [
+   "In Activity 2, how far apart are the holes O, A, B, C and D?",
+   "15 cm"
+  ],
+  [
+   "In Activity 2, where is the stick clamped to the table?",
+   "At O, using the washers and the screw nail"
+  ],
+  [
+   "In Activity 2, what is the axis of rotation?",
+   "The axis passing from the centre of the nail head down through the nail"
+  ],
+  [
+   "In Activity 2 (Table 11.2), what forces were needed as the screw was tightened?",
+   "2 N initially, 5 N after half a turn, 9 N after a full turn"
+  ],
+  [
+   "What does Activity 2 show?",
+   "The moment depends on the magnitude of the force"
+  ],
+  [
+   "In Activity 2, which quantity is kept constant?",
+   "The distance to the line of action of the force (the balance stays at D)"
+  ],
+  [
+   "In Activity 3, which quantity is kept constant?",
+   "The force F1 (1.5 N in Table 11.3)"
+  ],
+  [
+   "In Activity 3 (Table 11.3), what were the distances to the balance?",
+   "15 cm, 32 cm and 55 cm"
+  ],
+  [
+   "What does Activity 3 show?",
+   "The moment of force also depends on the perpendicular distance to the force from the point of suspension"
+  ],
+  [
+   "Two forces F1 and F2 act at distances d1 and d2 from O. Write the clockwise moment if F1 turns it clockwise.",
+   "Clockwise moment = F1 × d1"
+  ],
+  [
+   "Write the resultant moment of F1 (clockwise, at d1) and F2 (anticlockwise, at d2).",
+   "F1 × d1 - F2 × d2"
+  ],
+  [
+   "Which moment is taken as positive in the textbook?",
+   "The clockwise moment"
+  ],
+  [
+   "When will an object acted on by two opposite moments not rotate?",
+   "When the opposite moments are equal, F1 × d1 = F2 × d2; it is then in equilibrium"
+  ],
+  [
+   "Example 1: 4 N hangs at B, 0.5 m from the centre. Clockwise moment?",
+   "4 N × 0.5 m = 2 N m"
+  ],
+  [
+   "Example 1: what weight at C, 0.4 m from the centre, balances 4 N at 0.5 m?",
+   "x × 0.4 = 4 × 0.5, so x = 5 N"
+  ],
+  [
+   "What unit should distances be in before calculating a moment in N m?",
+   "Metres (change cm to m)"
+  ],
+  [
+   "Give three day to day uses of the moment of a force from the textbook.",
+   "Using a spanner to detach a nut, applying a force on a bicycle pedal, using a wheel barrow"
+  ],
+  [
+   "In a wheel barrow, which is the axis of rotation?",
+   "The axle of the wheel"
+  ],
+  [
+   "What must be done to an object so it can be rotated with a single force?",
+   "It must be pivoted to a fixed point"
+  ],
+  [
+   "How can an object that is not pivoted be rotated?",
+   "With two forces acting in opposite directions (a couple of forces)"
+  ],
+  [
+   "Define a couple of forces.",
+   "Two coplanar forces of equal magnitudes acting in opposite directions, along two lines of action that are spaced apart"
+  ],
+  [
+   "What does coplanar mean for the forces of a couple?",
+   "The two forces act on the same plane"
+  ],
+  [
+   "If one balance needs force F to rotate the strip, what force does each of two opposite balances need?",
+   "F/2"
+  ],
+  [
+   "What is the resultant of the two forces of a couple?",
+   "Zero"
+  ],
+  [
+   "Why does a couple not cause a linear displacement?",
+   "Its two forces are equal and opposite, so their resultant is zero"
+  ],
+  [
+   "Around where does an object rotate under a couple?",
+   "Around a point between the two forces"
+  ],
+  [
+   "Define the moment of a force couple.",
+   "The product of the magnitude of one force and the perpendicular distance between the lines of action of the two forces"
+  ],
+  [
+   "Write the formula for the moment of a couple.",
+   "Moment = F × d, where d is the perpendicular distance between the lines of action of the two forces"
+  ],
+  [
+   "What is the unit of the moment of a couple of forces?",
+   "N m"
+  ],
+  [
+   "Two 10 N forces form a couple with lines of action 0.7 m apart. Moment?",
+   "10 N × 0.7 m = 7 N m"
+  ],
+  [
+   "When a single force rotates a pivoted object, which two forces form a couple?",
+   "The action force we apply and the reaction force at the pivot (Newton's third law)"
+  ],
+  [
+   "Which law explains the reaction force at the pivot?",
+   "Newton's third law"
+  ],
+  [
+   "Name three applications of a couple of forces.",
+   "Opening or closing a tap, a screw driver, a steering wheel"
+  ],
+  [
+   "Why is a steering wheel turned with both hands?",
+   "It can be rotated more easily by applying a couple of forces with both hands than with one hand"
+  ],
+  [
+   "What acts on the handle of a screw driver when tightening a nail?",
+   "A couple of forces"
+  ],
+  [
+   "Summary: what is meant by the moment of a force?",
+   "The tendency of an object to rotate as a result of a force acting on it"
+  ],
+  [
+   "Summary: can a couple rotate an object without linear motion?",
+   "Yes, a couple of forces can rotate an object without causing a linear motion"
+  ]
+ ],
+ "game": {
+  "name": "Turn It Round",
+  "bins": [
+   {
+    "id": "def",
+    "label": "Moment basics",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "more",
+    "label": "Bigger moment",
+    "color": "#e2365b"
+   },
+   {
+    "id": "dir",
+    "label": "Clockwise or balance",
+    "color": "#7a5af8"
+   },
+   {
+    "id": "couple",
+    "label": "Couple of forces",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "use",
+    "label": "Seen in daily life",
+    "color": "#ff7a1a"
+   }
+  ],
+  "items": [
+   [
+    "Force × perpendicular distance",
+    "def"
+   ],
+   [
+    "Unit N m",
+    "def"
+   ],
+   [
+    "Distance to the line of action",
+    "def"
+   ],
+   [
+    "Measured from the axis of rotation",
+    "def"
+   ],
+   [
+    "Tendency for rotation due to a force",
+    "def"
+   ],
+   [
+    "Needed to rotate, not just a force",
+    "def"
+   ],
+   [
+    "Axis through the door hinges",
+    "def"
+   ],
+   [
+    "Created by a force at a distance from the axis",
+    "def"
+   ],
+   [
+    "Larger force at the same distance",
+    "more"
+   ],
+   [
+    "Same force applied farther from the axis",
+    "more"
+   ],
+   [
+    "Pushing the door far from the hinges",
+    "more"
+   ],
+   [
+    "Balance moved from A towards D",
+    "more"
+   ],
+   [
+    "9 N instead of 2 N at D",
+    "more"
+   ],
+   [
+    "Force at 60 cm instead of 15 cm",
+    "more"
+   ],
+   [
+    "Longer distance from the pivot",
+    "more"
+   ],
+   [
+    "F1 × d1 on the right of O",
+    "dir"
+   ],
+   [
+    "Resultant moment F1 × d1 - F2 × d2",
+    "dir"
+   ],
+   [
+    "Clockwise taken as positive",
+    "dir"
+   ],
+   [
+    "Opposite moments equal",
+    "dir"
+   ],
+   [
+    "Rod does not rotate",
+    "dir"
+   ],
+   [
+    "x × 0.4 = 4 × 0.5",
+    "dir"
+   ],
+   [
+    "Clockwise moment = anticlockwise moment",
+    "dir"
+   ],
+   [
+    "4 N at 0.5 m balanced by 5 N at 0.4 m",
+    "dir"
+   ],
+   [
+    "Two equal forces, opposite directions",
+    "couple"
+   ],
+   [
+    "Lines of action spaced apart",
+    "couple"
+   ],
+   [
+    "Coplanar forces",
+    "couple"
+   ],
+   [
+    "Resultant force is zero",
+    "couple"
+   ],
+   [
+    "No linear displacement",
+    "couple"
+   ],
+   [
+    "One force × distance between lines of action",
+    "couple"
+   ],
+   [
+    "Each balance needs only F/2",
+    "couple"
+   ],
+   [
+    "Rotates a free object, no pivot",
+    "couple"
+   ],
+   [
+    "10 N × 0.7 m = 7 N m",
+    "couple"
+   ],
+   [
+    "Applied force plus pivot reaction",
+    "couple"
+   ],
+   [
+    "Spanner detaching a nut",
+    "use"
+   ],
+   [
+    "Pedal of a bicycle",
+    "use"
+   ],
+   [
+    "Wheel barrow",
+    "use"
+   ],
+   [
+    "Opening a tap",
+    "use"
+   ],
+   [
+    "Screw driver handle",
+    "use"
+   ],
+   [
+    "Steering wheel with both hands",
+    "use"
+   ],
+   [
+    "Opening a door",
+    "use"
+   ],
+   [
+    "Closing a tap",
+    "use"
+   ]
+  ]
+ }
+}

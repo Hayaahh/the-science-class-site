@@ -1,0 +1,100 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 19, Exercise 19.1, page 146",
+  "q": "Mark the currents flowing through the circuits given below by arrow heads. [Two circuit diagrams as printed: (1) one cell and one bulb in a single loop; (2) one cell with two bulbs on two parallel branches.]",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 19, Exercise 19.2, Q1, page 152",
+  "q": "When a bulb is connected to a 12 V power supply, a current of 0.5 A flows. What is the resistance of the filament of the bulb of that instance?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 19, Exercise 19.2, Q2, page 152",
+  "q": "A nichrome wire coil has a resistance of 10 Ω. When it is connected to a power supply, a current of 0.6 A flows. What is the potential difference between the terminals of the power supply?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 19, Exercise 19.2, Q3, page 152",
+  "q": "The resistance of a nichrome wire coil is 6 Ω. When it is connected to a power supply of 3 V, what is the current flowing through it?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 19, Exercise 19.3, Q1, page 159",
+  "q": "A resistor marked with orange, orange, yellow and gold colored bands is provided to you.",
+  "parts": [
+   {
+    "q": "(i) Find the value of the resistor."
+   },
+   {
+    "q": "(ii) What is its tolerance?"
+   },
+   {
+    "q": "(iii) Find the range of values that the resistor could have."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb6",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 19, Exercise 19.4, Q(1), page 165",
+  "q": "Ruvan needs a resistor of 3 Ω and another one with 40 Ω. But he could only find some resistors with resistances 20 Ω and 9 Ω.",
+  "parts": [
+   {
+    "q": "(i) Briefly explain how you could make a combination of resistors having a resistance of 3 Ω."
+   },
+   {
+    "q": "(ii) Give a figure using symbols showing how you could make a combination of resistors having a resistance of 40 Ω."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb7",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 19, Exercise 19.4, Q(2), page 165",
+  "q": "The figure below shows a circuit connected with three bulbs having different filament resistances. A 12 V potential difference is supplied to the two ends. The resistance of connecting wires can be neglected. [Figure as printed: bulb B1 (20Ω) between P and Q; between Q and R, bulb B2 (6Ω) with ammeter A1 and bulb B3 (12Ω) with ammeter A2 on two parallel branches; ammeter A3 after R; a 12V cell completes the circuit.]",
+  "parts": [
+   {
+    "q": "(i) What is the equivalent resistance between Q and R?"
+   },
+   {
+    "q": "(ii) Find the equivalent resistance between P and R."
+   },
+   {
+    "q": "(iii) Which ammeter shows the total current passing through the circuit?"
+   },
+   {
+    "q": "(iv) Find the total current passing through the circuit."
+   },
+   {
+    "q": "(v) What is the potential difference between P and Q?"
+   },
+   {
+    "q": "(vi) Find the potential difference between Q and R."
+   },
+   {
+    "q": "(vii) What is the current passing through the bulb B1?"
+   },
+   {
+    "q": "(viii) If the bulb B2 burns out, find the current passing through the circuit."
+   }
+  ],
+  "answer": null
+ }
+]

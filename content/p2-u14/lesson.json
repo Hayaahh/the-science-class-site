@@ -1,0 +1,740 @@
+{
+ "id": "p2-u14",
+ "book": 2,
+ "unit": 14,
+ "title": "Continuity of life",
+ "subject": "Biology",
+ "pages": "Textbook pages 27 to 62",
+ "short": {
+  "intro": "Reproduction gives a new generation from an existing one and keeps life going. Plants reproduce asexually (vegetative propagation) and sexually (flowers); humans by sexual reproduction.",
+  "branches": [
+   {
+    "id": "types",
+    "label": "Two types",
+    "color": "#0f8a8c",
+    "points": [
+     "Asexual: spores or vegetative parts, one parent",
+     "Sexual: fusion of two gametes, two parents",
+     "Asexual: no gametes, no meiosis, many offsprings fast",
+     "Sexual: meiosis, mixed characteristics, new species",
+     "Flower = plant sexual structure"
+    ]
+   },
+   {
+    "id": "natural",
+    "label": "Natural vegetative",
+    "color": "#1f9d55",
+    "points": [
+     "Roots: Curry leaves, Bread fruit; Leaves: Begonia",
+     "Suckers: Banana, Pine apple; Runners: Gotukola",
+     "Bulbils: Pine apple, Jute, Hondala",
+     "Rhizome: Ginger; Corm: Habarala",
+     "Bulb: Onion; Stem tuber: Potato",
+     "Daughter plants identical to mother plant"
+    ]
+   },
+   {
+    "id": "artificial",
+    "label": "Artificial vegetative",
+    "color": "#f2a516",
+    "points": [
+     "Stem cuttings: Rose, Ixora, Croton",
+     "Ground layering: Jasmin; Aerial: Pomegranate",
+     "Stock = rooted part; Scion = twig or bud",
+     "Joined by cambium, so only dicots",
+     "Bud: T, H, V; Twig: Arch, Peg",
+     "Tissue culture: clone; agar solidifies medium"
+    ]
+   },
+   {
+    "id": "flower",
+    "label": "Flower",
+    "color": "#e2365b",
+    "points": [
+     "Calyx (sepals): outer-most, green, protects bud",
+     "Corolla (petals): attracts insects",
+     "Androecium: anther + filament (male)",
+     "Gynoecium: stigma + style + ovary (female)",
+     "Monoecious: Pumpkin, Corn; Dioecious: Papaw"
+    ]
+   },
+   {
+    "id": "pollination",
+    "label": "Pollination",
+    "color": "#7a5af8",
+    "points": [
+     "Self: same flower; Cross: another flower, same species",
+     "Cross gives a strong new generation",
+     "Avoid self: unisexual, self-sterility, hercogamy",
+     "Extrose stamens; dichogamy (proterandry, protogyny)",
+     "Animals: zoophilous; Wind: anemophilous; Water: hydrophilous"
+    ]
+   },
+   {
+    "id": "seeds",
+    "label": "Fruits and seeds",
+    "color": "#d98a1c",
+    "points": [
+     "Ovary to fruit; ovary wall to pericarp",
+     "Ovule to seed; ovule wall to testa",
+     "Parthenocarpy: seedless fruit, no fertilization",
+     "Dispersal: animals, wind, water, explosive",
+     "Germination: viable seed, oxygen, water, temperature",
+     "Dormancy: immature embryo or impermeable testa"
+    ]
+   },
+   {
+    "id": "male",
+    "label": "Male system",
+    "color": "#2f6fd6",
+    "points": [
+     "Puberty at 13 to 16 years; Testosterone",
+     "Testes in scrotum: sperms made, cooler than body",
+     "Seminiferous tubules: sperm mother cells",
+     "Epididymis stores; vas deferens carries",
+     "Seminal vesicles, prostrate, Cowper's: white fluid",
+     "Sperm: head, body, tail"
+    ]
+   },
+   {
+    "id": "female",
+    "label": "Female system and cycle",
+    "color": "#c2185b",
+    "points": [
+     "Puberty at 10 to 14 years; Oestrogen, Progesterone",
+     "Ovary: follicles; fimbria guide ovum to fallopian tube",
+     "Uterus: fundus, body, cervix",
+     "Cycle about 28 days: FSH then LH (pituitary)",
+     "Uterus: menstrual 4, proliferation 10, secretory 14 days",
+     "Fertilization in fallopian tube; birth after about 280 days"
+    ]
+   },
+   {
+    "id": "std",
+    "label": "Sexually transmitted diseases",
+    "color": "#555555",
+    "points": [
+     "About 20 identified; spread by sexual contact and blood",
+     "Gonorrhoea: Neisseria gonorrhoeae (bacterium)",
+     "Syphilis: Treponema pallidum (bacterium)",
+     "Herpes: Herpes simplex virus, no permanent treatment",
+     "AIDS: HIV, may be fatal, cannot be cured"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Reproduction",
+    "Life process that gives a new generation from an existing generation"
+   ],
+   [
+    "Vegetative propagation",
+    "New plants from underground or aerial parts of a mother plant"
+   ],
+   [
+    "Bulbil",
+    "Reproductive structure from a modified vegetative bud or flower bud"
+   ],
+   [
+    "Layering",
+    "Rooting a twig while it is still attached to the mother plant"
+   ],
+   [
+    "Grafting",
+    "Connecting a twig or bud of a plant to a plant of the same or a closely related species"
+   ],
+   [
+    "Clone",
+    "Genetically identical offsprings from tissue culture"
+   ],
+   [
+    "Pollination",
+    "Depositing matured pollen on the stigma of a flower of the same species"
+   ],
+   [
+    "Hercogamy",
+    "Stamens and stigma of a flower positioned at a distance"
+   ],
+   [
+    "Dichogamy",
+    "Stamens and pistil mature at different times"
+   ],
+   [
+    "Parthenocarpy",
+    "Developing fruits without fertilization; fruits are seedless"
+   ],
+   [
+    "Dormancy",
+    "Seeds not germinating though the essential factors are fulfilled"
+   ],
+   [
+    "Puberty",
+    "Sexual maturity, attaining adolescence"
+   ],
+   [
+    "Menstrual cycle",
+    "Cyclic process of the reproductive system of sexually matured females, about 28 days"
+   ],
+   [
+    "Implantation",
+    "Morula sinks and deposits in the uterine wall"
+   ],
+   [
+    "Parturition",
+    "Child birth: foetus pushed out by contraction of uterine muscles"
+   ]
+  ],
+  "testsTitle": "Hormones of reproduction",
+  "testsKind": "formula",
+  "tests": [
+   {
+    "name": "Follicular phase (ovary)",
+    "reagent": "FSH from the pituitary",
+    "result": "Primary follicle grows into a graafian follicle; ovary secretes Oestrogen; about 14 days",
+    "from": "#e3f2fd",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Luteal phase (ovary)",
+    "reagent": "LH from the pituitary gland",
+    "result": "Graafian follicle bursts, ovum released; corpus luteum then corpus albicans; ovary secretes Progesterone; about 14 days",
+    "from": "#fff3e0",
+    "to": "#d98a1c"
+   },
+   {
+    "name": "Menstrual phase (uterus)",
+    "reagent": "Progesterone level decreases",
+    "result": "Uterine wall degrades and leaves with blood; about 4 days",
+    "from": "#ffcdd2",
+    "to": "#d62828"
+   },
+   {
+    "name": "Proliferation phase (uterus)",
+    "reagent": "Oestrogen",
+    "result": "Wall re-builds: new cell layer and blood capillaries; about 10 days",
+    "from": "#f8bbd0",
+    "to": "#c2185b"
+   },
+   {
+    "name": "Secretory phase (uterus)",
+    "reagent": "Progesterone",
+    "result": "Wall thickens, glands secrete, body temperature rises slightly; about 14 days",
+    "from": "#e1bee7",
+    "to": "#7a5af8"
+   },
+   {
+    "name": "Male puberty",
+    "reagent": "Testosterone",
+    "result": "Secondary sexual characteristics from 13 to 16 years",
+    "from": "#e3f2fd",
+    "to": "#1f4e79"
+   },
+   {
+    "name": "Female puberty",
+    "reagent": "Oestrogen and Progesterone",
+    "result": "Secondary sexual characteristics from 10 to 14 years",
+    "from": "#fce4ec",
+    "to": "#e2365b"
+   }
+  ]
+ },
+ "flashcards": [
+  [
+   "What is reproduction?",
+   "The life process that gives rise to a new generation from an existing generation"
+  ],
+  [
+   "Asexual reproduction occurs by",
+   "Spores or vegetative parts from a matured organism"
+  ],
+  [
+   "Sexual reproduction occurs by",
+   "Fusion of two gametes produced in sexual structures of male and female organisms"
+  ],
+  [
+   "Does meiosis occur in asexual reproduction?",
+   "No. Meiosis occurs only in sexual reproduction"
+  ],
+  [
+   "Which type gives many offsprings in a short time?",
+   "Asexual reproduction"
+  ],
+  [
+   "Which type gives new species better adapted to the environment?",
+   "Sexual reproduction"
+  ],
+  [
+   "What is vegetative reproduction?",
+   "Generating new plants from underground or aerial parts of a mother plant"
+  ],
+  [
+   "Two types of vegetative propagation",
+   "Natural and artificial"
+  ],
+  [
+   "Plants propagated by roots",
+   "Curry leaves, Bread fruit, Guava, Slime wood"
+  ],
+  [
+   "What are suckers?",
+   "Small plants that rise horizontally from the basal part of the stem under the soil (Banana, Pine apple)"
+  ],
+  [
+   "What are runners?",
+   "Stems that run along the soil surface, connected to soil by adventitious roots (Gotukola, Sweet potatoes)"
+  ],
+  [
+   "What is a bulbil?",
+   "A special reproductive structure formed by modification of a vegetative bud or a flower bud (Pine apple, Jute, Hondala)"
+  ],
+  [
+   "Functions of underground stems",
+   "Vegetative propagation, storage of food, spending the dormant period in adverse climate"
+  ],
+  [
+   "Four types of underground stems",
+   "Rhizome, corm, bulb, stem tuber"
+  ],
+  [
+   "Ginger and turmeric are",
+   "Rhizomes"
+  ],
+  [
+   "Habarala (big rooted taro yam) is a",
+   "Corm"
+  ],
+  [
+   "Red onion and leeks are",
+   "Bulbs"
+  ],
+  [
+   "Potato and Innala are",
+   "Stem tubers"
+  ],
+  [
+   "Four methods of artificial vegetative propagation",
+   "Rooting of stem cuttings, layering, grafting, tissue culture"
+  ],
+  [
+   "What is layering?",
+   "Initiating rooting while the twig is still attached to the mother plant"
+  ],
+  [
+   "Aerial layering: what is placed round the ringed bark?",
+   "A mixture of compost and coir dust, tied with polythene"
+  ],
+  [
+   "Stock in grafting",
+   "The rooted part of the plant"
+  ],
+  [
+   "Scion in grafting",
+   "The twig or bud taken from another plant and grafted to the stock"
+  ],
+  [
+   "Why can grafting be done only on dicot plants?",
+   "Stock and scion fuse by their cambium, and only dicots have cambium tissues"
+  ],
+  [
+   "Types of bud grafting",
+   "T-bud, H-bud, V-bud"
+  ],
+  [
+   "Disadvantages of grafting",
+   "Short life span, not successful with every plant, reduces wood value"
+  ],
+  [
+   "Offsprings from tissue culture are called",
+   "A clone"
+  ],
+  [
+   "Contents of a tissue culture medium",
+   "Sucrose, mineral salts, vitamins, plant growth substances; agar to solidify"
+  ],
+  [
+   "Tissue grown from the introduced vegetative tissue in tissue culture",
+   "Callus"
+  ],
+  [
+   "Disadvantage of vegetative propagation",
+   "New varieties are not evolved"
+  ],
+  [
+   "Four principle parts of a flower",
+   "Calyx, corolla, androecium (stamen), gynoecium (pistil)"
+  ],
+  [
+   "Parts of the androecium",
+   "Filament and anther"
+  ],
+  [
+   "Parts of the gynoecium",
+   "Stigma, style and ovary"
+  ],
+  [
+   "Monoecious plant examples",
+   "Pumpkin, Corn, Coconut, Bitter gourd"
+  ],
+  [
+   "Dioecious plant examples",
+   "Papaw, Vallisneria"
+  ],
+  [
+   "What is pollination?",
+   "Depositing matured pollen of a flower on the stigma of a flower of the same species"
+  ],
+  [
+   "Advantage of cross-pollination",
+   "Mixes characteristics of two plants, giving a strong new generation with new characteristics"
+  ],
+  [
+   "What is hercogamy?",
+   "Stamens and stigma of a flower positioned at a distance (Orchid, Catharanthus)"
+  ],
+  [
+   "Proterandry and protogyny",
+   "Stamens mature first; pistil matures first (dichogamy)"
+  ],
+  [
+   "Self-sterility example",
+   "Passion fruit"
+  ],
+  [
+   "Name for wind-pollinated flowers",
+   "Aerophilous or anemophilous flowers"
+  ],
+  [
+   "Water-pollinated flower example",
+   "Vallisneria (hydrophilous)"
+  ],
+  [
+   "What makes a pollen grain germinate on the stigma?",
+   "The sugar solution on the stigma"
+  ],
+  [
+   "What does the ovary become after fertilization?",
+   "The fruit; its wall becomes the pericarp"
+  ],
+  [
+   "What does the ovule become?",
+   "The seed; its wall becomes the testa (seed coat)"
+  ],
+  [
+   "What is parthenocarpy?",
+   "Developing fruits without fertilization; seedless (Grapes, Orange, Apple)"
+  ],
+  [
+   "Four methods of dispersal of fruits and seeds",
+   "Animals, water, wind, explosive mechanism"
+  ],
+  [
+   "Explosive dispersal examples",
+   "Rubber, Ladies fingers, Koodalu, Red bead (Madatiya)"
+  ],
+  [
+   "Four essential factors for germination",
+   "Viability of seed, air (oxygen), water, optimum temperature"
+  ],
+  [
+   "Two causes of seed dormancy",
+   "Embryo not matured; testa impermeable to water or oxygen"
+  ],
+  [
+   "Where are sperms temporarily stored?",
+   "Epididymis"
+  ],
+  [
+   "Why are testes in the scrotum outside the body?",
+   "Sperm production needs a temperature lower than body temperature"
+  ],
+  [
+   "Three parts of a matured sperm",
+   "Head, body, tail"
+  ],
+  [
+   "Finger-like projections at the end of the fallopian tube",
+   "Fimbria"
+  ],
+  [
+   "Three zones of the uterus",
+   "Fundus, body, cervix"
+  ],
+  [
+   "Where does fertilization occur in humans?",
+   "In the upper part of the fallopian tube"
+  ],
+  [
+   "Dividing zygote rolling towards the uterus is called",
+   "Morula"
+  ],
+  [
+   "About how many days until child birth?",
+   "About 280 days"
+  ],
+  [
+   "Cause of syphilis",
+   "The bacterium Treponema pallidum"
+  ],
+  [
+   "Cause of AIDS",
+   "Human Immunodeficiency Virus (HIV)"
+  ]
+ ],
+ "game": {
+  "name": "Life Cycle Sort Rush",
+  "bins": [
+   {
+    "id": "veg",
+    "label": "Vegetative propagation",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "pol",
+    "label": "Flower and pollination",
+    "color": "#7a5af8"
+   },
+   {
+    "id": "seed",
+    "label": "Fruits and seeds",
+    "color": "#d98a1c"
+   },
+   {
+    "id": "male",
+    "label": "Male reproduction",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "fem",
+    "label": "Female reproduction",
+    "color": "#c2185b"
+   },
+   {
+    "id": "std",
+    "label": "STD",
+    "color": "#555555"
+   }
+  ],
+  "items": [
+   [
+    "Rhizome",
+    "veg"
+   ],
+   [
+    "Corm",
+    "veg"
+   ],
+   [
+    "Bulbil",
+    "veg"
+   ],
+   [
+    "Runner",
+    "veg"
+   ],
+   [
+    "Sucker",
+    "veg"
+   ],
+   [
+    "Stock and scion",
+    "veg"
+   ],
+   [
+    "Aerial layering",
+    "veg"
+   ],
+   [
+    "T-bud",
+    "veg"
+   ],
+   [
+    "Callus",
+    "veg"
+   ],
+   [
+    "Agar medium",
+    "veg"
+   ],
+   [
+    "Clone",
+    "veg"
+   ],
+   [
+    "Hercogamy",
+    "pol"
+   ],
+   [
+    "Dichogamy",
+    "pol"
+   ],
+   [
+    "Self-sterility",
+    "pol"
+   ],
+   [
+    "Anemophilous",
+    "pol"
+   ],
+   [
+    "Zoophilous",
+    "pol"
+   ],
+   [
+    "Hydrophilous",
+    "pol"
+   ],
+   [
+    "Androecium",
+    "pol"
+   ],
+   [
+    "Stigma",
+    "pol"
+   ],
+   [
+    "Monoecious",
+    "pol"
+   ],
+   [
+    "Extrose stamens",
+    "pol"
+   ],
+   [
+    "Pericarp",
+    "seed"
+   ],
+   [
+    "Testa",
+    "seed"
+   ],
+   [
+    "Parthenocarpy",
+    "seed"
+   ],
+   [
+    "Hooks and hairs",
+    "seed"
+   ],
+   [
+    "Wing-like structures",
+    "seed"
+   ],
+   [
+    "Fibrous pericarp",
+    "seed"
+   ],
+   [
+    "Explosive mechanism",
+    "seed"
+   ],
+   [
+    "Dormancy",
+    "seed"
+   ],
+   [
+    "Plumule and radical",
+    "seed"
+   ],
+   [
+    "Testosterone",
+    "male"
+   ],
+   [
+    "Seminiferous tubules",
+    "male"
+   ],
+   [
+    "Epididymis",
+    "male"
+   ],
+   [
+    "Vas deferens",
+    "male"
+   ],
+   [
+    "Prostrate gland",
+    "male"
+   ],
+   [
+    "Cowper's glands",
+    "male"
+   ],
+   [
+    "Scrotum",
+    "male"
+   ],
+   [
+    "Semen",
+    "male"
+   ],
+   [
+    "Sertoli cells",
+    "male"
+   ],
+   [
+    "Graafian follicle",
+    "fem"
+   ],
+   [
+    "Corpus luteum",
+    "fem"
+   ],
+   [
+    "Fimbria",
+    "fem"
+   ],
+   [
+    "Cervix",
+    "fem"
+   ],
+   [
+    "FSH",
+    "fem"
+   ],
+   [
+    "Proliferation phase",
+    "fem"
+   ],
+   [
+    "Morula",
+    "fem"
+   ],
+   [
+    "Placenta",
+    "fem"
+   ],
+   [
+    "Parturition",
+    "fem"
+   ],
+   [
+    "Oestrogen",
+    "fem"
+   ],
+   [
+    "Gonorrhoea",
+    "std"
+   ],
+   [
+    "Syphilis",
+    "std"
+   ],
+   [
+    "Herpes simplex",
+    "std"
+   ],
+   [
+    "HIV",
+    "std"
+   ],
+   [
+    "Treponema pallidum",
+    "std"
+   ],
+   [
+    "Neisseria gonorrhoeae",
+    "std"
+   ]
+  ]
+ }
+}

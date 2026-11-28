@@ -1,0 +1,264 @@
+{
+  "id": "p2-u17",
+  "book": 2,
+  "unit": 17,
+  "title": "Rate of reactions",
+  "subject": "Chemistry",
+  "pages": "Textbook pages 115 to 124",
+  "short": {
+    "intro": "Some reactions are rapid, some very slow. Rate is the amount of change in unit time, and four factors change it.",
+    "branches": [
+      {
+        "id": "speed",
+        "label": "Fast and slow",
+        "color": "#0f8a8c",
+        "points": [
+          "Most changes around us are caused by chemical reactions",
+          "Slow: ripening of fruits, digestion of food, rusting of iron",
+          "Fast: combustion of petrol, zinc with dilute acid, blasting a cracker",
+          "Some take a second, others several months or years"
+        ]
+      },
+      {
+        "id": "rate",
+        "label": "Rate of reaction",
+        "color": "#2f6fd6",
+        "points": [
+          "Amount of change occurred in unit time",
+          "Rate = amount of reactants used up ÷ time taken",
+          "or rate = amount of products formed ÷ time taken",
+          "CaCO₃ + HCl: watch CaCO₃ disappear or CO₂ evolve",
+          "Measure the amount in a given time, or the time for a given amount"
+        ]
+      },
+      {
+        "id": "collide",
+        "label": "Collisions",
+        "color": "#7a5af8",
+        "points": [
+          "Bonds between reactant particles break, new bonds build",
+          "Particles must collide for this to happen",
+          "More collisions per unit time = higher rate",
+          "Four factors: surface area, temperature, concentration (pressure), catalysts"
+        ]
+      },
+      {
+        "id": "surface",
+        "label": "Surface area",
+        "color": "#f2a516",
+        "points": [
+          "A solid reacts only on its surface",
+          "2 cm cube: 24 cm²; cut into 8 cubes of 1 cm: 48 cm²",
+          "CaCO₃ powder fizzes faster than chips (Activity 17.1)",
+          "Split logs burn easily; chew food well",
+          "Bigger surface area, more collisions, higher rate"
+        ]
+      },
+      {
+        "id": "temp",
+        "label": "Temperature",
+        "color": "#e2365b",
+        "points": [
+          "Refrigerators slow the reactions that spoil food",
+          "Sugar dissolves more readily in hot water",
+          "Heated acidified KMnO₄ with an iron nail decolourises faster",
+          "Higher temperature: more kinetic energy, more collisions"
+        ]
+      },
+      {
+        "id": "conc",
+        "label": "Concentration and pressure",
+        "color": "#1f9d55",
+        "points": [
+          "Mg ribbon in 2.5, 5.0, 7.5 ml HCl made up with water to the same mark",
+          "Most acid (7.5 ml) fizzes fastest",
+          "More particles in a unit volume, more collisions",
+          "Gases: more pressure (smaller volume) gives a higher rate"
+        ]
+      },
+      {
+        "id": "cat",
+        "label": "Catalysts",
+        "color": "#d98a1c",
+        "points": [
+          "Increase the rate without being chemically consumed",
+          "MnO₂ speeds up 2H₂O₂ → 2H₂O + O₂; still 0.2 g after",
+          "A small amount works for a large amount of reactants",
+          "Specific for each reaction; physical nature may change",
+          "Inhibitors reduce the rate: sulphuric acid slows H₂O₂"
+        ]
+      },
+      {
+        "id": "industry",
+        "label": "Industry and life",
+        "color": "#ff7a1a",
+        "points": [
+          "Haber process (ammonia): porous iron",
+          "Contact method (sulphuric acid): vanadium pentoxide",
+          "Nitric acid from ammonia: platinum; margarine: nickel",
+          "Enzymes are biological catalysts",
+          "Catalytic converters change CO and NO into non pollutant gases"
+        ]
+      }
+    ],
+    "terms": [
+      ["Rate of reaction", "The amount of change occurred in unit time"],
+      ["Reactant", "A substance used up in a reaction"],
+      ["Products", "New substances formed in a reaction"],
+      ["Surface area", "The outside area of a solid; reactions happen only there"],
+      ["Concentration", "More concentrated means more particles in a unit volume"],
+      ["Catalyst", "Increases the rate of a reaction without being chemically consumed"],
+      ["Inhibitor", "A substance that reduces the rate of a reaction"],
+      ["Biological catalysts", "Enzymes, used in respiration, digestion, photosynthesis and protein synthesis"],
+      ["Catalytic converter", "Part of a vehicle exhaust that turns CO and NO into non pollutant gases"],
+      ["Residue", "What is left after filtering, such as the MnO₂ in Activity 17.4"]
+    ],
+    "testsTitle": "Activities in this unit",
+    "tests": [
+      {
+        "name": "Surface area (Activity 17.1)",
+        "reagent": "Equal masses of CaCO₃ chips and powder in equal volumes of dilute HCl",
+        "result": "Powder fizzes faster and disappears first",
+        "from": "#f1f1f1",
+        "to": "#dbe9f6"
+      },
+      {
+        "name": "Temperature (Activity 17.2)",
+        "reagent": "Acidified dilute KMnO₄ with cleaned iron nails, one tube heated",
+        "result": "Heated tube decolourises in less time",
+        "from": "#8e5fb0",
+        "to": "#f6f1fa"
+      },
+      {
+        "name": "Concentration (Activity 17.3)",
+        "reagent": "Mg ribbon in 2.5, 5.0 and 7.5 ml dilute HCl made up with water",
+        "result": "7.5 ml tube gives gas bubbles fastest",
+        "from": "#e3f3f4",
+        "to": "#bfe3e6"
+      },
+      {
+        "name": "Catalyst (Activity 17.4)",
+        "reagent": "Fresh H₂O₂ with 0.2 g MnO₂",
+        "result": "Bubbles of O₂ faster; MnO₂ still weighs 0.2 g",
+        "from": "#eef6fb",
+        "to": "#4a4a4a"
+      },
+      {
+        "name": "Inhibitor",
+        "reagent": "H₂O₂ with a few drops of sulphuric acid",
+        "result": "Dissociation of H₂O₂ slows down",
+        "from": "#eef6fb",
+        "to": "#eef6fb"
+      }
+    ]
+  },
+  "flashcards": [
+    ["What is the cause of most changes around us?", "Chemical reactions"],
+    ["Name three slow reactions given in the textbook", "Ripening of fruits, digestion of food, rusting of iron"],
+    ["Name three comparatively fast reactions given in the textbook", "Combustion of petrol, reacting zinc with dilute acid, blasting of a cracker"],
+    ["Define rate of reaction", "The amount of change occurred in unit time"],
+    ["Rate of reaction, using reactants", "Amount of reactants used up ÷ time taken"],
+    ["Rate of reaction, using products", "Amount of products formed ÷ time taken"],
+    ["CaCO₃(s) + 2HCl(aq) gives which products?", "CaCl₂(aq) + H₂O(l) + CO₂(g)"],
+    ["In CaCO₃ + HCl, what is easy to observe to follow the rate?", "The disappearance of calcium carbonate or the evolution of carbon dioxide"],
+    ["Two principal ways to determine a rate", "Measure the amount used up or formed in a given time, or the time taken for a given amount to be used up or formed"],
+    ["What happens to bonds during a reaction?", "Bonds between reactant particles break and new bonds are built to form products"],
+    ["What must reactant particles do for bonds to break and form?", "Collide with one another"],
+    ["The four factors that affect the rate of reactions", "Surface area, temperature, concentration (pressure for gases), presence of catalysts"],
+    ["Why does a split log burn more easily than a large log?", "The small splints have a larger surface area"],
+    ["Why do physicians advise us to chew food well?", "To increase the surface area for easy digestion"],
+    ["Where does a solid react with a liquid or gas?", "Only on the surface of the solid"],
+    ["Surface area of a 2 cm marble cube", "6 × (2 cm × 2 cm) = 24 cm²"],
+    ["Total surface area of 8 cubes of side 1 cm", "8 × 6 × (1 cm × 1 cm) = 48 cm²"],
+    ["Activity 17.1: which reacts faster, CaCO₃ chips or powder?", "The powder: gas bubbles evolve faster and it disappears first"],
+    ["Activity 17.1: what must be equal?", "Equal masses of chips and powder, equal volumes of acid"],
+    ["Why does a larger surface area increase the rate?", "The number of collisions between reactant particles increases"],
+    ["Why do refrigerators keep food unspoilt?", "Rates of biochemical reactions are reduced at low temperatures"],
+    ["Sugar dissolves more readily in which water?", "Hot water"],
+    ["Activity 17.2 uses which solution and which metal?", "Very dilute potassium permanganate, acidified with sulphuric acid, and cleaned iron nails"],
+    ["Activity 17.2: what is measured?", "The time for the colour to disappear in each tube"],
+    ["Activity 17.2: result in the heated tube", "It decolourises in less time"],
+    ["How does a higher temperature increase the rate?", "Particles have more kinetic energy, so there are more collisions per unit time"],
+    ["Activity 17.3: volumes of dilute HCl used", "2.5 ml, 5.0 ml and 7.5 ml, each made up with water to the 15 ml mark"],
+    ["Activity 17.3: why mark 15 ml with a rubber band?", "So that the final volume in every tube is the same"],
+    ["Activity 17.3: which tube fizzes fastest?", "The one with 7.5 ml of hydrochloric acid (highest concentration)"],
+    ["Activity 17.3: what must the magnesium pieces have?", "Equal surface area (cleaned ribbon)"],
+    ["Why does higher concentration increase the rate?", "More reactant particles in a unit volume, so more collisions per unit time"],
+    ["How can the rate of a reaction of gases be increased?", "By increasing the pressure"],
+    ["Fig. 17.1: same mass in a smaller volume B. Which is faster?", "B, because it has higher pressure and more collisions per unit time"],
+    ["Define a catalyst", "A substance that increases the rate of a reaction without being chemically consumed"],
+    ["Activity 17.4: catalyst and reactant", "Manganese dioxide (0.2 g) and fresh hydrogen peroxide"],
+    ["Equation for hydrogen peroxide breaking down", "2H₂O₂(aq) → 2H₂O(l) + O₂(g)"],
+    ["Activity 17.4: how do we show MnO₂ was not consumed?", "Filter, dry and weigh the residue: the mass is still the same"],
+    ["What are inhibitors?", "Substances that reduce the rate of reactions"],
+    ["An inhibitor for the dissociation of hydrogen peroxide", "A few drops of sulphuric acid"],
+    ["How much catalyst is needed?", "A small amount is sufficient for a large amount of reactants"],
+    ["Is one catalyst good for every reaction?", "No, catalysts are specific for each reaction"],
+    ["Can a catalyst change during a reaction?", "It is not chemically changed, though its physical nature may change"],
+    ["Catalyst in the Haber process (ammonia)", "Porous iron"],
+    ["Catalyst in the contact method (sulphuric acid)", "Vanadium pentoxide"],
+    ["Catalyst for nitric acid by oxidizing ammonia", "Platinum"],
+    ["Catalyst for margarine by hydrogenation of unsaturated fats", "Nickel"],
+    ["What are enzymes?", "Biological catalysts for reactions like respiration, digestion, photosynthesis and protein synthesis"],
+    ["Synthetic biological catalysts are used as what?", "Detergents"],
+    ["What does a catalytic converter do?", "Converts pollutant gases like CO and NO into non pollutant gases"],
+    ["Catalytic converter reactions", "2CO + O₂ → 2CO₂ and 2NO + 2CO → N₂ + 2CO₂"],
+    ["Exercise data: CaCO₃ used up in the first minute, chips and powder", "Chips 2.1 g, powder 3.1 g"],
+    ["Exercise data: when is all 4.8 g used up?", "Powder after 6 minutes, chips after 10 minutes"]
+  ],
+  "game": {
+    "name": "Speed It Up",
+    "bins": [
+      {"id": "sa", "label": "Surface area", "color": "#f2a516"},
+      {"id": "temp", "label": "Temperature", "color": "#e2365b"},
+      {"id": "conc", "label": "Concentration or pressure", "color": "#1f9d55"},
+      {"id": "cat", "label": "Catalyst or inhibitor", "color": "#d98a1c"},
+      {"id": "slow", "label": "Slow reaction", "color": "#7a5af8"},
+      {"id": "fast", "label": "Fast reaction", "color": "#2f6fd6"}
+    ],
+    "items": [
+      ["Splitting a log into small splints", "sa"],
+      ["Chewing food well", "sa"],
+      ["CaCO₃ powder instead of chips", "sa"],
+      ["Cutting a marble cube into 8 small cubes", "sa"],
+      ["24 cm² becomes 48 cm²", "sa"],
+      ["A solid reacts only on its surface", "sa"],
+      ["Activity 17.1", "sa"],
+      ["Physical nature of reactants", "sa"],
+      ["Chips take 10 min, powder 6 min", "sa"],
+      ["Keeping food in a refrigerator", "temp"],
+      ["Deep freezer keeps food unspoilt", "temp"],
+      ["Sugar dissolves faster in hot water", "temp"],
+      ["Heating acidified KMnO₄ with an iron nail", "temp"],
+      ["Activity 17.2", "temp"],
+      ["Particles gain more kinetic energy", "temp"],
+      ["Heated tube decolourises first", "temp"],
+      ["7.5 ml HCl instead of 2.5 ml", "conc"],
+      ["Activity 17.3", "conc"],
+      ["More particles in a unit volume", "conc"],
+      ["Same mass of gas in a smaller volume", "conc"],
+      ["Increasing the pressure of gaseous reactants", "conc"],
+      ["Box B in Fig. 17.1", "conc"],
+      ["Mg ribbon fizzes faster in stronger acid", "conc"],
+      ["Acid made up with water to the 15 ml mark", "conc"],
+      ["Manganese dioxide in hydrogen peroxide", "cat"],
+      ["Porous iron in the Haber process", "cat"],
+      ["Vanadium pentoxide in the contact method", "cat"],
+      ["Platinum for nitric acid", "cat"],
+      ["Nickel for margarine", "cat"],
+      ["Enzymes", "cat"],
+      ["Catalytic converter", "cat"],
+      ["A few drops of sulphuric acid in H₂O₂", "cat"],
+      ["Activity 17.4", "cat"],
+      ["MnO₂ still weighs 0.2 g", "cat"],
+      ["Not chemically consumed", "cat"],
+      ["Synthetic biological catalysts in detergents", "cat"],
+      ["Rusting of iron", "slow"],
+      ["Ripening of fruits", "slow"],
+      ["Digestion of food", "slow"],
+      ["Combustion of petrol", "fast"],
+      ["Zinc reacting with dilute acid", "fast"],
+      ["Blasting of a cracker", "fast"]
+    ]
+  }
+}

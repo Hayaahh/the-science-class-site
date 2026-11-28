@@ -1,0 +1,168 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 14 exercises, page 60, Q1",
+  "q": "(1) Mention the differences between sexual reproduction and asexual reproduction. [Table to fill as printed: Sexual Reproduction | Asexual Reproduction]",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 14 exercises, page 60, Q2",
+  "q": "(2) State the structures associated with vegetative propagation of plants with examples.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 14 exercises, page 60, Q3",
+  "q": "(3) Mention some practical problems that you may face in grafting plants.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 14 exercises, page 60, Q4",
+  "q": "(4) \"Vegetative propagation is more suitable than sexual reproduction for a better yield in plants\". Clarify this idea.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 14 exercises, page 60, Q5",
+  "q": "(5) Name the main parts of a flower and write down their functions. [Columns as printed: Plant part | Functions, with four dotted rows]",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb6",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 14 exercises, page 60, Q6",
+  "q": "(6) What are the advantages of cross-pollination when compared with self-pollination?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb7",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 14 exercises, page 60, Q7",
+  "q": "(7) Write down the problems that may arise if dispersal of fruits and seeds does not occur.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb8",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 14 exercises, page 60, Q8",
+  "q": "(8) Enlist the changes in males and females during puberty. [Table to fill as printed: Changes occur in males | Changes occur in females]",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb9",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 14 exercises, page 61, Q9",
+  "q": "(9) Given below is a diagram of a female reproductive system. Name the parts indicated. [Diagram in the book: front view of the uterus, fallopian tubes and ovaries, labelled A to D]",
+  "parts": [
+   {
+    "q": "A"
+   },
+   {
+    "q": "B"
+   },
+   {
+    "q": "C"
+   },
+   {
+    "q": "D"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb10",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 14 exercises, page 61, Q10",
+  "q": "(10) Given below is a diagram of a male reproductive system. Name the parts indicated. [Diagram in the book: side view, label lines numbered 1 to 11]",
+  "parts": [
+   {
+    "q": "1"
+   },
+   {
+    "q": "2"
+   },
+   {
+    "q": "3"
+   },
+   {
+    "q": "4"
+   },
+   {
+    "q": "5"
+   },
+   {
+    "q": "6"
+   },
+   {
+    "q": "7"
+   },
+   {
+    "q": "8"
+   },
+   {
+    "q": "9"
+   },
+   {
+    "q": "10"
+   },
+   {
+    "q": "11"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb11",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 14 exercises, page 62, Q11",
+  "q": "(11) A line diagram of a typical flower is given below. Name the parts indicated. [Diagram in the book: longitudinal section of a flower, labelled A to J; I and J are brackets]",
+  "parts": [
+   {
+    "q": "A"
+   },
+   {
+    "q": "B"
+   },
+   {
+    "q": "C"
+   },
+   {
+    "q": "D"
+   },
+   {
+    "q": "E"
+   },
+   {
+    "q": "F"
+   },
+   {
+    "q": "G"
+   },
+   {
+    "q": "H"
+   },
+   {
+    "q": "I"
+   },
+   {
+    "q": "J"
+   }
+  ],
+  "answer": null
+ }
+]

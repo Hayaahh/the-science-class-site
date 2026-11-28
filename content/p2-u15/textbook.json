@@ -1,0 +1,109 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 15, Exercise 15.1, page 71, Q1",
+  "q": "(1) The pressure exerted at the bottom of a container due to a liquid inside it is 1500 Pa. What is meant by \"the pressure is 1500 pa\"?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 15, Exercise 15.1, page 71, Q2",
+  "q": "(2) Find the pressure exerted by a mercury column of height 10 cm. (Density of mercury is 13600 kg m⁻³).",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 15, Exercise 15.1, page 71, Q3",
+  "q": "(3) The depth of a pond is 1.5 m. Calculate the pressure caused by the water at the bottom of the pond.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 15, Exercise 15.1, page 71, Q4",
+  "q": "(4) The depth at a certain point in the sea is 1 km. Find the pressure exerted by sea water at the bottom of the sea at that point. (Density of sea water is 1050 kg m⁻³.)",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 15, Exercise 15.1, page 71, Q5",
+  "q": "(5) A tank with a length 5 m, width 3 m and depth 2 m is filled with a liquid of density 800 kg m⁻³.",
+  "parts": [
+   {
+    "q": "(a) What is the pressure at the bottom of the tank due to the liquid ?"
+   },
+   {
+    "q": "(b) What is the force acting on the bottom of the tank due to that pressure?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb6",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 15 exercises (Exercise 15.2), page 84, Q1",
+  "q": "(1)",
+  "parts": [
+   {
+    "q": "(i) The depth of a reservoir is 1.2 m. Calculate the pressure at the bottom of the pond due to the water. (g = 10 m s⁻², density of water = 1000 kg m⁻³)"
+   },
+   {
+    "q": "(ii) Find the force exerted by the water on an area of 200 cm² at the bottom of the reservoir."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb7",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 15 exercises (Exercise 15.2), page 84, Q2",
+  "q": "(2)",
+  "parts": [
+   {
+    "q": "(i) Describe a simple experiment to demonstrate that 'the pressure in a liquid increases with increasing depth'."
+   },
+   {
+    "q": "(ii) Write down a simple experiment to find out whether the pressure inside a balloon is less than or greater than the atmospheric pressure."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb8",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 15 exercises (Exercise 15.2), page 84, Q3",
+  "q": "(3)",
+  "parts": [
+   {
+    "q": "(i) The atmospheric pressure at the sea level is 76 cm Hg. How much is this pressure in Pascals?"
+   },
+   {
+    "q": "(ii) What is the height of a water column that exerts the same pressure as the above pressure?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb9",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 15 exercises (Exercise 15.2), page 84, Q4",
+  "q": "(4)",
+  "parts": [
+   {
+    "q": "(i) Write down Archimedes' principle."
+   },
+   {
+    "q": "(ii) The weight of a piece of metal in air is 20 N. When it is completely immersed in water, its apparent weight is 5 N. (a) What is the upward thrust exerted on the piece of metal by water? (b) What is the weight of the water displaced by the piece of metal when it is completely immersed in water?"
+   }
+  ],
+  "answer": null
+ }
+]
