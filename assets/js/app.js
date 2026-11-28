@@ -228,7 +228,7 @@
       <div class="panel authcard">
         <h1>${isT ? (tSetup ? "Set up the class view" : "Admin log in") : isUp ? "Create your account" : "Welcome back"}</h1>
         <p class="muted" style="margin:0">${isT ? (tSetup ? "Make the teacher account for this class." : "Log in to see your class.") : isUp ? "Pick a display name. A nickname is fine." : "Log in with your display name."}</p>
-        <div class="note">${isUp || tSetup ? "Only a display name and grade are kept. Do not use your full name, phone number or email." : "This demo keeps accounts on this device only."}</div>
+        <div class="note">${isUp || tSetup ? "Only a display name and grade are kept. Do not use your full name, phone number or email." : (S.mode === "local-demo" ? "This demo keeps accounts on this device only." : "Log in with the name and password for this class.")}</div>
         <form id="f" novalidate>
           <label class="field"><span>Display name</span><input name="displayName" autocomplete="username" maxlength="24" required></label>
           ${isUp ? `<label class="field"><span>Grade</span><select name="grade"><option value="10" selected>Grade 10</option><option value="11">Grade 11</option></select></label>` : ""}
@@ -616,7 +616,7 @@
           <p class="err" id="err" role="alert"></p>
           <button class="btn teal">Save changes</button>
         </form>
-        <p class="tiny" style="margin-top:16px">We keep only your display name and grade. In this version they stay on this device.</p>
+        <p class="tiny" style="margin-top:16px">We keep only your display name and grade.</p>
         <button class="btn ghost" id="lo" style="margin-top:8px">Log out</button>
       </div>`);
     $$('input[name="avatar"]').forEach(r => r.onchange = () => $$('input[name="avatar"]').forEach(x => x.nextElementSibling.style.outline = x.checked ? "3px solid var(--ink)" : "none"));
@@ -637,9 +637,10 @@
         <div class="mini" aria-label="${UL} parts">${PARTS.map(pt => { const pc = partPct(L, pt.id, lp[pt.id]); return `<i class="${pc >= 1 ? "on" : pc > 0 ? "half" : ""}" title="${pt.label}"></i>`; }).join("")}</div></div>
         <div class="pts">${(r.rewards.points || {})[mk] || 0}<small>points</small></div></summary>
         <div class="partgrid" style="margin-top:12px">${PARTS.map(pt => `<div class="partcell t-${pt.tone}" style="box-shadow:none;background:var(--paper)"><span class="nm">${pt.label}</span><div class="bar"><i style="width:${Math.round(partPct(L, pt.id, lp[pt.id]) * 100)}%"></i></div><span class="sv">${esc(partSummary(L, pt.id, lp[pt.id]))}</span></div>`).join("")}</div></details>`;
-    }).join("") : `<div class="empty">No students on this device yet. Students sign up from the first screen.</div>`;
+    }).join("") : `<div class="empty">${S.mode === "local-demo" ? "No students on this device yet. Students sign up from the first screen." : "No students yet. Students create an account from the first screen."}</div>`;
     const top = lb[0];
-    await shell("#/admin", `<div class="demo-banner" role="note">${I.info}<span>Demo on this device. Student accounts, progress and announcements are saved in this browser only. Students on other phones will not show here until the site is connected to a real backend.</span></div>
+    const demoNote = S.mode === "local-demo" ? `<div class="demo-banner" role="note">${I.info}<span>Demo on this device. Student accounts, progress and announcements are saved in this browser only. Students on other phones will not show here until the site is connected to a real backend.</span></div>` : "";
+    await shell("#/admin", `${demoNote}
       <div class="pagehead"><h1>Your class</h1><p>${rows.length} student${rows.length === 1 ? "" : "s"}. Tap a student to see each part.</p>
         ${ids.length > 1 ? `<label class="field" style="max-width:420px;margin-top:12px"><span>Showing</span><select id="unitpick">${ids.map(id => `<option value="${id}"${id === L.id ? " selected" : ""}>${esc(unitLabel(id))}: ${esc(LESSONS[id].title)}</option>`).join("")}</select></label>` : ""}</div>
       <div class="statgrid" style="margin-top:16px">

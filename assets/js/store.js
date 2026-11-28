@@ -169,6 +169,72 @@
     _monthKey: monthKey
   };
 
+  /* When the page is served with the class API, every phone shares one class.
+     Opening the file directly, or the sample class, stays on this browser. */
+  const TOKEN = "tsc.v1.token";
+  let API = "";
+  let remoteOn = false;
+  let decided = false;
+  function authToken() { try { return localStorage.getItem(TOKEN) || ""; } catch (e) { return ""; } }
+  function setAuthToken(t) { try { if (t) localStorage.setItem(TOKEN, t); else localStorage.removeItem(TOKEN); } catch (e) {} }
+  async function ready() {
+    if (memOnly || decided) return;
+    decided = true;
+    const base = window.TSC_API || (location.protocol !== "file:" ? location.origin + "/api" : "");
+    if (!base) return;
+    try {
+      const r = await fetch(base + "/health", { cache: "no-store" });
+      if (r.ok) { API = base; remoteOn = true; }
+    } catch (e) {}
+  }
+  async function call(op, args) {
+    const headers = { "Content-Type": "application/json" };
+    const t = authToken();
+    if (t) headers.Authorization = "Bearer " + t;
+    let r, data;
+    try {
+      r = await fetch(API, { method: "POST", headers, body: JSON.stringify({ op, args: args || {} }) });
+      data = await r.json();
+    } catch (e) { throw new Error("Could not reach the class. Check your connection and try again."); }
+    if (!r.ok || data.error) throw new Error(data.error || "Could not reach the class.");
+    if (Object.prototype.hasOwnProperty.call(data, "token")) setAuthToken(data.token || "");
+    return data.result;
+  }
+  const remote = {
+    ensureAdmin: () => call("ensureAdmin"),
+    teacherExists: () => call("teacherExists"),
+    signUp: body => call("signUp", body),
+    logIn: body => call("logIn", body),
+    logOut: async () => { try { await call("logOut"); } finally { setAuthToken(""); } },
+    currentUser: () => call("currentUser"),
+    updateProfile: (userId, patch) => call("updateProfile", Object.assign({ userId }, patch)),
+    getProgress: userId => call("getProgress", { userId }),
+    savePart: (userId, lessonId, part, data) => call("savePart", { userId, lessonId, part, data }),
+    getRewards: userId => call("getRewards", { userId }),
+    addReward: (userId, kind, item) => call("addReward", { userId, kind, item }),
+    addPoints: (userId, n) => call("addPoints", { userId, n }),
+    logActivity: (userId, text) => call("logActivity", { userId, text }),
+    recentActivity: limit => call("recentActivity", { limit }),
+    listStudents: () => call("listStudents"),
+    leaderboard: month => call("leaderboard", { month }),
+    listAnnouncements: () => call("listAnnouncements"),
+    postAnnouncement: (authorId, text) => call("postAnnouncement", { authorId, text }),
+    deleteAnnouncement: id => call("deleteAnnouncement", { id })
+  };
+
+  const store = new Proxy(local, {
+    get(target, prop) {
+      if (prop === "mode") return remoteOn && !memOnly ? "class" : "local-demo";
+      const value = target[prop];
+      if (prop === "_seed" || prop === "_monthKey" || typeof value !== "function") return value;
+      return async function (...args) {
+        await ready();
+        if (remoteOn && !memOnly && remote[prop]) return remote[prop](...args);
+        return value.apply(target, args);
+      };
+    }
+  });
+
   window.TSC = window.TSC || {};
-  window.TSC.store = local;
+  window.TSC.store = store;
 })();
