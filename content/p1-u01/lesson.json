@@ -1,0 +1,173 @@
+{
+  "id": "p1-u01",
+  "book": 1,
+  "unit": 1,
+  "title": "Chemical basis of life",
+  "subject": "Biology",
+  "pages": "Textbook pages 1 to 22",
+  "short": {
+    "intro": "Living things are built from about 25 of the 92 elements. Mostly C, H, O and N.",
+    "branches": [
+      { "id": "elements", "label": "Elements", "color": "#0f8a8c", "points": [
+        "About 25 of 92 elements are in living bodies",
+        "Top 4: C, H, O, N",
+        "Body by mass: O 65%, C 18%, H 10%, N 3%",
+        "Organic = contains carbon; inorganic = no carbon",
+        "CO₂, CO, carbonates, bicarbonates: carbon but inorganic"
+      ]},
+      { "id": "carbs", "label": "Carbohydrates", "color": "#f2a516", "points": [
+        "C, H, O with H : O = 2 : 1; Cₓ(H₂O)ᵧ",
+        "Mono: glucose, fructose, galactose (C₆H₁₂O₆)",
+        "Di: maltose, sucrose, lactose (C₁₂H₂₂O₁₁)",
+        "Poly: starch, cellulose, glycogen (C₆H₁₀O₅)ₙ",
+        "Plants store starch; animals store glycogen",
+        "Main energy source"
+      ]},
+      { "id": "proteins", "label": "Proteins", "color": "#e2365b", "points": [
+        "C, H, O, N always; sometimes S",
+        "17% of the adult human body",
+        "Polymer of amino acids (20 kinds); simplest is glycine",
+        "Enzymes, hormones, antibodies, keratin",
+        "Biuret test: purple"
+      ]},
+      { "id": "lipids", "label": "Lipids", "color": "#d98a1c", "points": [
+        "Fats are solid, oils are liquid at room temperature",
+        "C, H, O but much less O than carbohydrates",
+        "Fatty acids + glycerol → lipid + water",
+        "Insulate, protect organs, save water (cutin)",
+        "Sudan III: red fat globules"
+      ]},
+      { "id": "nucleic", "label": "Nucleic acids", "color": "#7a5af8", "points": [
+        "C, H, O, N and P",
+        "Polymer of nucleotides",
+        "Nucleotide = base + pentose sugar + phosphate",
+        "DNA: passes on genetic characteristics",
+        "RNA: protein synthesis"
+      ]},
+      { "id": "water", "label": "Water", "color": "#2f6fd6", "points": [
+        "About 2/3 of body weight",
+        "Good solvent: medium for reactions",
+        "Coolant: high specific heat capacity",
+        "Cohesion and adhesion: moves water up plants",
+        "Ice floats, so water below stays liquid"
+      ]},
+      { "id": "minerals", "label": "Minerals", "color": "#1f9d55", "points": [
+        "7% of body weight; 3/4 of it is Ca and P",
+        "Macro: needed in large amounts; trace: small amounts",
+        "Iron: haemoglobin; lack causes anaemia",
+        "Iodine: thyroxin",
+        "Plants: N lack = chlorosis in mature leaves"
+      ]},
+      { "id": "vitamins", "label": "Vitamins", "color": "#ff7a1a", "points": [
+        "Water soluble: B, C",
+        "Fat soluble: A, D, E, K",
+        "A: night blindness; C: scurvy; D: rickets",
+        "B: beriberi; K: delayed blood clotting",
+        "Some B vitamins are made by gut bacteria"
+      ]}
+    ],
+    "terms": [
+      ["Bio molecules", "Organic compounds that build up living matter"],
+      ["Monosaccharide", "Structural unit of carbohydrates; a simple sugar"],
+      ["Hydrolysis", "Breaks a disaccharide or polysaccharide back into its monosaccharides"],
+      ["Polymerisation", "Many monosaccharides join to form a polysaccharide"],
+      ["Enzyme", "A protein that speeds up biochemical reactions"],
+      ["Essential amino acids", "Amino acids the body cannot make, so we eat them"],
+      ["Nucleotide", "Unit of nucleic acids: base, pentose sugar, phosphate"],
+      ["Trace element", "A mineral needed in small amounts"],
+      ["Deficiency symptoms", "Signs shown when an element or vitamin is not there in the correct amount"]
+    ],
+    "tests": [
+      { "name": "Starch", "reagent": "Iodine solution", "result": "Purplish blue", "from": "#c9a227", "to": "#3b2e83" },
+      { "name": "Glucose", "reagent": "Benedict solution + heat", "result": "Brick red precipitate", "from": "#2f6fd6", "to": "#a63a1d" },
+      { "name": "Sucrose", "reagent": "Dilute H₂SO₄ + heat, then Benedict", "result": "Brick red precipitate", "from": "#2f6fd6", "to": "#a63a1d" },
+      { "name": "Protein", "reagent": "NaOH, then CuSO₄ (biuret)", "result": "Purple", "from": "#6fa8dc", "to": "#7b2cbf" },
+      { "name": "Lipid", "reagent": "Sudan III", "result": "Red fat globules", "from": "#f6e7a1", "to": "#d62828" },
+      { "name": "Water", "reagent": "Anhydrous cobalt chloride", "result": "Blue turns pink", "from": "#2f6fd6", "to": "#f28ab2" }
+    ]
+  },
+  "flashcards": [
+    ["How many elements are found in the living body?", "About 25 of the 92 elements in nature"],
+    ["The 4 most common elements in the living body", "Carbon, hydrogen, oxygen, nitrogen"],
+    ["Most abundant element in the human body by mass", "Oxygen, 65%"],
+    ["What is an organic compound?", "A compound that contains carbon"],
+    ["Name inorganic compounds that contain carbon", "Carbon dioxide, carbon monoxide, carbonates, bicarbonates"],
+    ["The 4 main types of bio molecules", "Carbohydrates, proteins, lipids, nucleic acids"],
+    ["General formula of carbohydrates", "Cₓ(H₂O)ᵧ, with H and O in a 2 : 1 ratio"],
+    ["Most abundant organic compound on earth", "Carbohydrate"],
+    ["Structural unit of carbohydrates", "Monosaccharide (a simple sugar)"],
+    ["The sweetest sugar, called fruit sugar", "Fructose"],
+    ["A sugar with no sweet taste", "Galactose"],
+    ["Glucose + Glucose gives", "Maltose + water"],
+    ["Glucose + Fructose gives", "Sucrose + water"],
+    ["Galactose + Glucose gives", "Lactose + water"],
+    ["The only sugar absent in plants", "Lactose"],
+    ["Carbohydrate stored in plants", "Starch"],
+    ["Carbohydrate stored in animals, and where", "Glycogen, in the liver and muscles"],
+    ["Polysaccharide not digested by humans but helps avoid constipation", "Cellulose"],
+    ["Starch test: reagent and result", "Iodine solution, purplish blue"],
+    ["Benedict test colour sequence for glucose", "Blue, green, green yellow, orange, brick red precipitate"],
+    ["Why does sucrose need dilute H₂SO₄ before Benedict?", "Sucrose alone gives no colour change with Benedict; it is heated with dilute acid first"],
+    ["Elements always present in proteins", "C, H, O and N (sometimes S)"],
+    ["Percentage of protein in the mature human body", "17%"],
+    ["Simplest amino acid", "Glycine (R group is H)"],
+    ["What are essential amino acids?", "Amino acids the body cannot make, so they must come from food"],
+    ["Protein in hair and feathers", "Keratin"],
+    ["Biuret test: what is added and the result", "Excess NaOH, then a few drops of CuSO₄; purple colour"],
+    ["What are enzymes?", "Proteins (organic catalysts) that increase the rate of biochemical reactions"],
+    ["Amylase converts starch into", "Maltose"],
+    ["Source of amylase in Activity 1", "Ground germinating green gram (mung) seedlings, filtered"],
+    ["Fats vs oils", "Fats are solid at room temperature; oils are liquid"],
+    ["Lipids are formed from", "Fatty acids + glycerol (water is also formed)"],
+    ["Sudan III test result", "Red fat globules"],
+    ["Wax on plant surfaces that conserves water", "Cutin"],
+    ["Lipid hormones of vertebrates", "Oestrogen, testosterone, cortisone"],
+    ["Saturated vs unsaturated fatty acids", "Saturated: only single C-C bonds, solid. Unsaturated: one or more double bonds, liquid"],
+    ["Elements in nucleic acids", "C, H, O, N and P"],
+    ["The 3 parts of a nucleotide", "Nitrogenous base, pentose sugar, phosphate group"],
+    ["Function of RNA", "Protein synthesis. RNA also stores the genetic information of some viruses"],
+    ["What turns anhydrous copper sulphate from white to blue?", "Water"],
+    ["How much of the body weight of most organisms is water?", "Two thirds (2/3)"],
+    ["Property of water that keeps body temperature steady", "High specific heat capacity (a coolant)"],
+    ["Macro vs trace elements", "Macro: needed in higher amounts. Trace: needed in small amounts"],
+    ["Mineral needed to make haemoglobin", "Iron (lack causes anaemia)"],
+    ["Mineral needed to make thyroxin", "Iodine"],
+    ["Plant: chlorosis in mature leaves means lack of", "Nitrogen"],
+    ["Plant: red and purple patches on leaves means lack of", "Phosphorus"],
+    ["Water soluble vitamins", "Vitamin B and C"],
+    ["Fat soluble vitamins", "Vitamin A, D, E and K"],
+    ["Night blindness and Bitot's patches", "Vitamin A deficiency"],
+    ["Scurvy and bleeding gums", "Vitamin C deficiency"],
+    ["Rickets", "Vitamin D deficiency"],
+    ["Beriberi", "Vitamin B deficiency"],
+    ["Vitamin needed for blood clotting", "Vitamin K"]
+  ],
+  "game": {
+    "name": "Molecule Sort Rush",
+    "bins": [
+      { "id": "carb", "label": "Carbohydrate", "color": "#f2a516" },
+      { "id": "prot", "label": "Protein", "color": "#e2365b" },
+      { "id": "lip", "label": "Lipid", "color": "#d98a1c" },
+      { "id": "nuc", "label": "Nucleic acid", "color": "#7a5af8" },
+      { "id": "vit", "label": "Vitamin", "color": "#ff7a1a" },
+      { "id": "min", "label": "Mineral", "color": "#1f9d55" }
+    ],
+    "items": [
+      ["Glucose", "carb"], ["Fructose", "carb"], ["Galactose", "carb"], ["Maltose", "carb"], ["Sucrose", "carb"], ["Lactose", "carb"],
+      ["Starch", "carb"], ["Cellulose", "carb"], ["Glycogen", "carb"], ["Fruit sugar", "carb"], ["Cₓ(H₂O)ᵧ", "carb"],
+      ["Purplish blue with iodine", "carb"], ["Brick red with Benedict", "carb"], ["Stored in liver and muscles", "carb"],
+      ["Amino acids", "prot"], ["Glycine", "prot"], ["Keratin", "prot"], ["Enzymes", "prot"], ["Antibodies", "prot"],
+      ["Amylase", "prot"], ["Purple in biuret test", "prot"], ["17% of the adult body", "prot"], ["Essential amino acids", "prot"],
+      ["Fats and oils", "lip"], ["Cutin wax", "lip"], ["Fatty acids + glycerol", "lip"], ["Oestrogen", "lip"], ["Testosterone", "lip"],
+      ["Cortisone", "lip"], ["Phospholipids", "lip"], ["Cholesterol", "lip"], ["Red globules with Sudan III", "lip"],
+      ["Hypodermal fat layer", "lip"], ["Saturated fatty acids", "lip"],
+      ["DNA", "nuc"], ["RNA", "nuc"], ["Nucleotide", "nuc"], ["Deoxyribonucleotide", "nuc"], ["Ribonucleotide", "nuc"],
+      ["Base + pentose sugar + phosphate", "nuc"], ["Contains C, H, O, N and P", "nuc"], ["Genetic info of some viruses", "nuc"],
+      ["Night blindness", "vit"], ["Bitot's patches", "vit"], ["Beriberi", "vit"], ["Scurvy", "vit"], ["Rickets", "vit"],
+      ["Makes collagen fibres", "vit"], ["Made by gut bacteria", "vit"], ["Delayed blood clotting", "vit"], ["Fat soluble A, D, E, K", "vit"],
+      ["Makes haemoglobin", "min"], ["Makes thyroxin", "min"], ["Osteoporosis", "min"], ["Opens and closes stomata", "min"],
+      ["Chlorosis in mature leaves", "min"], ["Extra thick leaves", "min"], ["Red and purple leaf patches", "min"],
+      ["Trace element", "min"], ["Leaf tips die", "min"]
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+/* The Science Class house style for lesson notes and papers.
+   Used on the site (inside .tsc-doc) and by the print pages. */
+.tsc-doc{--acc:#1f4e79;font-family:Lexend,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:15.5px;line-height:1.6;color:#1a1a1a;background:#fff}
+.tsc-doc *{box-sizing:border-box}
+.tsc-doc header.tsc{margin:0 0 22px}
+.tsc-doc .brand{font-family:Oswald,"Avenir Next Condensed","Helvetica Neue",Arial,sans-serif;font-weight:500;font-size:14px;color:#000;margin-bottom:12px;letter-spacing:.01em}
+.tsc-doc .rule{height:0;border-top:1px solid #999}
+.tsc-doc header.tsc h1{font-family:Oswald,"Avenir Next Condensed",Arial,sans-serif;text-align:center;font-size:32px;line-height:1.15;font-weight:700;margin:18px 0;color:#000;letter-spacing:.005em}
+.tsc-doc header.tsc .sub{text-align:center;font-size:13px;color:#555;margin:-10px 0 16px}
+.tsc-doc footer.tsc-end{margin-top:40px;break-inside:avoid}
+.tsc-doc footer.tsc-end .brand{margin:12px 0 0}
+.tsc-doc h2{font-family:Oswald,"Avenir Next Condensed",Arial,sans-serif;font-size:22px;line-height:1.25;margin:30px 0 8px;font-weight:600;color:var(--acc);break-after:avoid}
+.tsc-doc h3{font-family:Oswald,"Avenir Next Condensed",Arial,sans-serif;font-size:17.5px;margin:20px 0 6px;font-weight:600;color:#111;break-after:avoid}
+.tsc-doc h3 .tag{font-family:Lexend,Arial,sans-serif;font-size:11.5px;font-weight:700;color:var(--acc);border:1px solid #b9c9da;border-radius:20px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.tsc-doc p{margin:6px 0 10px}
+.tsc-doc ul,.tsc-doc ol{margin:4px 0 12px;padding-left:22px}
+.tsc-doc li{margin:4px 0}
+.tsc-doc li::marker{color:var(--acc)}
+.tsc-doc b,.tsc-doc strong{font-weight:700}
+.tsc-doc .def{margin:8px 0 12px;padding-left:12px;border-left:3px solid var(--acc)}
+.tsc-doc .def b:first-child{color:var(--acc)}
+.tsc-doc .formula{font-size:17px;font-weight:700;margin:10px 0 12px 16px;line-height:1.6}
+.tsc-doc .fig{text-align:center;margin:14px 0;break-inside:avoid}
+.tsc-doc .fig svg{max-width:100%;height:auto}
+.tsc-doc .cap{font-size:13px;color:#555;margin-top:4px}
+.tsc-doc table{border-collapse:collapse;margin:8px 0 14px;width:100%}
+.tsc-doc table.plain td,.tsc-doc table.plain th{padding:4px 14px 4px 0;text-align:left;vertical-align:top;border:none}
+.tsc-doc table.plain tr+tr td{border-top:1px solid #eee}
+.tsc-doc table.grid th,.tsc-doc table.grid td{border:1px solid #c9d3dc;padding:6px 8px;text-align:left;vertical-align:top;font-size:15px}
+.tsc-doc table.grid th{background:#eef3f8;color:var(--acc);font-weight:700}
+.tsc-doc tr{break-inside:avoid}
+.tsc-doc .small{font-size:13.5px;color:#555}
+.tsc-doc .two{display:flex;gap:24px;align-items:flex-start}
+.tsc-doc .two>div{flex:1;min-width:0}
+.tsc-doc .keep{break-inside:avoid}
+.tsc-doc .test{margin:10px 0 14px;padding:10px 12px;border:1px solid #c9d3dc;border-radius:6px}
+.tsc-doc .test .obs{display:inline-block;margin-top:4px;color:#123a5c}
+.tsc-doc .bene{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tsc-doc .bene span{color:#fff;font-size:12.5px;font-weight:700;padding:3px 8px;border-radius:4px}
+.tsc-doc ul.trap li::marker{content:"!  ";font-weight:800}
+/* papers */
+.tsc-doc .q{display:flex;gap:10px;margin:0 0 14px;break-inside:avoid}
+.tsc-doc .q .qn{min-width:30px;font-weight:700}
+.tsc-doc .q .qb{flex:1;min-width:0}
+.tsc-doc .q .opts{display:grid;grid-template-columns:1fr 1fr;gap:2px 18px;margin:4px 0 0 2px}
+.tsc-doc .q .src{font-size:12.5px;color:#555;font-style:italic;margin-top:3px}
+.tsc-doc .q .part{margin:3px 0}
+.tsc-doc .q .mk{color:#555;font-size:13px;white-space:nowrap}
+.tsc-doc .lines{border-bottom:1px dotted #aaa;height:22px}
+.tsc-doc h2.page{break-before:page}
+.tsc-doc .ans li{margin:3px 0;break-inside:avoid}
+.tsc-doc .instr{font-size:14px;color:#333;border:1px solid #c9d3dc;border-radius:6px;padding:8px 12px;margin:0 0 16px}
+@media (max-width:560px){
+  .tsc-doc{font-size:15.5px}
+  .tsc-doc header.tsc h1{font-size:27px}
+  .tsc-doc .two{display:block}
+  .tsc-doc table.grid th,.tsc-doc table.grid td{font-size:14px;padding:5px 6px}
+  .tsc-doc .q .opts{grid-template-columns:1fr}
+}

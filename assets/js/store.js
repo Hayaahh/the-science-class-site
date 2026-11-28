@@ -1,0 +1,147 @@
+/* The Science Class: data layer.
+ *
+ * Every read and write in the app goes through TSC.store. This version keeps
+ * everything in localStorage on ONE device (demo mode). To move to a real
+ * backend (for example Supabase), replace the functions in `local` below with
+ * calls to the backend and keep the same names, arguments and return shapes.
+ * All functions return Promises so a network backend can drop in unchanged.
+ *
+ * Personal data kept: display name, grade, and a hashed password. Nothing else.
+ */
+(function () {
+  "use strict";
+  const NS = "tsc.v1.";
+  const mem = {};
+  let memOnly = false; /* preview pages run on an in-memory demo class and never touch storage */
+  const ls = {
+    get(k, d) {
+      if (memOnly) return k in mem ? mem[k] : d;
+      try { const v = localStorage.getItem(NS + k); return v == null ? (k in mem ? mem[k] : d) : JSON.parse(v); }
+      catch (e) { return k in mem ? mem[k] : d; }
+    },
+    set(k, v) { mem[k] = v; if (memOnly) return; try { localStorage.setItem(NS + k, JSON.stringify(v)); } catch (e) { /* private mode: memory only */ } },
+    del(k) { delete mem[k]; if (memOnly) return; try { localStorage.removeItem(NS + k); } catch (e) {} }
+  };
+
+  async function hash(text) {
+    const s = "tsc-salt:" + text;
+    try {
+      if (window.crypto && crypto.subtle) {
+        const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+        return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+      }
+    } catch (e) {}
+    let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0;
+    return "d" + (h >>> 0).toString(16);
+  }
+  const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+  const norm = n => String(n || "").trim().replace(/\s+/g, " ");
+  const monthKey = (d = new Date()) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0");
+
+  /* ---------- localStorage implementation ---------- */
+  const local = {
+    mode: "local-demo",
+
+    async signUp({ displayName, grade, password, role }) {
+      displayName = norm(displayName);
+      if (displayName.length < 2) throw new Error("Pick a display name with at least 2 letters.");
+      if (!password || password.length < 4) throw new Error("Use a password with at least 4 characters.");
+      const users = ls.get("users", []);
+      if (users.some(u => u.displayName.toLowerCase() === displayName.toLowerCase()))
+        throw new Error("That name is taken on this device. Try adding a number or a nickname.");
+      const user = { id: uid(), displayName, grade: grade || "10", role: role || "student", created: Date.now(), avatar: Math.floor(Math.random() * 6) };
+      users.push(user); ls.set("users", users);
+      const pw = ls.get("pw", {}); pw[user.id] = await hash(password); ls.set("pw", pw);
+      ls.set("session", user.id);
+      return user;
+    },
+
+    async logIn({ displayName, password }) {
+      const users = ls.get("users", []);
+      const u = users.find(x => x.displayName.toLowerCase() === norm(displayName).toLowerCase());
+      if (!u) throw new Error("No account with that name on this device. Check the spelling or sign up.");
+      const pw = ls.get("pw", {});
+      if (pw[u.id] !== await hash(password)) throw new Error("That password does not match. Try again.");
+      ls.set("session", u.id);
+      return u;
+    },
+
+    async logOut() { ls.del("session"); },
+
+    async currentUser() {
+      const id = ls.get("session", null); if (!id) return null;
+      return ls.get("users", []).find(u => u.id === id) || null;
+    },
+
+    async updateProfile(userId, patch) {
+      const users = ls.get("users", []);
+      const u = users.find(x => x.id === userId); if (!u) throw new Error("Account not found.");
+      if (patch.displayName != null) {
+        const n = norm(patch.displayName);
+        if (n.length < 2) throw new Error("Pick a display name with at least 2 letters.");
+        if (users.some(x => x.id !== userId && x.displayName.toLowerCase() === n.toLowerCase())) throw new Error("That name is taken on this device.");
+        u.displayName = n;
+      }
+      if (patch.grade != null) u.grade = String(patch.grade);
+      if (patch.avatar != null) u.avatar = patch.avatar;
+      ls.set("users", users); return u;
+    },
+
+    async teacherExists() { return ls.get("users", []).some(u => u.role === "teacher"); },
+
+    /* progress: { [lessonId]: { notes:{done,pct}, short:{done}, past:{done,revealed}, bank:{done,...}, flash:{boxes:{}, done}, game:{best, plays}, quiz:{best, last, attempts} } } */
+    async getProgress(userId) { return ls.get("progress." + userId, {}); },
+    async savePart(userId, lessonId, part, data) {
+      const all = ls.get("progress." + userId, {});
+      all[lessonId] = all[lessonId] || {};
+      all[lessonId][part] = Object.assign({}, all[lessonId][part] || {}, data, { at: Date.now() });
+      ls.set("progress." + userId, all);
+      return all[lessonId][part];
+    },
+
+    /* rewards: { flowers:[{id, reason, at}], stickers:[{id, at}], badges:[{id, at}], points:{[month]:n} } */
+    async getRewards(userId) { return ls.get("rewards." + userId, { flowers: [], stickers: [], badges: [], points: {} }); },
+    async addReward(userId, kind, item) {
+      const r = await local.getRewards(userId);
+      r[kind] = r[kind] || [];
+      r[kind].push(Object.assign({ at: Date.now() }, item));
+      ls.set("rewards." + userId, r); return r;
+    },
+    async addPoints(userId, n) {
+      const r = await local.getRewards(userId);
+      const m = monthKey(); r.points = r.points || {}; r.points[m] = (r.points[m] || 0) + n;
+      ls.set("rewards." + userId, r); return r.points[m];
+    },
+
+    async logActivity(userId, text) {
+      const a = ls.get("activity", []); a.unshift({ userId, text, at: Date.now() });
+      ls.set("activity", a.slice(0, 200));
+    },
+    async recentActivity(limit = 20) { return ls.get("activity", []).slice(0, limit); },
+
+    /* teacher views */
+    async listStudents() {
+      const users = ls.get("users", []).filter(u => u.role === "student");
+      return Promise.all(users.map(async u => ({ user: u, progress: await local.getProgress(u.id), rewards: await local.getRewards(u.id) })));
+    },
+    async leaderboard(month = monthKey()) {
+      const rows = await local.listStudents();
+      return rows.map(r => ({ user: r.user, points: (r.rewards.points || {})[month] || 0 }))
+        .sort((a, b) => b.points - a.points);
+    },
+    async listAnnouncements() { return ls.get("announcements", []); },
+    async postAnnouncement(authorId, text) {
+      text = String(text || "").trim(); if (!text) throw new Error("Write something before posting.");
+      const a = ls.get("announcements", []); a.unshift({ id: uid(), authorId, text, at: Date.now() });
+      ls.set("announcements", a); return a[0];
+    },
+    async deleteAnnouncement(id) { ls.set("announcements", ls.get("announcements", []).filter(a => a.id !== id)); },
+
+    /* used only by preview pages: seed a demo class in memory */
+    _seed(data) { memOnly = true; Object.keys(data).forEach(k => { mem[k] = data[k]; }); },
+    _monthKey: monthKey
+  };
+
+  window.TSC = window.TSC || {};
+  window.TSC.store = local;
+})();
