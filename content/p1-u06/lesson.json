@@ -1,0 +1,656 @@
+{
+ "id": "p1-u06",
+ "book": 1,
+ "unit": 6,
+ "title": "Structure and functions of the plant and animal cell",
+ "subject": "Biology",
+ "pages": "Textbook pages 110 to 122",
+ "short": {
+  "intro": "The cell is the structural and functional unit of life. Organelles inside it share the work.",
+  "branches": [
+   {
+    "id": "theory",
+    "label": "Cell theory",
+    "color": "#0f8a8c",
+    "points": [
+     "1665: Robert Hooke saw cells in a section of a cork",
+     "Cell theory: Schleiden, Schwann and Virchow",
+     "Cell = structural and functional unit of life",
+     "All organisms are made of one or more cells",
+     "New cells come from pre-existing cells"
+    ]
+   },
+   {
+    "id": "concept",
+    "label": "Concept of the cell",
+    "color": "#2f6fd6",
+    "points": [
+     "Smallest structural unit of the living body",
+     "Unicellular: one cell; multicellular: many cells",
+     "Red blood cells carry oxygen; neurons carry impulses",
+     "Cells differ in shape, size and function",
+     "Most need a light microscope to be seen"
+    ]
+   },
+   {
+    "id": "slides",
+    "label": "Making slides",
+    "color": "#d98a1c",
+    "points": [
+     "Animal: cheek cells scraped with a yoghurt spoon",
+     "Plant: onion peel kept in a watch glass of water",
+     "Move the onion peel with a paint brush",
+     "Drop of water on the slide, then a cover slip",
+     "No air bubbles under the cover slip"
+    ]
+   },
+   {
+    "id": "compare",
+    "label": "Plant vs animal",
+    "color": "#1f9d55",
+    "points": [
+     "Typical cell: all organelles; not found in nature",
+     "Plant only: cell wall, chloroplast, large central vacuole",
+     "Animal: mostly cytoplasm; nucleus at the centre",
+     "Plant: cytoplasm pushed towards the periphery",
+     "Most organelles need the electron microscope"
+    ]
+   },
+   {
+    "id": "boundary",
+    "label": "Wall and membrane",
+    "color": "#a16207",
+    "points": [
+     "Cell wall: dead, cellulose; shape, support, protection",
+     "Plasma membrane: phospholipids and proteins",
+     "Membrane is semi permeable; controls entry and exit",
+     "Cytoplasm: gelatinous liquid part, without organelles",
+     "Cytoplasm bears organelles and runs metabolic processes"
+    ]
+   },
+   {
+    "id": "nucleus",
+    "label": "Nucleus",
+    "color": "#7a5af8",
+    "points": [
+     "Main organelle; nuclear envelope around it",
+     "One or two nucleolus and the chromatin body",
+     "Chromatin becomes chromosomes in cell division",
+     "Chromosomes store and pass on genetic material",
+     "Controls the life activities of the cell"
+    ]
+   },
+   {
+    "id": "organelles",
+    "label": "Organelles",
+    "color": "#e2365b",
+    "points": [
+     "Mitochondrion: aerobic respiration, power house",
+     "Golgi complex: secretory substances, packaging, secretion",
+     "Ribosome: no membrane; protein synthesis",
+     "Rough ER: ribosomes attached; transports proteins",
+     "Smooth ER: makes lipids and steroids",
+     "Vacuole: tonoplast, cell sap; water balance, support, colour"
+    ]
+   },
+   {
+    "id": "growth",
+    "label": "Growth and division",
+    "color": "#f2a516",
+    "points": [
+     "Cell growth: irreversible increase of size or dry mass",
+     "At its maximum size a cell divides",
+     "Nucleus divides first, then the cytoplasm",
+     "Human 46 (23 pairs), frog 26, paddy 24",
+     "Homologous pair: same hereditary information"
+    ]
+   },
+   {
+    "id": "division",
+    "label": "Mitosis and meiosis",
+    "color": "#ff7a1a",
+    "points": [
+     "Mitosis: 2 identical cells, 2n stays 2n",
+     "Mitosis: growth, asexual reproduction, wound healing",
+     "Meiosis: 4 cells, chromosome number halved (n)",
+     "Meiosis forms gametes; n + n gives 2n zygote",
+     "Meiosis: variations, help in evolution"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Cell",
+    "The smallest structural unit of the organization of the living body"
+   ],
+   [
+    "Unicellular organism",
+    "An organism made of a single cell"
+   ],
+   [
+    "Organelles",
+    "Small structures within the cell that perform different functions"
+   ],
+   [
+    "Typical cell",
+    "A cell prepared by including all the organelles; it does not exist in nature"
+   ],
+   [
+    "Tonoplast",
+    "The membrane that surrounds the vacuole"
+   ],
+   [
+    "Cell sap",
+    "The fluid contained in the vacuole"
+   ],
+   [
+    "Cell growth",
+    "The irreversible increase of size or dry mass of a cell"
+   ],
+   [
+    "Cell division",
+    "The process by which new cells are formed by the division of cellular materials"
+   ],
+   [
+    "Homologous pair",
+    "A pair of chromosomes that contains the same hereditary information"
+   ],
+   [
+    "Mitosis",
+    "Division that keeps the chromosome number constant; two identical daughter cells"
+   ],
+   [
+    "Meiosis",
+    "Division that halves the chromosome number; forms gametes"
+   ],
+   [
+    "Haploid (n)",
+    "Having one chromosome of each pair, like eggs and sperms"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Cheek cells (Activity 01)",
+    "reagent": "Scrape with a yoghurt spoon, drop of water, cover slip, light microscope",
+    "result": "Cell membrane, nucleus and cytoplasm seen",
+    "from": "#e8f1f8",
+    "to": "#b5579c"
+   },
+   {
+    "name": "Onion peel cells (Activity 02)",
+    "reagent": "Peel in a watch glass of water, paint brush, cover slip, light microscope",
+    "result": "Cell wall, nucleus, vacuole and cytoplasm seen",
+    "from": "#e8f1f8",
+    "to": "#c98a3a"
+   },
+   {
+    "name": "Permanent slides (Activity 03)",
+    "reagent": "Light microscope and electron micrographs",
+    "result": "Cells and organelles identified",
+    "from": "#e8f1f8",
+    "to": "#7a5af8"
+   }
+  ],
+  "testsTitle": "Slide activities",
+  "testsKind": "formula"
+ },
+ "flashcards": [
+  [
+   "Who first observed cells, and when?",
+   "Robert Hooke, in 1665"
+  ],
+  [
+   "What did Robert Hooke observe?",
+   "A section of a cork, using a microscope he prepared himself"
+  ],
+  [
+   "What did the cork cells look like to Hooke?",
+   "Chambers in a beehive"
+  ],
+  [
+   "Who introduced the cell theory?",
+   "Schleiden, Schwann and Rudolf Virchow"
+  ],
+  [
+   "The 3 points of the cell theory",
+   "The cell is the structural and functional unit of life; all organisms are made of one or more cells; new cells form from pre-existing cells"
+  ],
+  [
+   "What is a cell?",
+   "The smallest structural unit of the organization of the living body"
+  ],
+  [
+   "Unicellular organisms",
+   "Organisms made of a single cell"
+  ],
+  [
+   "Multicellular organisms",
+   "Organisms made of many cells"
+  ],
+  [
+   "Which cells transport oxygen?",
+   "Red blood cells"
+  ],
+  [
+   "Which cells transmit impulses?",
+   "Neurons"
+  ],
+  [
+   "How do cells differ from one another?",
+   "In shape, size and function"
+  ],
+  [
+   "Cells used to study animal cells in the lab",
+   "Cheek cells"
+  ],
+  [
+   "Cells used to study plant cells in the lab",
+   "Onion epidermal cells (onion peel)"
+  ],
+  [
+   "What is used to scrape cheek cells?",
+   "A yoghurt spoon"
+  ],
+  [
+   "Where is the onion peel kept after removing it?",
+   "In a watch glass containing water"
+  ],
+  [
+   "What is used to move the onion peel onto the slide?",
+   "A paint brush"
+  ],
+  [
+   "What must you avoid when placing the cover slip?",
+   "Trapping air bubbles"
+  ],
+  [
+   "What are organelles?",
+   "Small structures within the cell that perform different functions"
+  ],
+  [
+   "What is a typical cell?",
+   "A cell prepared by including all the organelles; such cells do not exist in the living world"
+  ],
+  [
+   "Why is the electron microscope needed?",
+   "Most organelles cannot be observed through the light microscope"
+  ],
+  [
+   "Three structures found only in plant cells",
+   "Cell wall, chloroplast, large central vacuole"
+  ],
+  [
+   "Where is the cytoplasm in a plant cell?",
+   "Pushed towards the periphery"
+  ],
+  [
+   "Why does a cell show division of labour?",
+   "Every organelle and structure performs a specific function"
+  ],
+  [
+   "Cell wall: living or dead? Made of?",
+   "A dead structure, mainly cellulose"
+  ],
+  [
+   "Functions of the cell wall",
+   "Maintain the shape of the cell, support and protection"
+  ],
+  [
+   "Plasma membrane is made up of",
+   "Phospholipids and proteins"
+  ],
+  [
+   "Main function of the plasma membrane",
+   "Encloses the cell and controls entry and exit of materials (water, ions, some molecules)"
+  ],
+  [
+   "What is the cytoplasm?",
+   "The gelatinous liquid part of the cell, excluding organelles"
+  ],
+  [
+   "Functions of the cytoplasm",
+   "Gives a shape to the cell, bears organelles, carries out metabolic processes"
+  ],
+  [
+   "Membrane that surrounds the nucleus",
+   "Nuclear envelope"
+  ],
+  [
+   "What is inside the nucleus?",
+   "One or two nucleolus and the chromatin body"
+  ],
+  [
+   "What does the chromatin body become during cell division?",
+   "Chromosomes"
+  ],
+  [
+   "Functions of chromosomes",
+   "Store genetic material and transfer inherited characters from generation to generation"
+  ],
+  [
+   "Main function of the nucleus",
+   "Control of the life activities of the cell"
+  ],
+  [
+   "Chromosome numbers: human, frog, paddy",
+   "46, 26, 24"
+  ],
+  [
+   "Why is the mitochondrion called the power house of the cell?",
+   "Aerobic respiratory reactions take place in it to release energy"
+  ],
+  [
+   "Shape of the mitochondrion",
+   "Oval or rod shaped, membrane bounded"
+  ],
+  [
+   "Functions of the Golgi complex",
+   "Production of secretory substances, packaging and secretion"
+  ],
+  [
+   "The organelle without a membrane",
+   "Ribosome"
+  ],
+  [
+   "Function of the ribosome",
+   "Provides a place for protein synthesis"
+  ],
+  [
+   "Two subunits of a ribosome",
+   "A large subunit and a small subunit"
+  ],
+  [
+   "Why is rough ER rough?",
+   "Ribosomes are attached to its membrane"
+  ],
+  [
+   "Function of rough endoplasmic reticulum",
+   "Transportation of proteins within the cell"
+  ],
+  [
+   "Function of smooth endoplasmic reticulum",
+   "Synthesis of lipids and steroids and transporting them within the cell"
+  ],
+  [
+   "What is the tonoplast?",
+   "The membrane that surrounds the vacuole"
+  ],
+  [
+   "What is cell sap?",
+   "The fluid contained in the vacuole"
+  ],
+  [
+   "Substances stored in the vacuole",
+   "Water, sugar, ions and pigments"
+  ],
+  [
+   "Functions of the vacuole",
+   "Maintenance of water balance, support, and colour to the cell"
+  ],
+  [
+   "Vacuoles found in unicellular organisms",
+   "Contractile vacuoles"
+  ],
+  [
+   "What is cell growth?",
+   "The irreversible increase of size or dry mass of a cell"
+  ],
+  [
+   "What happens when a cell reaches its maximum size?",
+   "It stops growing and divides"
+  ],
+  [
+   "What is cell division?",
+   "The process by which new cells are formed by the division of cellular materials"
+  ],
+  [
+   "In a eukaryotic cell, what divides first?",
+   "The nucleus, then the cytoplasm"
+  ],
+  [
+   "Chromosomes in human somatic cells",
+   "46, that is 23 pairs"
+  ],
+  [
+   "What is a homologous pair of chromosomes?",
+   "A pair of chromosomes with the same hereditary information, one from the father and one from the mother"
+  ],
+  [
+   "How many chromosomes does a child get from the father?",
+   "23"
+  ],
+  [
+   "Significance of mitosis",
+   "Growth of multicellular organisms, asexual reproduction, wound healing and cell replacement"
+  ],
+  [
+   "What is meiosis?",
+   "The cell division that halves the number of chromosomes of the parent cell"
+  ],
+  [
+   "Significance of meiosis",
+   "Keeps the chromosome number constant from generation to generation; helps evolution through variations"
+  ],
+  [
+   "Number of daughter cells: mitosis and meiosis",
+   "Mitosis 2, meiosis 4"
+  ]
+ ],
+ "game": {
+  "name": "Cell City Sort",
+  "bins": [
+   {
+    "id": "wall",
+    "label": "Cell wall",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "nuc",
+    "label": "Nucleus",
+    "color": "#7a5af8"
+   },
+   {
+    "id": "mito",
+    "label": "Mitochondrion",
+    "color": "#d97706"
+   },
+   {
+    "id": "vac",
+    "label": "Vacuole",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "mit",
+    "label": "Mitosis",
+    "color": "#e2365b"
+   },
+   {
+    "id": "mei",
+    "label": "Meiosis",
+    "color": "#ff7a1a"
+   }
+  ],
+  "items": [
+   [
+    "Dead structure",
+    "wall"
+   ],
+   [
+    "Made of cellulose",
+    "wall"
+   ],
+   [
+    "Outer most covering of a plant cell",
+    "wall"
+   ],
+   [
+    "Maintains the shape of a plant cell",
+    "wall"
+   ],
+   [
+    "Support and protection",
+    "wall"
+   ],
+   [
+    "Outside the plasma membrane of a plant cell",
+    "wall"
+   ],
+   [
+    "Nuclear envelope",
+    "nuc"
+   ],
+   [
+    "Nucleolus",
+    "nuc"
+   ],
+   [
+    "Chromatin body",
+    "nuc"
+   ],
+   [
+    "Controls the life activities of the cell",
+    "nuc"
+   ],
+   [
+    "The main organelle in a cell",
+    "nuc"
+   ],
+   [
+    "Stores genetic material",
+    "nuc"
+   ],
+   [
+    "Divides first in cell division",
+    "nuc"
+   ],
+   [
+    "Holds 46 chromosomes in humans",
+    "nuc"
+   ],
+   [
+    "Power house of the cell",
+    "mito"
+   ],
+   [
+    "Aerobic respiration",
+    "mito"
+   ],
+   [
+    "Oval or rod shaped",
+    "mito"
+   ],
+   [
+    "Releases energy",
+    "mito"
+   ],
+   [
+    "Energy for metabolic activities",
+    "mito"
+   ],
+   [
+    "Tonoplast",
+    "vac"
+   ],
+   [
+    "Cell sap",
+    "vac"
+   ],
+   [
+    "Stores water, sugar, ions, pigments",
+    "vac"
+   ],
+   [
+    "Maintains water balance",
+    "vac"
+   ],
+   [
+    "Gives colour to the cell",
+    "vac"
+   ],
+   [
+    "Contractile, in unicellular organisms",
+    "vac"
+   ],
+   [
+    "Large and central in plant cells",
+    "vac"
+   ],
+   [
+    "Two identical daughter cells",
+    "mit"
+   ],
+   [
+    "Wound healing",
+    "mit"
+   ],
+   [
+    "Asexual reproduction",
+    "mit"
+   ],
+   [
+    "Growth of multicellular organisms",
+    "mit"
+   ],
+   [
+    "Only one division",
+    "mit"
+   ],
+   [
+    "2n gives 2n",
+    "mit"
+   ],
+   [
+    "Happens in haploid cells too",
+    "mit"
+   ],
+   [
+    "Cell replacement",
+    "mit"
+   ],
+   [
+    "Daughter cells similar to mother cell",
+    "mit"
+   ],
+   [
+    "Four daughter cells",
+    "mei"
+   ],
+   [
+    "Forms eggs and sperms",
+    "mei"
+   ],
+   [
+    "Reduction division",
+    "mei"
+   ],
+   [
+    "2n gives n",
+    "mei"
+   ],
+   [
+    "Two divisions",
+    "mei"
+   ],
+   [
+    "New variations appear",
+    "mei"
+   ],
+   [
+    "Helps in evolution",
+    "mei"
+   ],
+   [
+    "Only in diploid cells",
+    "mei"
+   ],
+   [
+    "Daughter cells differ from mother cell",
+    "mei"
+   ],
+   [
+    "Same chromosome number from generation to generation",
+    "mei"
+   ]
+  ]
+ }
+}

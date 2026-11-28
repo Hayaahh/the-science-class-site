@@ -1,0 +1,215 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Exercise 4.1, Q(1), page 90",
+  "q": "Fill in the blanks in the table given below. [Table columns: Force ( N ) | Mass ( kg ) | Acceleration ( m s-2 )]",
+  "parts": [
+   {
+    "q": ".................... | 3 kg | 2 m s-2"
+   },
+   {
+    "q": "40 N | 10 kg | ...................."
+   },
+   {
+    "q": "30 N | .................... | 1.5 m s-2"
+   },
+   {
+    "q": "2 N | 500 kg | ...................."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Exercise 4.1, Q(2), page 90",
+  "q": "",
+  "parts": [
+   {
+    "q": "(a) If a force of 6 N is applied on a body of mass 4 kg, moving at a uniform velocity, in the direction of its motion, find the resulting acceleration."
+   },
+   {
+    "q": "(b) If the above force is applied in the direction opposite to the direction of motion of the body, find its deceleration."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Exercise 4.2, Q1, page 94",
+  "q": "The mass of a motor car is 800 kg. Find its momentum when it is moving at a velocity of 5 m s-1.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Exercise 4.2, Q2, page 94",
+  "q": "The mass of an object is 600 g. Find its momentum when it is moving at a velocity of 5 m s-1.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Exercise 4.2, Q3, page 94",
+  "q": "A certain object has a mass of 200 g. if it moves with a velocity of 4 m s-1 what is the momentum of the object ?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb6",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Exercise 4.2, Q4, page 94",
+  "q": "The momentum of a moving object is 6 kg m s-1. Find its velocity if it has a mass of 500 g.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb7",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Exercise 4.2, Q5, page 94",
+  "q": "An object of mass 3 kg is projected upwards. At the beginning of the motion its velocity is 10 m s-1.",
+  "parts": [
+   {
+    "q": "(a) What was its momentum at the moment when it was projected?"
+   },
+   {
+    "q": "(b) What would be the momentum when it reaches the highest point?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb8",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Miscellaneous exercises, Q(1), page 95",
+  "q": "",
+  "parts": [
+   {
+    "q": "(i) State Newton's first law."
+   },
+   {
+    "q": "(ii) Why are the passengers standing on a moving bus, thrust forward when brakes are suddenly applied?"
+   },
+   {
+    "q": "(iii) A passenger is seated in a bus at rest. If the bus starts to move without his knowledge, why is he pushed backwards?"
+   },
+   {
+    "q": "(iv) What is the benefit of wearing seat belts when travelling in vehicles?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb9",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Miscellaneous exercises, Q(2), page 96",
+  "q": "",
+  "parts": [
+   {
+    "q": "(i) State Newton's second law."
+   },
+   {
+    "q": "(ii) The mass of a body is 12 kg. What is the resulting acceleration if a force of 6 N is applied on it in the direction of motion?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb10",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Miscellaneous exercises, Q(3), page 96",
+  "q": "Fill in the blanks of the table given below. [Table columns: Force (F) | Mass (m) | Acceleration (a)]",
+  "parts": [
+   {
+    "q": "............... | 10 kg | 2 m s-2"
+   },
+   {
+    "q": "60 N | 12 kg | ...................."
+   },
+   {
+    "q": "4 N | 500 g | ....................."
+   },
+   {
+    "q": "40 N | ................ | 5 m s-2"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb11",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Miscellaneous exercises, Q(4), page 96",
+  "q": "The mass of a certain object is 6 kg. What is the force that could have acted on it, if its velocity increased from 5 m s-1 to 13 m s-1 during 5 s?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb12",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Miscellaneous exercises, Q(5), page 96",
+  "q": "",
+  "parts": [
+   {
+    "q": "(i) State Newton's third law."
+   },
+   {
+    "q": "(ii) Give three instances where Newton's third law is applied."
+   },
+   {
+    "q": "(iii) What are the factors affecting the momentum of an object."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb13",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Miscellaneous exercises, Q(6), page 96",
+  "q": "What is the momentum of an object of mass 10 kg, moving at a velocity of 4 m s-1?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb14",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Miscellaneous exercises, Q(7), page 96",
+  "q": "The mass of an object is 750 g. At a certain instant, its velocity is 8 m s-1. What is its momentum at this instant?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb15",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Miscellaneous exercises, Q(8), page 96",
+  "q": "At a certain instant, the momentum of an object is 6 kg m s-1. If its velocity at that instant is 3 m s-1, what is its mass?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb16",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Miscellaneous exercises, Q(9), page 96",
+  "q": "",
+  "parts": [
+   {
+    "q": "(i) The mass of an object is 60 kg. What is its weight? (g = 10 m s-2)"
+   },
+   {
+    "q": "(ii) If the gravitational acceleration on the moon is 1/6th that of the earth, what would be the weight of the above object on the moon?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb17",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 4, Miscellaneous exercises, Q(10), page 96",
+  "q": "The weight of an object is 5 N. At a certain instant, its momentum is 6 kg m s-1. Due to a force applied in the direction opposite to the direction of motion. the velocity is of the object decreased to 4 m s-1 during 4 s. what is the force exerted on the object ?",
+  "parts": [],
+  "answer": null
+ }
+]

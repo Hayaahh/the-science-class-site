@@ -1,0 +1,194 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 3 exercises, page 80, Q01",
+  "q": "Complete the following sentences.",
+  "parts": [
+   {
+    "q": "i. The mass number of an element is 14 and its atomic number is 6. This atom contains ............... electrons."
+   },
+   {
+    "q": "ii. An atom of an element consists of 19 protons, 19 electrons and 18 neutrons. The mass number of this atom is .................."
+   },
+   {
+    "q": "iii. The sum of the number of protons and the number of neutrons in the nucleus of an atom is known as its.................."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 3 exercises, page 80, Q02",
+  "q": "The atomic number of aluminium is 13 and its mass number is 27.",
+  "parts": [
+   {
+    "q": "i. Write the atomic number and mass number of aluminium in the standard form."
+   },
+   {
+    "q": "ii. What is the number of neutrons in an aluminium atom?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 3 exercises, page 80, Q03",
+  "q": "Complete the following table. [Table columns: Element | Number of electrons in an atom | protons in an atom | neutrons in an atom. Rows give the elements in standard form.]",
+  "parts": [
+   {
+    "q": "³¹₁₅P"
+   },
+   {
+    "q": "⁷₃Li"
+   },
+   {
+    "q": "²⁴₁₂Mg"
+   },
+   {
+    "q": "⁴⁰₂₀Ca"
+   },
+   {
+    "q": "³⁵₁₇Cl"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 3 exercises, page 80, Q04",
+  "q": "Write the chemical formulae of the following compounds.",
+  "parts": [
+   {
+    "q": "i. Lithium fluoride"
+   },
+   {
+    "q": "ii. Beryllium chloride"
+   },
+   {
+    "q": "iii. Aluminium oxide"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 3 exercises, page 81, Q05",
+  "q": "Write the chemical formulae of the following compounds.",
+  "parts": [
+   {
+    "q": "i. Ammonium chloride"
+   },
+   {
+    "q": "ii. Calcium hydroxide"
+   },
+   {
+    "q": "iii. Calcium phosphate"
+   },
+   {
+    "q": "iv. Magnesium sulphate"
+   },
+   {
+    "q": "v. Aluminium nitrate"
+   },
+   {
+    "q": "vi. Potassium permanganate"
+   },
+   {
+    "q": "vii. Calcium chromate"
+   },
+   {
+    "q": "viii. Ammonium dichromate"
+   },
+   {
+    "q": "ix. Sodium hydrogencarbonate (Sodium bicarbonate)"
+   },
+   {
+    "q": "x. Potassium carbonate"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb6",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 3 exercises, page 81, Q06",
+  "q": "What valencies should the following elements have?",
+  "parts": [
+   {
+    "q": "i. Lithium"
+   },
+   {
+    "q": "ii. Carbon"
+   },
+   {
+    "q": "iii. Calcium"
+   },
+   {
+    "q": "iv. Sulphur"
+   },
+   {
+    "q": "v. Chlorine"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb7",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 3 exercises, page 81 to 82, Q07",
+  "q": "A part of the Periodic Table is shown below. The symbols given in it are not true symbols of the respective elements. Answer the questions below that are based on them. [Figure: the first four Periods, Groups I to VIII, without the transition elements. Period 1: an unlabelled box in Group I and one in Group VIII. Period 2: eight boxes, A in Group IV and D in Group VIII. Period 3: eight boxes, Z in Group I, Y in Group VII and E in Group VIII. Period 4: an unlabelled box in Group I and R in Group II.]",
+  "parts": [
+   {
+    "q": "i. Identify the element / elements that behave (s) as a noble gas."
+   },
+   {
+    "q": "ii. Mass number of Y is 35. Find the number of protons and neutrons in an atom of Y."
+   },
+   {
+    "q": "iii. Write the electronic configuration of R."
+   },
+   {
+    "q": "iv. How many valencies are shown by A?"
+   },
+   {
+    "q": "v. A compound is formed by the reaction between A and Y. Write the probable formula of this compound."
+   },
+   {
+    "q": "vi. Name two metallic elements."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb8",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 3 exercises, page 82, Q08",
+  "q": "D, E, G, J, L, M, Q, R, and T are nine consecutive elements in the Periodic Table. R is a noble gas belonging to Period 3.",
+  "parts": [
+   {
+    "q": "i. Of these elements, identify the two elements belonging to the same Group."
+   },
+   {
+    "q": "ii. To which Group of the Periodic Table do those element belong?"
+   },
+   {
+    "q": "iii. Of the above, name the element of highest electronegativity?"
+   },
+   {
+    "q": "iv. Write the formula of the compound formed by the reaction between E and M."
+   },
+   {
+    "q": "v. Of the above, identity the element with four valence electrons and write its electronic configuration."
+   },
+   {
+    "q": "vi. Of the above, name the element with highest first ionisation energy."
+   }
+  ],
+  "answer": null
+ }
+]

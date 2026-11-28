@@ -1,0 +1,659 @@
+{
+ "id": "p1-u07",
+ "book": 1,
+ "unit": 7,
+ "title": "Quantification of elements and compounds",
+ "subject": "Chemistry",
+ "pages": "Textbook pages 123 to 138",
+ "short": {
+  "intro": "Atoms are too small to weigh in grams, so we use relative masses and count them in moles.",
+  "branches": [
+   {
+    "id": "tiny",
+    "label": "Tiny masses",
+    "color": "#0f8a8c",
+    "points": [
+     "Atoms are too small for kg, g or mg",
+     "Even the attogram is too large: 1 ag = 10⁻¹⁸ g",
+     "One H atom = 1.674 × 10⁻²⁴ g",
+     "Small figures are cumbersome in calculations",
+     "So masses are given relative to a selected atom"
+    ]
+   },
+   {
+    "id": "amu",
+    "label": "Mass unit",
+    "color": "#2f6fd6",
+    "points": [
+     "Atomic mass unit = 1/12 the mass of a C-12 atom",
+     "= 1.99 × 10⁻²³ g ÷ 12 = 1.66 × 10⁻²⁴ g",
+     "In the past a hydrogen atom was the unit",
+     "Relative atomic mass is not the true mass"
+    ]
+   },
+   {
+    "id": "ar",
+    "label": "Ar: atoms",
+    "color": "#e2365b",
+    "points": [
+     "Ar = mass of an atom ÷ (1/12 × mass of a C-12 atom)",
+     "Oxygen: 2.66 × 10⁻²³ g ÷ (1/12 × 1.99 × 10⁻²³ g) = 16.02",
+     "No units",
+     "H 1, C 12, N 14, O 16, Na 23, Cl 35.5",
+     "Atom 8 times a C-12 atom: Ar = 8 × 12 = 96"
+    ]
+   },
+   {
+    "id": "mr",
+    "label": "Mr: molecules",
+    "color": "#f2a516",
+    "points": [
+     "Mr = mass of a molecule ÷ (1/12 × mass of a C-12 atom)",
+     "Mr = sum of Ar of all atoms in the molecule",
+     "H₂O = 2 × 1 + 16 = 18",
+     "CO₂ = 12 + (2 × 16) = 44",
+     "C₆H₁₂O₆ = 72 + 12 + 96 = 180",
+     "No units"
+    ]
+   },
+   {
+    "id": "formula",
+    "label": "Formula mass",
+    "color": "#7a5af8",
+    "points": [
+     "Ionic compounds exist as lattices, not molecules",
+     "NaCl shows the simplest ratio of Na⁺ and Cl⁻ ions",
+     "Mass from the empirical formula",
+     "NaCl = 23 + 35.5 = 58.5",
+     "CaCO₃ = 100"
+    ]
+   },
+   {
+    "id": "avogadro",
+    "label": "Avogadro",
+    "color": "#1f9d55",
+    "points": [
+     "Ar in grams always holds the same number of atoms",
+     "Mr in grams always holds the same number of molecules",
+     "Avogadro constant = 6.022 × 10²³",
+     "Symbol L",
+     "Named after Amedeo Avogadro"
+    ]
+   },
+   {
+    "id": "mole",
+    "label": "Mole",
+    "color": "#d98a1c",
+    "points": [
+     "SI unit of amount of substance (mol)",
+     "As many units as atoms in exactly 12.00 g of C-12",
+     "1 mol = 6.022 × 10²³ atoms, molecules or ions",
+     "1 mol of Na = 23 g; 1 mol of glucose = 180 g",
+     "Too large for day to day things; used for atoms, molecules, ions"
+    ]
+   },
+   {
+    "id": "molar",
+    "label": "Molar mass",
+    "color": "#ff7a1a",
+    "points": [
+     "Mass of a mole of any substance",
+     "Unit g mol⁻¹ (or kg mol⁻¹)",
+     "Na 23 g mol⁻¹; CO₂ 44 g mol⁻¹",
+     "n = m / M",
+     "22 g CO₂ ÷ 44 g mol⁻¹ = 0.5 mol"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Atomic mass unit",
+    "1/12 the mass of the C-12 isotope"
+   ],
+   [
+    "Relative atomic mass (Ar)",
+    "How many times an atom weighs as much as 1/12 the mass of C-12"
+   ],
+   [
+    "Relative molecular mass (Mr)",
+    "How many times a molecule weighs as much as 1/12 the mass of C-12"
+   ],
+   [
+    "Relative formula mass",
+    "Mass from the empirical formula of an ionic compound, like NaCl"
+   ],
+   [
+    "Avogadro constant (L)",
+    "6.022 × 10²³, the number of units in one mole"
+   ],
+   [
+    "Mole",
+    "SI unit of amount of substance: as many units as atoms in exactly 12.00 g of C-12"
+   ],
+   [
+    "Molar mass",
+    "The mass of a mole of a substance, in g mol⁻¹"
+   ],
+   [
+    "Attogram (ag)",
+    "The smallest unit of mass; 1 ag = 10⁻¹⁸ g"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Atomic mass unit",
+    "reagent": "1/12 × mass of a C-12 atom",
+    "result": "1.66 × 10⁻²⁴ g",
+    "from": "#cfe0f5",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Relative atomic mass",
+    "reagent": "Mass of an atom ÷ atomic mass unit",
+    "result": "no unit",
+    "from": "#f7d0d9",
+    "to": "#e2365b"
+   },
+   {
+    "name": "Relative molecular mass",
+    "reagent": "Sum of Ar of all atoms in the molecule",
+    "result": "no unit",
+    "from": "#fbe3b0",
+    "to": "#f2a516"
+   },
+   {
+    "name": "Avogadro constant (L)",
+    "reagent": "Number of units in 1 mol",
+    "result": "6.022 × 10²³",
+    "from": "#cdeedb",
+    "to": "#1f9d55"
+   },
+   {
+    "name": "Molar mass (M)",
+    "reagent": "Mass of 1 mol",
+    "result": "g mol⁻¹",
+    "from": "#ffdcc2",
+    "to": "#ff7a1a"
+   },
+   {
+    "name": "Amount of substance",
+    "reagent": "n = m / M",
+    "result": "mol",
+    "from": "#f3ddb8",
+    "to": "#d98a1c"
+   },
+   {
+    "name": "Number of particles",
+    "reagent": "Moles × 6.022 × 10²³",
+    "result": "atoms, molecules or ions",
+    "from": "#e0d8fb",
+    "to": "#7a5af8"
+   }
+  ],
+  "testsKind": "formula",
+  "testsTitle": "Key formulas"
+ },
+ "flashcards": [
+  [
+   "Why are kilograms and grams not used for the mass of an atom?",
+   "The values are extremely small and cumbersome to use in calculations"
+  ],
+  [
+   "Which is the smallest unit of mass named in the book?",
+   "The attogram (ag)"
+  ],
+  [
+   "1 attogram (ag) equals",
+   "10⁻¹⁸ g"
+  ],
+  [
+   "Mass of one hydrogen atom",
+   "1.674 × 10⁻²⁴ g"
+  ],
+  [
+   "Is the relative atomic mass the true mass of an atom?",
+   "No. It is the mass relative to a selected atom"
+  ],
+  [
+   "What was used as the atomic mass unit in the past?",
+   "The mass of a hydrogen atom (the lightest element)"
+  ],
+  [
+   "What is the atomic mass unit used at present?",
+   "1/12 the mass of a C-12 atom"
+  ],
+  [
+   "Value of the atomic mass unit",
+   "1.66 × 10⁻²⁴ g (1.99 × 10⁻²³ g ÷ 12)"
+  ],
+  [
+   "Mass of a C-12 atom used in the book",
+   "1.99 × 10⁻²³ g"
+  ],
+  [
+   "Define relative atomic mass",
+   "How many times an atom of an element weighs as much as 1/12 the mass of the C-12 isotope"
+  ],
+  [
+   "Formula for relative atomic mass",
+   "Mass of an atom of the element ÷ (1/12 × mass of a C-12 atom)"
+  ],
+  [
+   "Unit of relative atomic mass",
+   "It has no units"
+  ],
+  [
+   "Ar of oxygen from 2.66 × 10⁻²³ g and 1.99 × 10⁻²³ g",
+   "16.02"
+  ],
+  [
+   "An atom is 8 times as heavy as a C-12 atom. Its Ar?",
+   "8 × 12 = 96"
+  ],
+  [
+   "Ar of hydrogen, carbon, nitrogen, oxygen",
+   "1, 12, 14, 16"
+  ],
+  [
+   "Ar of sodium and chlorine",
+   "Na 23, Cl 35.5"
+  ],
+  [
+   "Ar of magnesium and aluminium",
+   "Mg 24, Al 27"
+  ],
+  [
+   "Ar of sulphur and phosphorus",
+   "S 32, P 31"
+  ],
+  [
+   "Ar of potassium and calcium",
+   "K 39, Ca 40"
+  ],
+  [
+   "Why do many elements exist as molecules, not free atoms?",
+   "Their atoms are reactive, so they join as molecules of two or more atoms"
+  ],
+  [
+   "Define relative molecular mass",
+   "How many times a molecule of an element or compound weighs as much as 1/12 the mass of the C-12 isotope"
+  ],
+  [
+   "Mr from the molecular formula",
+   "Sum of the relative atomic masses of all the atoms in the molecule"
+  ],
+  [
+   "Mr of water (H₂O)",
+   "2 × 1 + 16 = 18"
+  ],
+  [
+   "Mr of carbon dioxide (CO₂)",
+   "12 + (2 × 16) = 44"
+  ],
+  [
+   "Mr of glucose (C₆H₁₂O₆)",
+   "(6 × 12) + (12 × 1) + (6 × 16) = 180"
+  ],
+  [
+   "Mr of hydrogen, nitrogen and oxygen gas",
+   "H₂ 2, N₂ 28, O₂ 32"
+  ],
+  [
+   "Unit of relative molecular mass",
+   "It has no unit"
+  ],
+  [
+   "Why is NaCl not given a relative molecular mass?",
+   "It is an ionic compound that exists as a lattice, not as molecules"
+  ],
+  [
+   "What does the formula NaCl show?",
+   "The simplest ratio of Na⁺ and Cl⁻ ions in the ionic lattice"
+  ],
+  [
+   "Relative formula mass is based on which formula?",
+   "The empirical formula"
+  ],
+  [
+   "Relative formula mass of NaCl",
+   "23 + 35.5 = 58.5"
+  ],
+  [
+   "Relative formula mass of calcium carbonate (CaCO₃)",
+   "100"
+  ],
+  [
+   "How many atoms are in the Ar of any element taken in grams?",
+   "6.022 × 10²³ atoms"
+  ],
+  [
+   "How many molecules in 44 g of CO₂ or 2 g of H₂?",
+   "6.022 × 10²³ molecules"
+  ],
+  [
+   "Value and symbol of the Avogadro constant",
+   "6.022 × 10²³, symbol L"
+  ],
+  [
+   "The Avogadro constant is named after",
+   "Amedeo Avogadro"
+  ],
+  [
+   "SI unit of the amount of a substance",
+   "The mole (mol)"
+  ],
+  [
+   "Define the mole",
+   "The amount of a substance that has as many basic units (atoms, molecules, ions) as there are atoms in exactly 12.00 g of C-12"
+  ],
+  [
+   "Two everyday counting units the book compares with the mole",
+   "A dozen (12 books) and a ream (papers)"
+  ],
+  [
+   "Why is the mole not used for day to day amounts?",
+   "It is a very large amount; it suits atoms, molecules and ions"
+  ],
+  [
+   "A mole of lozenges shared by 10⁹ children: each gets",
+   "6.022 × 10¹⁴ lozenges"
+  ],
+  [
+   "Why do we weigh a mole instead of counting?",
+   "The number is so large that counting is impossible"
+  ],
+  [
+   "Mass of 1 mol of sodium atoms",
+   "23 g"
+  ],
+  [
+   "Mass of 1 mol of glucose molecules",
+   "180 g"
+  ],
+  [
+   "Define molar mass",
+   "The mass of a mole of any substance"
+  ],
+  [
+   "Unit of molar mass",
+   "g mol⁻¹ (or kg mol⁻¹)"
+  ],
+  [
+   "Molar mass of carbon dioxide",
+   "44 g mol⁻¹"
+  ],
+  [
+   "Molar mass of sodium chloride",
+   "58.5 g mol⁻¹"
+  ],
+  [
+   "Formula for the amount of substance",
+   "n = m / M (mass ÷ molar mass)"
+  ],
+  [
+   "Number of atoms in 4 mol of carbon",
+   "6.022 × 10²³ × 4 = 2.409 × 10²⁴"
+  ],
+  [
+   "Number of molecules in 5 mol of CO₂",
+   "3.011 × 10²⁴"
+  ],
+  [
+   "Number of oxygen atoms in 5 mol of CO₂",
+   "3.011 × 10²⁴ × 2 = 6.022 × 10²⁴"
+  ],
+  [
+   "Number of molecules in 0.1 mol of CO₂",
+   "6.022 × 10²²"
+  ],
+  [
+   "Amount of carbon in 10 g of carbon",
+   "10 g ÷ 12 g mol⁻¹ = 0.83 mol"
+  ],
+  [
+   "Amount of CO₂ in 22 g of CO₂",
+   "22 g ÷ 44 g mol⁻¹ = 0.5 mol"
+  ],
+  [
+   "Amount of water in 20 g of water",
+   "20 g ÷ 18 g mol⁻¹ = 1.11 mol"
+  ],
+  [
+   "Number of O₂ molecules in 10 g of oxygen",
+   "6.022 × 10²³ × 10 g ÷ 32 g = 1.88 × 10²³"
+  ]
+ ],
+ "game": {
+  "name": "Mole Mania",
+  "bins": [
+   {
+    "id": "ar",
+    "label": "Relative atomic mass",
+    "color": "#e2365b"
+   },
+   {
+    "id": "mr",
+    "label": "Relative molecular mass",
+    "color": "#f2a516"
+   },
+   {
+    "id": "fm",
+    "label": "Relative formula mass",
+    "color": "#7a5af8"
+   },
+   {
+    "id": "av",
+    "label": "Avogadro constant",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "mol",
+    "label": "Mole",
+    "color": "#d98a1c"
+   },
+   {
+    "id": "mm",
+    "label": "Molar mass",
+    "color": "#ff7a1a"
+   }
+  ],
+  "items": [
+   [
+    "Na = 23",
+    "ar"
+   ],
+   [
+    "Cl = 35.5",
+    "ar"
+   ],
+   [
+    "O = 16",
+    "ar"
+   ],
+   [
+    "C = 12",
+    "ar"
+   ],
+   [
+    "K = 39",
+    "ar"
+   ],
+   [
+    "Ca = 40",
+    "ar"
+   ],
+   [
+    "Mg = 24",
+    "ar"
+   ],
+   [
+    "Symbol Ar",
+    "ar"
+   ],
+   [
+    "Mass of an atom ÷ 1/12 mass of C-12",
+    "ar"
+   ],
+   [
+    "Oxygen worked out as 16.02",
+    "ar"
+   ],
+   [
+    "Atom 8 times C-12 gives 96",
+    "ar"
+   ],
+   [
+    "H₂O = 18",
+    "mr"
+   ],
+   [
+    "CO₂ = 44",
+    "mr"
+   ],
+   [
+    "O₂ = 32",
+    "mr"
+   ],
+   [
+    "N₂ = 28",
+    "mr"
+   ],
+   [
+    "C₆H₁₂O₆ = 180",
+    "mr"
+   ],
+   [
+    "H₂ = 2",
+    "mr"
+   ],
+   [
+    "Symbol Mr",
+    "mr"
+   ],
+   [
+    "Sum of Ar of atoms in a molecule",
+    "mr"
+   ],
+   [
+    "Mass of a molecule ÷ 1/12 mass of C-12",
+    "mr"
+   ],
+   [
+    "NH₃ = 17",
+    "mr"
+   ],
+   [
+    "NaCl = 58.5",
+    "fm"
+   ],
+   [
+    "CaCO₃ = 100",
+    "fm"
+   ],
+   [
+    "Ionic lattice, not molecules",
+    "fm"
+   ],
+   [
+    "From the empirical formula",
+    "fm"
+   ],
+   [
+    "Simplest ratio of Na⁺ and Cl⁻",
+    "fm"
+   ],
+   [
+    "Also called formula mass",
+    "fm"
+   ],
+   [
+    "6.022 × 10²³",
+    "av"
+   ],
+   [
+    "Symbol L",
+    "av"
+   ],
+   [
+    "Named after Amedeo Avogadro",
+    "av"
+   ],
+   [
+    "Same number of atoms in Ar grams",
+    "av"
+   ],
+   [
+    "Same number of molecules in Mr grams",
+    "av"
+   ],
+   [
+    "SI unit of amount of substance",
+    "mol"
+   ],
+   [
+    "Symbol mol",
+    "mol"
+   ],
+   [
+    "Atoms in exactly 12.00 g of C-12",
+    "mol"
+   ],
+   [
+    "Like a dozen or a ream",
+    "mol"
+   ],
+   [
+    "Too big for day to day amounts",
+    "mol"
+   ],
+   [
+    "n = m / M",
+    "mol"
+   ],
+   [
+    "22 g of CO₂ is 0.5 of these",
+    "mol"
+   ],
+   [
+    "Lozenges for 10⁹ children",
+    "mol"
+   ],
+   [
+    "Mass of a mole",
+    "mm"
+   ],
+   [
+    "Unit g mol⁻¹",
+    "mm"
+   ],
+   [
+    "Unit kg mol⁻¹",
+    "mm"
+   ],
+   [
+    "Sodium: 23 g mol⁻¹",
+    "mm"
+   ],
+   [
+    "CO₂: 44 g mol⁻¹",
+    "mm"
+   ],
+   [
+    "NaCl: 58.5 g mol⁻¹",
+    "mm"
+   ],
+   [
+    "Water: 18 g mol⁻¹",
+    "mm"
+   ],
+   [
+    "Carbon: 12 g mol⁻¹",
+    "mm"
+   ],
+   [
+    "The M in n = m / M",
+    "mm"
+   ]
+  ]
+ }
+}

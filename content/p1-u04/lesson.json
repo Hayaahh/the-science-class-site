@@ -1,0 +1,641 @@
+{
+ "id": "p1-u04",
+ "book": 1,
+ "unit": 4,
+ "title": "Newton's laws of motion",
+ "subject": "Physics",
+ "pages": "Textbook pages 84 to 97",
+ "short": {
+  "intro": "A force changes motion only when it is unbalanced. Newton's three laws explain how, and F = ma links force, mass and acceleration.",
+  "branches": [
+   {
+    "id": "force",
+    "label": "Force",
+    "color": "#0f8a8c",
+    "points": [
+     "Push, pull, lift, compress: all apply a force",
+     "Friction is the resistive force that opposes motion",
+     "Small push: forces balance, net force zero, no motion",
+     "Unbalanced force on a body at rest: it starts to move",
+     "On ice, even a small force starts the motion"
+    ]
+   },
+   {
+    "id": "vector",
+    "label": "Force is a vector",
+    "color": "#2f6fd6",
+    "points": [
+     "Force has magnitude and direction",
+     "Push with the motion: the cart moves faster",
+     "Push against the motion: the cart slows down",
+     "Line of action: straight line showing the force's direction"
+    ]
+   },
+   {
+    "id": "first",
+    "label": "First law",
+    "color": "#7a5af8",
+    "points": [
+     "No unbalanced force: rest stays at rest",
+     "No unbalanced force: motion stays at uniform velocity",
+     "Carom disc goes further with talcum powder (less friction)",
+     "Zero friction: the disc would never stop",
+     "Seat belts stop the body being thrown forward"
+    ]
+   },
+   {
+    "id": "bus",
+    "label": "Bus passengers",
+    "color": "#f2a516",
+    "points": [
+     "Bus stops suddenly: standing passenger falls forward",
+     "Floor stops the feet; upper body keeps its velocity",
+     "Bus starts suddenly: passenger falls backward",
+     "Feet get the bus's velocity; upper body stays at rest"
+    ]
+   },
+   {
+    "id": "second",
+    "label": "Second law",
+    "color": "#e2365b",
+    "points": [
+     "a ∝ F (directly proportional to unbalanced force)",
+     "a ∝ 1/m (inversely proportional to mass)",
+     "F = ma, so a = F/m",
+     "1 N gives 1 kg an acceleration of 1 m s⁻²",
+     "Trolley: more rubber bands, more acceleration; more mass, less"
+    ]
+   },
+   {
+    "id": "third",
+    "label": "Third law",
+    "color": "#ff7a1a",
+    "points": [
+     "Every action has an equal and opposite reaction",
+     "Action: force by one object on another",
+     "Reaction: force back on the first object",
+     "Balloon: air pushed down, balloon goes up",
+     "Rowing, swimming, children pushing on planks"
+    ]
+   },
+   {
+    "id": "momentum",
+    "label": "Momentum",
+    "color": "#1f9d55",
+    "points": [
+     "How difficult it is to stop a moving body",
+     "Depends on mass and velocity",
+     "p = m × v, unit kg m s⁻¹",
+     "A vector, because velocity is a vector",
+     "Change grams to kg first: 10 g at 400 m s⁻¹ = 4 kg m s⁻¹"
+    ]
+   },
+   {
+    "id": "weight",
+    "label": "Mass and weight",
+    "color": "#d98a1c",
+    "points": [
+     "Mass: amount of matter, unit kg",
+     "Weight: force of the earth's attraction, unit N",
+     "W = mg; g = 9.8 m s⁻² at sea level",
+     "Acts at the centre of gravity",
+     "Less on a mountain; about 1/6 on the moon; mass unchanged"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Force",
+    "A push or pull; it has magnitude and direction, so it is a vector"
+   ],
+   [
+    "Unbalanced force",
+    "A force not balanced by the resistive force; it sets a body in motion or changes its motion"
+   ],
+   [
+    "Friction",
+    "The resistive force that opposes the motion of an object on a surface"
+   ],
+   [
+    "Line of action",
+    "The straight line drawn from a point to show the direction of a force acting there"
+   ],
+   [
+    "Newton (N)",
+    "The force that gives a 1 kg mass an acceleration of 1 m s⁻²"
+   ],
+   [
+    "Action",
+    "A force exerted by an object on another object"
+   ],
+   [
+    "Reaction",
+    "The force exerted on the first object by the second object"
+   ],
+   [
+    "Momentum",
+    "Mass × velocity; a measure of how difficult it is to stop a moving body"
+   ],
+   [
+    "Mass",
+    "The amount of matter in an object (kg)"
+   ],
+   [
+    "Weight",
+    "The force with which an object is attracted towards the earth (N)"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Newton's second law",
+    "reagent": "F = m a",
+    "result": "F in N, m in kg, a in m s⁻²",
+    "from": "#e2365b",
+    "to": "#e2365b"
+   },
+   {
+    "name": "Acceleration",
+    "reagent": "a = F / m",
+    "result": "m s⁻²",
+    "from": "#7a5af8",
+    "to": "#7a5af8"
+   },
+   {
+    "name": "Momentum",
+    "reagent": "p = m × v",
+    "result": "kg m s⁻¹",
+    "from": "#1f9d55",
+    "to": "#1f9d55"
+   },
+   {
+    "name": "Weight",
+    "reagent": "W = m g",
+    "result": "N (g = 9.8 m s⁻² at sea level)",
+    "from": "#d98a1c",
+    "to": "#d98a1c"
+   },
+   {
+    "name": "Unit of force",
+    "reagent": "1 N = 1 kg × 1 m s⁻²",
+    "result": "1 kg m s⁻² = 1 N",
+    "from": "#2f6fd6",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Weight on the moon",
+    "reagent": "about 1/6 of weight on the earth",
+    "result": "mass stays the same",
+    "from": "#0f8a8c",
+    "to": "#0f8a8c"
+   }
+  ],
+  "testsTitle": "Key formulas",
+  "testsKind": "formula"
+ },
+ "flashcards": [
+  [
+   "Name four actions that are results of applying forces",
+   "Pushing, pulling, lifting and compressing"
+  ],
+  [
+   "To move a body at rest, in which direction must we apply a force?",
+   "In the direction we need to move the body"
+  ],
+  [
+   "What is friction?",
+   "The resistive force that opposes the motion of an object"
+  ],
+  [
+   "Why does a table not move when pushed with a small force?",
+   "The small force balances with the resistive force, so the net force is zero"
+  ],
+  [
+   "When does a body at rest start to move?",
+   "Whenever an unbalanced force acts on it"
+  ],
+  [
+   "Why can one person not move a bus, but a group can?",
+   "Only a large enough force can overcome the force opposing the motion"
+  ],
+  [
+   "Why does a small force start a table moving on ice?",
+   "There is almost no resistive force, so the whole force becomes an unbalanced force"
+  ],
+  [
+   "A force is applied on a moving cart in its direction of motion. What happens?",
+   "The cart moves faster"
+  ],
+  [
+   "A force is applied on a moving cart opposite to its motion. What happens?",
+   "The cart slows down"
+  ],
+  [
+   "Why is force a vector?",
+   "It has both a magnitude and a direction"
+  ],
+  [
+   "What is the line of action of a force?",
+   "A straight line drawn from the point where the force acts, showing its direction"
+  ],
+  [
+   "Who formulated the three laws of motion?",
+   "Sir Isaac Newton"
+  ],
+  [
+   "State Newton's first law",
+   "Until an unbalanced force is applied on it, bodies at rest remain stationary and bodies in motion continue to move at uniform velocities"
+  ],
+  [
+   "Why does a carom disc stop after a short distance?",
+   "Friction (resistive force) from the carom board opposes its motion"
+  ],
+  [
+   "What does talcum powder on a carom board do?",
+   "Makes the surface smoother and reduces the resistive forces, so the disc goes much further"
+  ],
+  [
+   "What would happen to the carom disc if friction were zero?",
+   "It would move without stopping"
+  ],
+  [
+   "A moving bus suddenly brakes. Which way does a standing passenger fall?",
+   "Forward"
+  ],
+  [
+   "Why does the passenger fall forward when the bus brakes?",
+   "The floor stops his feet, but no force acts on his upper body, so its velocity carries him forward"
+  ],
+  [
+   "A bus at rest suddenly starts. Which way does the passenger fall?",
+   "Backward"
+  ],
+  [
+   "Why does the passenger fall backward when the bus starts?",
+   "The bus gives his feet a velocity, but his upper body stays at rest"
+  ],
+  [
+   "How does a seat belt protect a passenger?",
+   "It exerts a force on the upper body too, so the whole body stays at the vehicle's velocity when brakes are applied"
+  ],
+  [
+   "State Newton's second law",
+   "The acceleration of a body is directly proportional to the unbalanced force acting on it, while it is inversely proportional to its mass"
+  ],
+  [
+   "What does a ∝ F mean?",
+   "If the force increases or decreases by a certain ratio, the acceleration changes by the same ratio"
+  ],
+  [
+   "What does a ∝ 1/m mean?",
+   "If the mass increases by a certain ratio, the acceleration decreases by the same ratio, and the other way round"
+  ],
+  [
+   "Write Newton's second law as an equation",
+   "F = ma"
+  ],
+  [
+   "Define 1 newton (1 N)",
+   "The force that produces an acceleration of 1 m s⁻² in a body of mass 1 kg"
+  ],
+  [
+   "1 kg m s⁻² is equal to",
+   "1 N"
+  ],
+  [
+   "Trolley experiment: what happens with 2 rubber bands instead of 1?",
+   "The force is twice as large, so the acceleration is larger"
+  ],
+  [
+   "Trolley experiment: why must the rubber band's extension stay the same?",
+   "So the force on the trolley stays constant"
+  ],
+  [
+   "Trolley experiment: what happens when a mass is placed on the trolley?",
+   "The acceleration decreases"
+  ],
+  [
+   "For a constant force, what happens to acceleration if mass decreases?",
+   "Acceleration increases"
+  ],
+  [
+   "Force needed to give a 5 kg mass an acceleration of 2 m s⁻²",
+   "F = 5 × 2 = 10 N"
+  ],
+  [
+   "12 N acts on a 6 kg body. Its acceleration?",
+   "a = 12 / 6 = 2 m s⁻²"
+  ],
+  [
+   "8 N gives an object an acceleration of 2 m s⁻². Its mass?",
+   "m = 8 / 2 = 4 kg"
+  ],
+  [
+   "State Newton's third law",
+   "For every action, there is an equal and opposite reaction"
+  ],
+  [
+   "What is an action?",
+   "A force exerted by an object on another object"
+  ],
+  [
+   "What is a reaction?",
+   "A force exerted on the first object by the second object"
+  ],
+  [
+   "Why does a released balloon move upward?",
+   "Its walls push the air down (action); the air pushes the walls up (reaction)"
+  ],
+  [
+   "Balloon on a wire: which way does it move?",
+   "Opposite to the direction of the air leaving it"
+  ],
+  [
+   "Two children on planks push each other. What happens?",
+   "They move in opposite directions"
+  ],
+  [
+   "Rowing: action and reaction",
+   "Action: oars push water backward. Reaction: water pushes the oars, so the boat moves forward"
+  ],
+  [
+   "Swimming: action and reaction",
+   "Action: hands push water backward. Reaction: forward thrust by water on the swimmer"
+  ],
+  [
+   "What is momentum a measure of?",
+   "How difficult it is to stop the motion of a body"
+  ],
+  [
+   "The two factors momentum depends on",
+   "Mass and velocity"
+  ],
+  [
+   "Define momentum",
+   "The product of the mass of an object and its velocity, p = m × v"
+  ],
+  [
+   "Unit of momentum",
+   "kg m s⁻¹"
+  ],
+  [
+   "Why is momentum a vector?",
+   "Because velocity is a vector"
+  ],
+  [
+   "Momentum of 2000 kg at 20 m s⁻¹",
+   "40000 kg m s⁻¹"
+  ],
+  [
+   "Momentum of a 10 g bullet at 400 m s⁻¹",
+   "0.01 kg × 400 = 4 kg m s⁻¹"
+  ],
+  [
+   "A vehicle slows down. What happens to its momentum?",
+   "It decreases"
+  ],
+  [
+   "What is mass?",
+   "The amount of matter in an object; unit kg"
+  ],
+  [
+   "What is weight?",
+   "The force with which an object is attracted towards the earth"
+  ],
+  [
+   "Formula for weight",
+   "Weight = m g"
+  ],
+  [
+   "Unit of weight",
+   "Newton (N), because weight is a force"
+  ],
+  [
+   "Where does the weight of a body act?",
+   "At its centre of gravity"
+  ],
+  [
+   "Gravitational acceleration at sea level",
+   "9.8 m s⁻²"
+  ],
+  [
+   "Weight of a 3 kg mass",
+   "3 × 9.8 = 29.4 N"
+  ],
+  [
+   "Weight of an object on a mountain top compared with sea level",
+   "Less, because g decreases as we go up; the mass stays constant"
+  ],
+  [
+   "Weight of an object on the moon",
+   "About 1/6 of its weight on the earth"
+  ]
+ ],
+ "game": {
+  "name": "Newton's Law Sorter",
+  "bins": [
+   {
+    "id": "first",
+    "label": "First law",
+    "color": "#7a5af8"
+   },
+   {
+    "id": "second",
+    "label": "Second law",
+    "color": "#e2365b"
+   },
+   {
+    "id": "third",
+    "label": "Third law",
+    "color": "#ff7a1a"
+   },
+   {
+    "id": "mom",
+    "label": "Momentum",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "weight",
+    "label": "Mass and weight",
+    "color": "#d98a1c"
+   }
+  ],
+  "items": [
+   [
+    "Bodies at rest stay stationary",
+    "first"
+   ],
+   [
+    "Uniform velocity until an unbalanced force acts",
+    "first"
+   ],
+   [
+    "Passenger falls forward when the bus brakes",
+    "first"
+   ],
+   [
+    "Passenger falls back when the bus starts",
+    "first"
+   ],
+   [
+    "Seat belts",
+    "first"
+   ],
+   [
+    "Carom disc goes further with talcum powder",
+    "first"
+   ],
+   [
+    "Zero friction: the disc never stops",
+    "first"
+   ],
+   [
+    "Upper body keeps moving",
+    "first"
+   ],
+   [
+    "F = ma",
+    "second"
+   ],
+   [
+    "a ∝ F",
+    "second"
+   ],
+   [
+    "a ∝ 1/m",
+    "second"
+   ],
+   [
+    "a = F / m",
+    "second"
+   ],
+   [
+    "1 N = 1 kg × 1 m s⁻²",
+    "second"
+   ],
+   [
+    "Trolley pulled by rubber bands",
+    "second"
+   ],
+   [
+    "Two rubber bands: twice the force",
+    "second"
+   ],
+   [
+    "Extra mass on the trolley: less acceleration",
+    "second"
+   ],
+   [
+    "10 N gives 5 kg 2 m s⁻²",
+    "second"
+   ],
+   [
+    "Deceleration when force opposes motion",
+    "second"
+   ],
+   [
+    "Equal and opposite reaction",
+    "third"
+   ],
+   [
+    "Balloon shoots up as air rushes out",
+    "third"
+   ],
+   [
+    "Balloon on a straw along a wire",
+    "third"
+   ],
+   [
+    "Rowing a boat",
+    "third"
+   ],
+   [
+    "Swimming",
+    "third"
+   ],
+   [
+    "Children on planks push apart",
+    "third"
+   ],
+   [
+    "Oars push water backward",
+    "third"
+   ],
+   [
+    "Forward thrust by water",
+    "third"
+   ],
+   [
+    "p = m × v",
+    "mom"
+   ],
+   [
+    "kg m s⁻¹",
+    "mom"
+   ],
+   [
+    "Hard to stop a moving body",
+    "mom"
+   ],
+   [
+    "Bullet: tiny mass, huge speed",
+    "mom"
+   ],
+   [
+    "Catching a thrown putt",
+    "mom"
+   ],
+   [
+    "2000 kg at 20 m s⁻¹ gives 40000",
+    "mom"
+   ],
+   [
+    "Depends on mass and velocity",
+    "mom"
+   ],
+   [
+    "Fast vehicle: large",
+    "mom"
+   ],
+   [
+    "Vector because velocity is a vector",
+    "mom"
+   ],
+   [
+    "W = mg",
+    "weight"
+   ],
+   [
+    "Measured in newtons",
+    "weight"
+   ],
+   [
+    "Amount of matter, in kg",
+    "weight"
+   ],
+   [
+    "g = 9.8 m s⁻² at sea level",
+    "weight"
+   ],
+   [
+    "Acts at the centre of gravity",
+    "weight"
+   ],
+   [
+    "About 1/6 on the moon",
+    "weight"
+   ],
+   [
+    "3 kg gives 29.4 N",
+    "weight"
+   ],
+   [
+    "Less on a mountain top",
+    "weight"
+   ],
+   [
+    "Earth's gravitational attraction",
+    "weight"
+   ]
+  ]
+ }
+}

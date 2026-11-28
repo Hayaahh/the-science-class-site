@@ -1,0 +1,700 @@
+{
+ "id": "p1-u03",
+ "book": 1,
+ "unit": 3,
+ "title": "Structure of matter",
+ "subject": "Chemistry",
+ "pages": "Textbook pages 52 to 83",
+ "short": {
+  "intro": "Atoms are the building units of matter. Protons and neutrons sit in the nucleus; electrons move in shells around it.",
+  "branches": [
+   {
+    "id": "atom",
+    "label": "The atom",
+    "color": "#0f8a8c",
+    "points": [
+     "Matter: occupies space and has mass",
+     "Proton +, electron -, neutron no charge",
+     "Rutherford 1911: tiny positive nucleus at the centre",
+     "Bohr: electrons move in definite shells K, L, M, N",
+     "Protons = electrons, so the atom is neutral"
+    ]
+   },
+   {
+    "id": "numbers",
+    "label": "Atomic and mass number",
+    "color": "#f2a516",
+    "points": [
+     "Atomic number Z = number of protons",
+     "Mass number A = protons + neutrons",
+     "Neutrons = A - Z",
+     "Electron mass is about 1/1840 of a proton",
+     "Write A on top, Z at the bottom: 23 over 11 Na"
+    ]
+   },
+   {
+    "id": "config",
+    "label": "Electronic configuration",
+    "color": "#e2365b",
+    "points": [
+     "Shell maximums: K 2, L 8, M 18, N 32",
+     "Fill from the nucleus outwards: Na 2, 8, 1",
+     "Last shell holds at most 8: K is 2, 8, 8, 1",
+     "Ca is 2, 8, 8, 2",
+     "Outer shell electrons are valence electrons"
+    ]
+   },
+   {
+    "id": "table",
+    "label": "Periodic table",
+    "color": "#7a5af8",
+    "points": [
+     "First periodic table: Dmitri Mendeleeff",
+     "Modern table: atomic number and electronic configuration",
+     "Periods are rows; Groups are columns",
+     "Period = number of shells with electrons",
+     "Group = electrons in the outer shell",
+     "Mg 2, 8, 2: Period 3, Group II"
+    ]
+   },
+   {
+    "id": "isotopes",
+    "label": "Isotopes",
+    "color": "#2f6fd6",
+    "points": [
+     "Same element, different mass numbers",
+     "Same protons, different neutrons",
+     "Hydrogen: protium, deuterium, tritium",
+     "Neutrons: 0, 1, 2; mass numbers 1, 2, 3",
+     "Chlorine: 75 parts Cl-35, 25 parts Cl-37"
+    ]
+   },
+   {
+    "id": "patterns",
+    "label": "Patterns",
+    "color": "#d98a1c",
+    "points": [
+     "First ionisation energy: remove one electron from a gaseous atom",
+     "Na(g) to Na⁺(g) + e; Na is 495 kJ mol⁻¹",
+     "Lowest in Group I, highest in Group VIII of a Period",
+     "Ionisation energy decreases down a Group",
+     "Electronegativity rises across a Period, falls down a Group",
+     "Fluorine highest (4.0); noble gases no value"
+    ]
+   },
+   {
+    "id": "metals",
+    "label": "Metals",
+    "color": "#1f9d55",
+    "points": [
+     "Lustre, sonorous, malleable, ductile, good conductors",
+     "Form positive ions; basic oxides",
+     "Sodium: stored in kerosene, floats, vigorous with cold water",
+     "Magnesium: bright white flame, reacts with hot water",
+     "Magnelium = magnesium + aluminium alloy"
+    ]
+   },
+   {
+    "id": "nonmetals",
+    "label": "Non-metals and metalloids",
+    "color": "#ff7a1a",
+    "points": [
+     "Non-metals form negative ions and acidic oxides",
+     "Nitrogen: 78.1% of air, inert, fills bulbs",
+     "Sulphur: blue flame, sulphur dioxide",
+     "Carbon allotropes: diamond, graphite; graphite conducts",
+     "Metalloids: silicon (solar cells), boron",
+     "Al₂O₃ is amphoteric"
+    ]
+   },
+   {
+    "id": "formulae",
+    "label": "Valency and formulae",
+    "color": "#c2185b",
+    "points": [
+     "Valency: combining ability, measured against hydrogen",
+     "Exchange the valencies: Ca 2, Cl 1 gives CaCl₂",
+     "Mg 2, N 3 gives Mg₃N₂",
+     "Radicals: NH₄⁺, NO₃⁻, OH⁻, SO₄²⁻, CO₃²⁻, PO₄³⁻",
+     "More than one radical: brackets, Mg(NO₃)₂"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Matter",
+    "Anything that occupies space and has a mass"
+   ],
+   [
+    "Atomic number",
+    "Number of protons in an atom of the element (Z)"
+   ],
+   [
+    "Mass number",
+    "Protons + neutrons in the nucleus (A)"
+   ],
+   [
+    "Ion",
+    "A charged atom formed by losing or gaining electrons"
+   ],
+   [
+    "Electronic configuration",
+    "How electrons fill the energy levels from the nucleus outwards"
+   ],
+   [
+    "Periodic law",
+    "Properties of elements are periodic functions of their atomic number"
+   ],
+   [
+    "Valence electrons",
+    "Electrons in the outermost energy level"
+   ],
+   [
+    "Isotopes",
+    "Atoms of the same element with different mass numbers"
+   ],
+   [
+    "First ionisation energy",
+    "Minimum energy to remove an electron from a gaseous atom to form a unipositive gaseous ion"
+   ],
+   [
+    "Electronegativity",
+    "Ability of a bonded atom to attract the bond electrons towards itself"
+   ],
+   [
+    "Allotropes",
+    "Different forms of the same element, like diamond and graphite"
+   ],
+   [
+    "Amphoteric oxide",
+    "An oxide with both acidic and basic properties, like Al₂O₃"
+   ],
+   [
+    "Valency",
+    "The combining ability of an atom of an element"
+   ],
+   [
+    "Polyatomic ion",
+    "An orderly arranged group of atoms with a charge (a radical)"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Sodium in cold water",
+    "reagent": "A small piece of sodium in cold water",
+    "result": "Vigorous reaction: sodium hydroxide + hydrogen gas",
+    "from": "#cfe3f5",
+    "to": "#f2f2f2"
+   },
+   {
+    "name": "Freshly cut sodium",
+    "reagent": "Cut with a knife, leave about five minutes",
+    "result": "Silvery lustre, then tarnished",
+    "from": "#e8edf2",
+    "to": "#8a8f96"
+   },
+   {
+    "name": "Magnesium in air",
+    "reagent": "Heat the ribbon in air",
+    "result": "Bright white flame, white magnesium oxide",
+    "from": "#9aa3ab",
+    "to": "#ffffff"
+   },
+   {
+    "name": "Magnesium in water",
+    "reagent": "Cold water, then hot water",
+    "result": "No reaction cold; hot gives magnesium hydroxide + hydrogen gas",
+    "from": "#cfe3f5",
+    "to": "#eef3f7"
+   },
+   {
+    "name": "Sulphur in air",
+    "reagent": "Burn sulphur in air",
+    "result": "Blue flame, sulphur dioxide gas",
+    "from": "#f2d12e",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Nitrogen in an electric arc",
+    "reagent": "Strong electric arc (lightning) with oxygen",
+    "result": "Nitric oxide, then acidic nitrogen dioxide",
+    "from": "#f2f6fa",
+    "to": "#dfe6ee"
+   }
+  ],
+  "testsTitle": "Reactions of elements"
+ },
+ "flashcards": [
+  [
+   "What are the two main categories of things in our environment?",
+   "Matter and energy"
+  ],
+  [
+   "What is matter?",
+   "Anything that occupies space and has a mass"
+  ],
+  [
+   "Classify matter according to physical nature",
+   "Solid, liquid, gas"
+  ],
+  [
+   "Two kinds of pure substances",
+   "Elements and compounds"
+  ],
+  [
+   "Give one homogeneous and one heterogeneous mixture",
+   "Salt solution or sugar solution; lime + water or rice + sand"
+  ],
+  [
+   "Building units of matter",
+   "Atoms"
+  ],
+  [
+   "Three main subatomic particles",
+   "Protons, electrons, neutrons"
+  ],
+  [
+   "Charge of a proton, an electron and a neutron",
+   "Positive, negative, no charge"
+  ],
+  [
+   "Who put forward the nuclear model in 1911?",
+   "Ernest Rutherford"
+  ],
+  [
+   "What is in the nucleus?",
+   "Protons and neutrons, so it is positively charged"
+  ],
+  [
+   "Why is an atom electrically neutral?",
+   "It has equal numbers of protons and electrons, which are oppositely charged"
+  ],
+  [
+   "Why do electrons not fall on the nucleus?",
+   "They revolve very fast around the nucleus"
+  ],
+  [
+   "Who said electrons move in definite paths or shells?",
+   "Niels Bohr"
+  ],
+  [
+   "Letters of the first four shells",
+   "K, L, M, N"
+  ],
+  [
+   "Maximum electrons in K, L, M, N",
+   "2, 8, 18, 32"
+  ],
+  [
+   "Moving away from the nucleus, what happens to the energy of the levels?",
+   "It increases, but the gap between levels decreases"
+  ],
+  [
+   "Define atomic number",
+   "The number of protons in an atom of the element (symbol Z)"
+  ],
+  [
+   "Why is atomic number a unique characteristic of an element?",
+   "No two different elements have the same number of protons"
+  ],
+  [
+   "What is an ion?",
+   "A charged atom formed when electrons are lost or gained"
+  ],
+  [
+   "Does the atomic number change when an atom forms an ion?",
+   "No, the number of protons does not change"
+  ],
+  [
+   "Define mass number",
+   "Sum of protons and neutrons in the nucleus (symbol A)"
+  ],
+  [
+   "Mass of an electron compared with a proton",
+   "About 1/1840"
+  ],
+  [
+   "How do you find the number of neutrons?",
+   "Mass number - atomic number"
+  ],
+  [
+   "In 23 over 11 Na, what are the numbers?",
+   "23 = mass number (top), 11 = atomic number (bottom)"
+  ],
+  [
+   "Define electronic configuration",
+   "How electrons are filled in the energy levels from the nucleus outwards"
+  ],
+  [
+   "Electronic configuration of sodium",
+   "2, 8, 1"
+  ],
+  [
+   "Electronic configuration of potassium and calcium",
+   "K 2, 8, 8, 1; Ca 2, 8, 8, 2"
+  ],
+  [
+   "Why is potassium not 2, 8, 9?",
+   "The last energy level with electrons can hold at most 8"
+  ],
+  [
+   "Who first introduced a periodic table?",
+   "Dmitri Mendeleeff, a Russian scientist"
+  ],
+  [
+   "The modern periodic table is based on",
+   "Atomic number and electronic configuration"
+  ],
+  [
+   "State the periodic law",
+   "Properties of elements are periodic functions of their atomic number"
+  ],
+  [
+   "Rows and columns of the periodic table are called",
+   "Periods (rows) and Groups (columns)"
+  ],
+  [
+   "What decides the Period of an element?",
+   "Number of energy levels carrying electrons"
+  ],
+  [
+   "What decides the Group of an element?",
+   "Number of electrons in the outermost energy level"
+  ],
+  [
+   "Position of magnesium (2, 8, 2)",
+   "Period 3, Group II"
+  ],
+  [
+   "Position of potassium (2, 8, 8, 1)",
+   "Period 4, Group I"
+  ],
+  [
+   "Define isotopes",
+   "Atoms of the same element with different mass numbers"
+  ],
+  [
+   "Three isotopes of hydrogen",
+   "Protium, deuterium, tritium"
+  ],
+  [
+   "Neutrons in protium, deuterium, tritium",
+   "0, 1, 2"
+  ],
+  [
+   "Percentage abundance of the chlorine isotopes",
+   "Cl-35: 75 parts, Cl-37: 25 parts in hundred"
+  ],
+  [
+   "Define first ionisation energy",
+   "Minimum energy to remove an electron from a gaseous atom to form a unipositive gaseous ion"
+  ],
+  [
+   "Unit of first ionisation energy",
+   "kJ mol⁻¹ (for 6.022 × 10²³ atoms)"
+  ],
+  [
+   "First ionisation energy of sodium",
+   "495 kJ mol⁻¹"
+  ],
+  [
+   "Which Group has the lowest and highest first ionisation energy in a Period?",
+   "Lowest Group I, highest Group VIII"
+  ],
+  [
+   "Why does ionisation energy decrease down a Group?",
+   "More energy levels, so the nucleus attracts the outer electrons less"
+  ],
+  [
+   "Define electronegativity",
+   "Ability of a bonded atom to attract the bond electrons towards itself"
+  ],
+  [
+   "Element with the highest electronegativity",
+   "Fluorine (4.0 on the Pauling scale)"
+  ],
+  [
+   "Why do noble gases have no Pauling value?",
+   "They show less tendency to form chemical bonds"
+  ],
+  [
+   "Trend of electronegativity",
+   "Increases across a Period, decreases down a Group"
+  ],
+  [
+   "How many elements are metals?",
+   "More than 80"
+  ],
+  [
+   "How is sodium stored and why?",
+   "In paraffin oil or kerosene, so it does not touch air"
+  ],
+  [
+   "Why does sodium float on water?",
+   "Its density (0.97 g cm⁻³) is less than water"
+  ],
+  [
+   "How does magnesium react with water?",
+   "No reaction with cold water; hot water gives magnesium hydroxide and hydrogen gas"
+  ],
+  [
+   "What is magnelium?",
+   "An alloy of magnesium and aluminium, used in aircraft and automobiles"
+  ],
+  [
+   "Percentage of nitrogen in the atmosphere",
+   "About 78.1% by volume"
+  ],
+  [
+   "A non-metal that conducts electricity",
+   "Graphite"
+  ],
+  [
+   "How does sulphur burn in air?",
+   "Blue flame, forming sulphur dioxide"
+  ],
+  [
+   "Two uses of silicon",
+   "Transistors and diodes, solar cells, computer equipment"
+  ],
+  [
+   "Name an amphoteric oxide",
+   "Aluminium oxide, Al₂O₃"
+  ],
+  [
+   "Define valency",
+   "Combining ability of an atom, measured relative to hydrogen"
+  ]
+ ],
+ "game": {
+  "name": "Periodic Table Sort Rush",
+  "bins": [
+   {
+    "id": "met",
+    "label": "Metal",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "non",
+    "label": "Non-metal",
+    "color": "#e07a2e"
+   },
+   {
+    "id": "mld",
+    "label": "Metalloid",
+    "color": "#2e9e5b"
+   },
+   {
+    "id": "nob",
+    "label": "Noble gas",
+    "color": "#8a5a3c"
+   }
+  ],
+  "items": [
+   [
+    "Lithium",
+    "met"
+   ],
+   [
+    "Beryllium",
+    "met"
+   ],
+   [
+    "Sodium",
+    "met"
+   ],
+   [
+    "Magnesium",
+    "met"
+   ],
+   [
+    "Aluminium",
+    "met"
+   ],
+   [
+    "Potassium",
+    "met"
+   ],
+   [
+    "Calcium",
+    "met"
+   ],
+   [
+    "Iron",
+    "met"
+   ],
+   [
+    "Copper",
+    "met"
+   ],
+   [
+    "Silver",
+    "met"
+   ],
+   [
+    "Gold",
+    "met"
+   ],
+   [
+    "Mercury",
+    "met"
+   ],
+   [
+    "Zinc",
+    "met"
+   ],
+   [
+    "Forms positive ions (cations)",
+    "met"
+   ],
+   [
+    "Oxide forms a basic solution",
+    "met"
+   ],
+   [
+    "Malleable and ductile",
+    "met"
+   ],
+   [
+    "Sonorous",
+    "met"
+   ],
+   [
+    "Hydrogen",
+    "non"
+   ],
+   [
+    "Carbon",
+    "non"
+   ],
+   [
+    "Nitrogen",
+    "non"
+   ],
+   [
+    "Oxygen",
+    "non"
+   ],
+   [
+    "Fluorine",
+    "non"
+   ],
+   [
+    "Phosphorus",
+    "non"
+   ],
+   [
+    "Sulphur",
+    "non"
+   ],
+   [
+    "Chlorine",
+    "non"
+   ],
+   [
+    "Bromine",
+    "non"
+   ],
+   [
+    "Iodine",
+    "non"
+   ],
+   [
+    "Forms negative ions (anions)",
+    "non"
+   ],
+   [
+    "Many oxides are acidic",
+    "non"
+   ],
+   [
+    "Brittle, poor conductor",
+    "non"
+   ],
+   [
+    "Graphite",
+    "non"
+   ],
+   [
+    "Diamond",
+    "non"
+   ],
+   [
+    "Boron",
+    "mld"
+   ],
+   [
+    "Silicon",
+    "mld"
+   ],
+   [
+    "Germanium",
+    "mld"
+   ],
+   [
+    "Arsenic",
+    "mld"
+   ],
+   [
+    "Antimony",
+    "mld"
+   ],
+   [
+    "Tellurium",
+    "mld"
+   ],
+   [
+    "Between metals and non-metals",
+    "mld"
+   ],
+   [
+    "Around the steps of the table",
+    "mld"
+   ],
+   [
+    "Used in solar cells",
+    "mld"
+   ],
+   [
+    "Black crystalline solid, melts at 2200 °C",
+    "mld"
+   ],
+   [
+    "Helium",
+    "nob"
+   ],
+   [
+    "Neon",
+    "nob"
+   ],
+   [
+    "Argon",
+    "nob"
+   ],
+   [
+    "Krypton",
+    "nob"
+   ],
+   [
+    "Xenon",
+    "nob"
+   ],
+   [
+    "Radon",
+    "nob"
+   ],
+   [
+    "No Pauling electronegativity value",
+    "nob"
+   ],
+   [
+    "Group VIII / 0",
+    "nob"
+   ],
+   [
+    "Highest first ionisation energy in its Period",
+    "nob"
+   ]
+  ]
+ }
+}

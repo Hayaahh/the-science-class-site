@@ -1,0 +1,128 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 7 exercises, page 137, Q01",
+  "q": "01. Find the relative molecular mass of the following substances. (R.A.M ( H - 1, C - 12, N - 14, O - 16, S - 32, Cl - 35.5)",
+  "parts": [
+   {
+    "q": "i. CH₃OH (Methyl alcohol / Methanol)"
+   },
+   {
+    "q": "ii. CS₂ (Carbon disulphide)"
+   },
+   {
+    "q": "iii. C₈H₁₈ (Octane)"
+   },
+   {
+    "q": "iv. CH₃COOH (Acetic acid)"
+   },
+   {
+    "q": "v. C₁₂H₂₂O₁₁ (Sucrose)"
+   },
+   {
+    "q": "vi. CO(NH₂)₂ (Urea)"
+   },
+   {
+    "q": "vii. C₉H₈O₄ (Aspirin)"
+   },
+   {
+    "q": "viii. HNO₃ (Nitric acid)"
+   },
+   {
+    "q": "ix. CCl₄ (Carbon tetrachloride)"
+   },
+   {
+    "q": "x. C₈H₉NO₂ (Paracetamol)"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 7 exercises, page 137, Q02",
+  "q": "02. Find the molar mass of the following compounds. (R.A.M : H - 1, C - 12, N - 14, O - 16, Na - 23, Mg - 24, Al - 27, S - 32, Cl - 35.5, Ca - 40, Cu - 63.5)",
+  "parts": [
+   {
+    "q": "i. CO₂ (Carbon dioxide)"
+   },
+   {
+    "q": "ii. NaCl (Sodium chloride)"
+   },
+   {
+    "q": "iii. CaCO₃ (Calcium carbonate)"
+   },
+   {
+    "q": "iv. NH₄Cl (Ammonium chloride)"
+   },
+   {
+    "q": "v. Mg₃N₂ (Magnesium nitride)"
+   },
+   {
+    "q": "vi. H₂S (Hydrogen sulphide)"
+   },
+   {
+    "q": "vii. AlCl₃ (Aluminium chloride)"
+   },
+   {
+    "q": "viii. (NH₄)₂CO₃ (Ammonium carbonate)"
+   },
+   {
+    "q": "ix. CuSO₄ (Copper sulphate)"
+   },
+   {
+    "q": "x. Na₂C₂O₄ (Sodium oxalate)"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 7 exercises, page 138, Q03",
+  "q": "03.",
+  "parts": [
+   {
+    "q": "i. What is the amount of substance in moles in 12 g of magnesium (Mg) ?"
+   },
+   {
+    "q": "ii. What is the amount of substance in moles in 10 g of calcium carbonate (CaCO₃) ?"
+   },
+   {
+    "q": "iii. How many molecules are there in 5 mol of carbon dioxide (CO₂) ?"
+   },
+   {
+    "q": "iv. How many water molecules are present in 4 mol of water (H₂O) ?"
+   },
+   {
+    "q": "v. What is the mass of 2 mol of urea (CO(NH₂)₂) ?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 7 exercises, page 138, Q04",
+  "q": "04. How many moles of oxygen atoms (O) does one mole of each of the following compounds contain ?",
+  "parts": [
+   {
+    "q": "i. Al₂O₃"
+   },
+   {
+    "q": "ii. CO₂"
+   },
+   {
+    "q": "iii. Cl₂O₇"
+   },
+   {
+    "q": "iv. CH₃COOH"
+   },
+   {
+    "q": "v. Ba₃(PO₄)₂"
+   }
+  ],
+  "answer": null
+ }
+]

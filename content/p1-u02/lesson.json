@@ -1,0 +1,660 @@
+{
+ "id": "p1-u02",
+ "book": 1,
+ "unit": 2,
+ "title": "Motion in a straight line",
+ "subject": "Physics",
+ "pages": "Textbook pages 23 to 51",
+ "short": {
+  "intro": "Distance or displacement, speed or velocity, and how fast velocity changes: acceleration. Graphs show it all.",
+  "branches": [
+   {
+    "id": "distance",
+    "label": "Distance",
+    "color": "#0f8a8c",
+    "points": [
+     "Distance depends on the path taken",
+     "Displacement: change of position in a particular direction",
+     "Magnitude of displacement = shortest distance between the two points",
+     "Displacement depends only on the initial and final points",
+     "Opposite direction = negative: 60 m + (-40 m) = 20 m"
+    ]
+   },
+   {
+    "id": "scalar",
+    "label": "Scalar & vector",
+    "color": "#7a5af8",
+    "points": [
+     "Scalar: described only by its magnitude",
+     "Vector: described by its magnitude and direction",
+     "Scalars: speed, mass, time, distance",
+     "Vectors: displacement, velocity, acceleration, weight",
+     "Write a direction like: 160 m in the direction 70° from north to west"
+    ]
+   },
+   {
+    "id": "speed",
+    "label": "Speed",
+    "color": "#f2a516",
+    "points": [
+     "Rate at which a distance is traversed",
+     "speed = distance / time",
+     "Unit: m s⁻¹",
+     "Same distance every second = uniform speed",
+     "Mean (average) speed = total distance / total time",
+     "Speed is a scalar"
+    ]
+   },
+   {
+    "id": "velocity",
+    "label": "Velocity",
+    "color": "#e2365b",
+    "points": [
+     "Rate of change of displacement",
+     "velocity = displacement / time",
+     "A vector: magnitude and direction",
+     "Constant velocity: neither magnitude nor direction changes",
+     "Displacement = velocity × time",
+     "-4 m s⁻¹ means 4 m s⁻¹ in the opposite direction"
+    ]
+   },
+   {
+    "id": "acceleration",
+    "label": "Acceleration",
+    "color": "#ff7a1a",
+    "points": [
+     "Rate of change of velocity",
+     "a = (final velocity - initial velocity) / time",
+     "Unit: m s⁻²",
+     "Negative acceleration = deceleration",
+     "Uniform: velocity changes by the same amount every second",
+     "Displacement = mean velocity × time; mean = (initial + final) / 2"
+    ]
+   },
+   {
+    "id": "dtgraph",
+    "label": "s-t graphs",
+    "color": "#2f6fd6",
+    "points": [
+     "Time on the x-axis, displacement on the y-axis",
+     "Uniform velocity: a straight line",
+     "Non uniform velocity: a curve",
+     "Gradient = velocity",
+     "Pick two distant points for a more accurate gradient"
+    ]
+   },
+   {
+    "id": "vtgraph",
+    "label": "v-t graphs",
+    "color": "#1f9d55",
+    "points": [
+     "Time on the x-axis, velocity on the y-axis",
+     "Gradient = acceleration",
+     "Constant velocity: line parallel to the x-axis",
+     "Uniform acceleration: a straight sloping line",
+     "Area under the graph = displacement",
+     "Triangle: ½ × base × height; trapezoid for the whole trip"
+    ]
+   },
+   {
+    "id": "gravity",
+    "label": "Gravity (g)",
+    "color": "#d98a1c",
+    "points": [
+     "g: acceleration caused by the earth's gravitational attraction",
+     "About 9.8 m s⁻² at sea level",
+     "Falling: velocity increases by 9.8 m s⁻¹ every second",
+     "Going up: -9.8 m s⁻²; velocity is 0 at the maximum height",
+     "Take g = 10 m s⁻² for easy calculations"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Distance",
+    "Length of the path travelled; depends on the path"
+   ],
+   [
+    "Displacement",
+    "Change of position from one point to another in a particular direction"
+   ],
+   [
+    "Scalar quantity",
+    "Described only by its magnitude"
+   ],
+   [
+    "Vector quantity",
+    "Described by its magnitude and direction"
+   ],
+   [
+    "Speed",
+    "Distance traversed in a unit time"
+   ],
+   [
+    "Mean speed",
+    "Total distance travelled divided by total time; also called average speed"
+   ],
+   [
+    "Velocity",
+    "Rate of change of displacement"
+   ],
+   [
+    "Acceleration",
+    "Rate of change of velocity"
+   ],
+   [
+    "Deceleration",
+    "A negative acceleration (retardation)"
+   ],
+   [
+    "Gradient",
+    "Difference in y-coordinates divided by difference in x-coordinates"
+   ],
+   [
+    "Gravitational acceleration",
+    "Acceleration due to the earth's gravitational attraction, g"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Speed",
+    "reagent": "distance ÷ time",
+    "result": "m s⁻¹",
+    "from": "#f6e7a1",
+    "to": "#f2a516"
+   },
+   {
+    "name": "Velocity",
+    "reagent": "displacement ÷ time",
+    "result": "m s⁻¹",
+    "from": "#f8c8d2",
+    "to": "#e2365b"
+   },
+   {
+    "name": "Acceleration",
+    "reagent": "(final velocity - initial velocity) ÷ time",
+    "result": "m s⁻²",
+    "from": "#ffd6b8",
+    "to": "#ff7a1a"
+   },
+   {
+    "name": "Displacement (uniform acceleration)",
+    "reagent": "mean velocity × time",
+    "result": "m",
+    "from": "#c9e3f6",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Gradient of a v-t graph",
+    "reagent": "difference between velocities ÷ time",
+    "result": "acceleration",
+    "from": "#c4ead3",
+    "to": "#1f9d55"
+   },
+   {
+    "name": "Area under a v-t graph",
+    "reagent": "velocity × time (or ½ × base × height)",
+    "result": "displacement",
+    "from": "#e3dcfd",
+    "to": "#7a5af8"
+   }
+  ],
+  "testsKind": "formula",
+  "testsTitle": "Key formulas"
+ },
+ "flashcards": [
+  [
+   "What does distance depend on?",
+   "The starting and end points and also the path used"
+  ],
+  [
+   "Define displacement",
+   "A change of position from one point to another point in a particular direction"
+  ],
+  [
+   "Magnitude of displacement",
+   "The shortest distance between the two points"
+  ],
+  [
+   "What does displacement depend on?",
+   "Only the initial and final points"
+  ],
+  [
+   "Define a scalar quantity",
+   "A physical quantity described only by its magnitude"
+  ],
+  [
+   "Define a vector quantity",
+   "A physical quantity described by its magnitude and direction"
+  ],
+  [
+   "Four scalar quantities named in the book",
+   "Speed, mass, time, distance"
+  ],
+  [
+   "Four vector quantities named in the book",
+   "Displacement, acceleration, velocity, weight"
+  ],
+  [
+   "Is distance a scalar or a vector?",
+   "Scalar: it has only a magnitude"
+  ],
+  [
+   "Is displacement a scalar or a vector?",
+   "Vector: it has a magnitude and a direction"
+  ],
+  [
+   "Paths A to B: 320 m, 200 m, 240 m. Straight line 160 m east. Displacement?",
+   "160 m to the east, whichever path is used"
+  ],
+  [
+   "Home to school: AB 100 m + BC 400 m + CD 200 m. Distance?",
+   "700 m (displacement 500 m along AD)"
+  ],
+  [
+   "Athlete's displacement on the 200 m track",
+   "160 m in the direction 70° from north to west"
+  ],
+  [
+   "Walk 60 m forward, then 40 m back. Displacement?",
+   "60 m + (-40 m) = 20 m"
+  ],
+  [
+   "Walk 60 m forward, then 60 m back. Displacement?",
+   "Zero: back at the starting point"
+  ],
+  [
+   "40 m East then 30 m North. Total distance?",
+   "70 m (displacement AC is 50 m)"
+  ],
+  [
+   "Define speed",
+   "The rate at which a given distance is traversed; distance traversed in a unit time"
+  ],
+  [
+   "Formula for speed",
+   "speed = distance / time"
+  ],
+  [
+   "Unit of speed",
+   "m s⁻¹"
+  ],
+  [
+   "What does a speedometer show?",
+   "The speed of the vehicle at a particular instant"
+  ],
+  [
+   "When is the speed uniform?",
+   "When the same distance is traversed during each equal time interval, e.g. 3 m every second"
+  ],
+  [
+   "Formula for mean speed",
+   "Total distance travelled / total time duration"
+  ],
+  [
+   "Another name for mean speed",
+   "Average speed"
+  ],
+  [
+   "100 km from near Colombo to Peradeniya in 2 hours. Average speed?",
+   "50 kilometers per hour"
+  ],
+  [
+   "Define velocity",
+   "The rate of change of the displacement"
+  ],
+  [
+   "Formula for velocity",
+   "velocity = displacement / time"
+  ],
+  [
+   "Why is speed a scalar but velocity a vector?",
+   "Speed uses distance (no direction); velocity uses displacement (has direction)"
+  ],
+  [
+   "What stays the same at constant velocity?",
+   "Both the magnitude and the direction of the velocity"
+  ],
+  [
+   "Displacement at constant velocity",
+   "Displacement = velocity × time"
+  ],
+  [
+   "6 m s⁻¹ for 5 s at constant velocity. Displacement?",
+   "30 m"
+  ],
+  [
+   "Displacement 12 m in 4 s. Mean velocity?",
+   "3 m s⁻¹"
+  ],
+  [
+   "What does a velocity of -4 m s⁻¹ mean?",
+   "4 m s⁻¹ in the opposite direction"
+  ],
+  [
+   "Define acceleration",
+   "The rate of change of the velocity; change in velocity per unit time"
+  ],
+  [
+   "Formula for acceleration",
+   "(final velocity - initial velocity) / time"
+  ],
+  [
+   "Unit of acceleration",
+   "m s⁻²"
+  ],
+  [
+   "What does 2 m s⁻² mean?",
+   "The velocity changes by 2 m s⁻¹ during each second"
+  ],
+  [
+   "What is a deceleration?",
+   "A negative acceleration: the velocity is decreasing"
+  ],
+  [
+   "12 m s⁻¹ to 0 in 4 s. Acceleration?",
+   "-3 m s⁻², a deceleration of 3 m s⁻²"
+  ],
+  [
+   "What is a uniform acceleration?",
+   "The velocity increases or decreases by the same amount every second"
+  ],
+  [
+   "Displacement under uniform acceleration",
+   "Mean velocity × time"
+  ],
+  [
+   "Mean velocity under uniform acceleration",
+   "(initial velocity + final velocity) / 2"
+  ],
+  [
+   "From rest to 12 m s⁻¹ in 6 s. Displacement?",
+   "(0 + 12)/2 × 6 = 36 m"
+  ],
+  [
+   "Axes of a displacement-time graph",
+   "Time on the x-axis, displacement on the y-axis"
+  ],
+  [
+   "Shape of an s-t graph for uniform velocity",
+   "A straight line (non uniform velocity gives a curve)"
+  ],
+  [
+   "Gradient of a displacement-time graph gives",
+   "Velocity"
+  ],
+  [
+   "How to make a gradient more accurate",
+   "Choose two distant points on the line"
+  ],
+  [
+   "Gradient of a velocity-time graph gives",
+   "Acceleration"
+  ],
+  [
+   "v-t graph for constant velocity",
+   "A straight line parallel to the x-axis"
+  ],
+  [
+   "Area under a velocity-time graph gives",
+   "Displacement"
+  ],
+  [
+   "Rest to 12 m s⁻¹ in 4 s: area under the v-t graph",
+   "½ × 12 × 4 = 24 m"
+  ],
+  [
+   "8 m s⁻¹ to rest in 4 s. Displacement?",
+   "8 × 4 / 2 = 16 m"
+  ],
+  [
+   "Total displacement on a v-t graph OABC",
+   "The area of the trapezoid OABC"
+  ],
+  [
+   "Why travel in low traffic hours?",
+   "Frequent slowing and starting makes the engine produce extra power and wastes energy"
+  ],
+  [
+   "What is gravitational acceleration?",
+   "The acceleration caused by the earth's gravitational attraction; symbol g"
+  ],
+  [
+   "Average value of g at sea level",
+   "About 9.8 m s⁻²"
+  ],
+  [
+   "Force acting on a falling body",
+   "The gravitational force exerted by the earth"
+  ],
+  [
+   "Gravitational acceleration of a body moving vertically upwards",
+   "-9.8 m s⁻²"
+  ],
+  [
+   "Falls from rest for 4 s. Velocity on reaching the ground?",
+   "39.2 m s⁻¹ (height fallen 78.4 m)"
+  ],
+  [
+   "Thrown up at 30 m s⁻¹ (g = 10). Maximum height?",
+   "30 × 3 / 2 = 45 m, reached after 3 s"
+  ],
+  [
+   "Velocity at the maximum height",
+   "Zero"
+  ]
+ ],
+ "game": {
+  "name": "Motion Match Dash",
+  "bins": [
+   {
+    "id": "scalar",
+    "label": "Scalar",
+    "color": "#7a5af8"
+   },
+   {
+    "id": "vector",
+    "label": "Vector",
+    "color": "#e2365b"
+   },
+   {
+    "id": "unit",
+    "label": "Unit",
+    "color": "#f2a516"
+   },
+   {
+    "id": "stg",
+    "label": "s-t graph",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "vtg",
+    "label": "v-t graph",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "grav",
+    "label": "Gravity",
+    "color": "#d98a1c"
+   }
+  ],
+  "items": [
+   [
+    "Distance",
+    "scalar"
+   ],
+   [
+    "Speed",
+    "scalar"
+   ],
+   [
+    "Mass",
+    "scalar"
+   ],
+   [
+    "Time",
+    "scalar"
+   ],
+   [
+    "Mean speed",
+    "scalar"
+   ],
+   [
+    "Average speed",
+    "scalar"
+   ],
+   [
+    "Magnitude only",
+    "scalar"
+   ],
+   [
+    "700 m walked to school",
+    "scalar"
+   ],
+   [
+    "Shown on a speedometer",
+    "scalar"
+   ],
+   [
+    "Displacement",
+    "vector"
+   ],
+   [
+    "Velocity",
+    "vector"
+   ],
+   [
+    "Acceleration",
+    "vector"
+   ],
+   [
+    "Weight",
+    "vector"
+   ],
+   [
+    "Deceleration",
+    "vector"
+   ],
+   [
+    "Magnitude and direction",
+    "vector"
+   ],
+   [
+    "160 m, 70° from north to west",
+    "vector"
+   ],
+   [
+    "4 m s⁻¹ in the opposite direction",
+    "vector"
+   ],
+   [
+    "m s⁻¹ for speed",
+    "unit"
+   ],
+   [
+    "m s⁻²",
+    "unit"
+   ],
+   [
+    "Metre (m)",
+    "unit"
+   ],
+   [
+    "Second (s)",
+    "unit"
+   ],
+   [
+    "Kilometers per hour",
+    "unit"
+   ],
+   [
+    "m s⁻¹ for velocity",
+    "unit"
+   ],
+   [
+    "Gradient gives velocity",
+    "stg"
+   ],
+   [
+    "Displacement on the y-axis",
+    "stg"
+   ],
+   [
+    "Straight line = uniform velocity",
+    "stg"
+   ],
+   [
+    "Curve = non uniform velocity",
+    "stg"
+   ],
+   [
+    "Flat line = body not moving",
+    "stg"
+   ],
+   [
+    "Line back down to 0 = returned to start",
+    "stg"
+   ],
+   [
+    "Gradient gives acceleration",
+    "vtg"
+   ],
+   [
+    "Area under it = displacement",
+    "vtg"
+   ],
+   [
+    "Velocity on the y-axis",
+    "vtg"
+   ],
+   [
+    "Line parallel to x-axis = constant velocity",
+    "vtg"
+   ],
+   [
+    "Trapezoid OABC",
+    "vtg"
+   ],
+   [
+    "Sloping straight line = uniform acceleration",
+    "vtg"
+   ],
+   [
+    "½ × 12 × 4 = 24 m",
+    "vtg"
+   ],
+   [
+    "Symbol g",
+    "grav"
+   ],
+   [
+    "About 9.8 m s⁻² at sea level",
+    "grav"
+   ],
+   [
+    "Force from the earth",
+    "grav"
+   ],
+   [
+    "-9.8 m s⁻² going up",
+    "grav"
+   ],
+   [
+    "Velocity 0 at maximum height",
+    "grav"
+   ],
+   [
+    "Falling fruit speeds up",
+    "grav"
+   ],
+   [
+    "39.2 m s⁻¹ after 4 s of falling",
+    "grav"
+   ],
+   [
+    "Take g = 10 m s⁻²",
+    "grav"
+   ]
+  ]
+ }
+}

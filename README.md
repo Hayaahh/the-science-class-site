@@ -32,7 +32,7 @@ A learning site for Grade 10 Science, lesson by lesson. Students earn flowers fo
 
 - O/L paper structure, and a per-lesson set of O/L past questions.
 - 3D effects and a 3D bouquet you can spin.
-- The rest of the units (only Part 1, Unit 1 is done).
+- Units 8 to 20 (units 1 to 7 are done).
 - Real accounts for students on their own phones need an online database (for example Supabase). `store.js` is written so it can be swapped for one.
 
 ## Asking Cursor for changes

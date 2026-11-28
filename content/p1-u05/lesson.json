@@ -1,0 +1,624 @@
+{
+ "id": "p1-u05",
+ "book": 1,
+ "unit": 5,
+ "title": "Friction",
+ "subject": "Physics",
+ "pages": "Textbook pages 98 to 109",
+ "short": {
+  "intro": "Friction is a force between surfaces in contact that always opposes motion or the tendency to move.",
+  "branches": [
+   {
+    "id": "nature",
+    "label": "What friction is",
+    "color": "#0f8a8c",
+    "points": [
+     "A force from the surface that opposes motion",
+     "Always opposes the motion of an object",
+     "Acts between two surfaces in contact",
+     "Smoother surface: object moves a longer distance",
+     "This lesson: friction between solid bodies only"
+    ]
+   },
+   {
+    "id": "static",
+    "label": "Static friction",
+    "color": "#2f6fd6",
+    "points": [
+     "Acts before the body begins to move",
+     "Equal and opposite to the applied force",
+     "Adjusts automatically as the push grows",
+     "Can increase only up to a maximum value",
+     "No relative motion yet"
+    ]
+   },
+   {
+    "id": "limiting",
+    "label": "Limiting friction",
+    "color": "#f2a516",
+    "points": [
+     "The maximum frictional force",
+     "Acts as the body just begins to move",
+     "Equal to the force needed to just start the motion",
+     "Measured with a Newton balance in the activities",
+     "Push more than this: an unbalanced force starts motion"
+    ]
+   },
+   {
+    "id": "dynamic",
+    "label": "Dynamic friction",
+    "color": "#e2365b",
+    "points": [
+     "Acts on a body that is moving",
+     "Acts after the motion starts",
+     "Slightly less than limiting friction",
+     "Bodies are in relative motion"
+    ]
+   },
+   {
+    "id": "factors",
+    "label": "What it depends on",
+    "color": "#7a5af8",
+    "points": [
+     "Nature of the contact surfaces: yes (Activity 2)",
+     "Rougher sand paper: more limiting friction",
+     "Normal reaction R: yes (Activity 4)",
+     "More weight, bigger R, more limiting friction",
+     "Area of contact: no (Activity 3)",
+     "On a horizontal table, weight = perpendicular reaction"
+    ]
+   },
+   {
+    "id": "loss",
+    "label": "Disadvantages",
+    "color": "#d98a1c",
+    "points": [
+     "Machine parts slide on one another",
+     "Extra work done against friction",
+     "Loss of energy",
+     "Lost energy appears as heat",
+     "Temperature of the parts rises"
+    ]
+   },
+   {
+    "id": "reduce",
+    "label": "Reducing friction",
+    "color": "#1f9d55",
+    "points": [
+     "Reduce roughness or polish the surfaces",
+     "Lubricators: graphite, lubrication oil, grease",
+     "Balls that roll between the surfaces",
+     "Ball bearings join rotating parts to axles",
+     "Less friction: less energy loss and heating"
+    ]
+   },
+   {
+    "id": "uses",
+    "label": "Useful friction",
+    "color": "#ff7a1a",
+    "points": [
+     "Walking without slipping",
+     "Tyre grooves increase grip and let water pass",
+     "Coir rope fibres hold by friction",
+     "Coir knot harder to untie than nylon",
+     "Bicycle brake pads press on the wheel rim",
+     "Disc brakes press pads on a disc"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Friction",
+    "A force that tends to stop relative motion between two bodies in contact"
+   ],
+   [
+    "Static friction",
+    "The frictional force that acts before the body begins to move"
+   ],
+   [
+    "Limiting friction",
+    "The maximum frictional force, when the body just begins to move"
+   ],
+   [
+    "Dynamic friction",
+    "The frictional force acting on a moving body"
+   ],
+   [
+    "Normal reaction",
+    "The reaction force perpendicular to the contact surfaces (R)"
+   ],
+   [
+    "Weight",
+    "W; on a horizontal table it equals the perpendicular reaction force"
+   ],
+   [
+    "Unbalanced force",
+    "The difference between the applied force and the frictional force when the push is too big for friction"
+   ],
+   [
+    "Lubricators",
+    "Graphite, lubrication oil or grease put between surfaces to reduce friction"
+   ],
+   [
+    "Ball bearings",
+    "Rolling balls that stop two surfaces sliding on each other"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Small pull",
+    "reagent": "Activity 1: pull the block gently with a Newton balance",
+    "result": "Block stays still; static friction balances the pull",
+    "from": "#cfe0f5",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Just moving",
+    "reagent": "Activity 1: increase the pull slowly",
+    "result": "Block just moves; reading = limiting friction",
+    "from": "#fdebd3",
+    "to": "#f2a516"
+   },
+   {
+    "name": "Rougher surface",
+    "reagent": "Activity 2: rougher sand paper under the block",
+    "result": "Limiting friction increases",
+    "from": "#e6dcff",
+    "to": "#7a5af8"
+   },
+   {
+    "name": "Different face down",
+    "reagent": "Activity 3: same block on faces of different area",
+    "result": "Limiting friction stays the same",
+    "from": "#d9f2f2",
+    "to": "#0f8a8c"
+   },
+   {
+    "name": "More blocks on top",
+    "reagent": "Activity 4: stack 20 N blocks (bigger R)",
+    "result": "Limiting friction increases",
+    "from": "#fde2e2",
+    "to": "#e2365b"
+   },
+   {
+    "name": "Lubricate",
+    "reagent": "Graphite, oil or grease between surfaces",
+    "result": "Friction reduced, less heat",
+    "from": "#d8f0e0",
+    "to": "#1f9d55"
+   }
+  ],
+  "testsTitle": "Friction activities",
+  "testsKind": "formula"
+ },
+ "flashcards": [
+  [
+   "What is a frictional force?",
+   "A force that opposes motion, exerted by a surface on an object moving or trying to move on it"
+  ],
+  [
+   "Does friction help or oppose motion?",
+   "Friction always opposes the motion of an object"
+  ],
+  [
+   "Why does a tapped pencil on a table slow down and stop?",
+   "The table surface exerts a frictional force that opposes its motion"
+  ],
+  [
+   "A pencil on a smoother surface than the table will",
+   "Move a longer distance before coming to rest"
+  ],
+  [
+   "Small push, table does not move. Why?",
+   "The floor exerts an equal and opposite force (friction), so the forces cancel out"
+  ],
+  [
+   "Push a bit harder and it still does not move. What happened to friction?",
+   "It automatically increased to balance the push"
+  ],
+  [
+   "Why does the table finally move when you push hard enough?",
+   "Friction cannot adjust beyond a certain limit, so an unbalanced force remains"
+  ],
+  [
+   "The unbalanced force that starts motion is equal to",
+   "The difference between the two opposite forces (applied force and friction)"
+  ],
+  [
+   "Full definition of frictional forces",
+   "Forces between surfaces of two objects in contact that oppose relative motion, or oppose the tendency to move"
+  ],
+  [
+   "Does friction act in liquids and gases?",
+   "Yes, but this lesson discusses only friction between solid bodies"
+  ],
+  [
+   "The three states of frictional force",
+   "Static, limiting and dynamic"
+  ],
+  [
+   "Friction acting when a force is applied but there is no relative motion",
+   "Static friction"
+  ],
+  [
+   "Friction acting as the body just begins to move",
+   "Limiting friction"
+  ],
+  [
+   "Friction acting on bodies in relative motion",
+   "Dynamic friction"
+  ],
+  [
+   "Items in Activity 1",
+   "A block of wood weighing 60 N and a Newton balance"
+  ],
+  [
+   "How is the Newton balance attached in Activity 1?",
+   "To a small ring fixed to the block of wood"
+  ],
+  [
+   "Maximum frictional force exerted by the table equals",
+   "The force necessary to just start the motion"
+  ],
+  [
+   "Static friction when the applied force is smaller than the maximum",
+   "Equal and opposite to the applied force"
+  ],
+  [
+   "What happens to static friction as the applied force increases?",
+   "It increases with it, up to a maximum value"
+  ],
+  [
+   "Define limiting frictional force",
+   "The maximum frictional force between the surfaces of two bodies in contact"
+  ],
+  [
+   "Define dynamic friction",
+   "The frictional force acting on a body after it starts to move (on bodies in motion)"
+  ],
+  [
+   "Compare dynamic friction and limiting friction",
+   "Dynamic friction is slightly less than the limiting frictional force"
+  ],
+  [
+   "Limiting friction includes a small extra force needed to",
+   "Give the body a velocity"
+  ],
+  [
+   "Three factors tested for limiting friction",
+   "Nature of the surfaces, area of contact, normal reaction"
+  ],
+  [
+   "Items in Activity 2",
+   "A 60 N block of wood, a Newton balance, sand paper of various roughness"
+  ],
+  [
+   "Result of Activity 2 (rougher sand paper)",
+   "Limiting friction increases with roughness"
+  ],
+  [
+   "Conclusion of Activity 2",
+   "Limiting friction depends on the nature of the surfaces in contact"
+  ],
+  [
+   "In Activity 3 the sand papers must be",
+   "Of equal roughness"
+  ],
+  [
+   "Result of Activity 3 (different faces on the table)",
+   "Limiting friction is the same for all faces"
+  ],
+  [
+   "Conclusion of Activity 3",
+   "Limiting friction does not depend on the surface area"
+  ],
+  [
+   "Items in Activity 4",
+   "Three blocks of wood each weighing 20 N, a Newton balance"
+  ],
+  [
+   "Result of Activity 4 (stacking blocks)",
+   "Limiting friction increases with increasing weight"
+  ],
+  [
+   "What is the normal reaction?",
+   "The reaction force perpendicular to the contact surfaces, exerted by the table (R)"
+  ],
+  [
+   "On a horizontal table, weight of the object equals",
+   "The perpendicular reaction force (R)"
+  ],
+  [
+   "Two blocks of 20 N on the table. Normal reaction?",
+   "40 N"
+  ],
+  [
+   "Conclusion of Activity 4",
+   "Limiting friction increases when the normal reaction increases"
+  ],
+  [
+   "Two factors limiting friction depends on",
+   "Nature of the contact surfaces and the normal reaction"
+  ],
+  [
+   "A factor limiting friction does not depend on",
+   "The area of the contact surfaces"
+  ],
+  [
+   "Why is energy lost in machines?",
+   "Extra work is done against friction as parts slide on one another"
+  ],
+  [
+   "Energy lost to friction appears as",
+   "Heat, raising the temperature of the object"
+  ],
+  [
+   "Three methods of reducing friction",
+   "Polish or reduce roughness; lubricators; balls that roll (ball bearings)"
+  ],
+  [
+   "Lubricators named in the textbook",
+   "Graphite, lubrication oil, grease"
+  ],
+  [
+   "How do ball bearings reduce friction?",
+   "Rolling balls prevent the two contact surfaces from sliding on each other"
+  ],
+  [
+   "Where are ball bearings used?",
+   "To connect rotating parts of vehicles and machines to stationary parts such as axles"
+  ],
+  [
+   "Why can we walk?",
+   "Friction from the surface on our feet prevents slipping"
+  ],
+  [
+   "Why do we slip on wet or oily floors?",
+   "Lack of friction"
+  ],
+  [
+   "Why are grooves etched on tyres?",
+   "To increase friction between tyre and road, and to let water pass through"
+  ],
+  [
+   "Why do wheels spin in the same place on mud or sand?",
+   "Friction is not enough for the wheels to move forward"
+  ],
+  [
+   "Why do vehicles skid on wet roads?",
+   "A water layer between road and tyre reduces friction"
+  ],
+  [
+   "Why is it dangerous to drive on worn tyres on rainy days?",
+   "Without grooves, water cannot pass through, friction is low and the vehicle skids"
+  ],
+  [
+   "Why do coir rope fibres not separate under a large force?",
+   "Friction among the fibres"
+  ],
+  [
+   "Which knot is easier to untie: nylon or coir?",
+   "Nylon, because friction among coir fibres is stronger"
+  ],
+  [
+   "How do bicycle brakes work?",
+   "Rubber brake pads press on the wheel rim; friction stops the bicycle"
+  ],
+  [
+   "How do disc brakes work?",
+   "Brake pads are pressed against a disc attached to the wheel; friction stops the wheel rotating"
+  ],
+  [
+   "In a disc brake, what presses the pads?",
+   "The piston"
+  ]
+ ],
+ "game": {
+  "name": "Grip or Slip",
+  "bins": [
+   {
+    "id": "stat",
+    "label": "Static friction",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "lim",
+    "label": "Limiting friction",
+    "color": "#f2a516"
+   },
+   {
+    "id": "dyn",
+    "label": "Dynamic friction",
+    "color": "#e2365b"
+   },
+   {
+    "id": "less",
+    "label": "Reduces friction",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "use",
+    "label": "Friction at work",
+    "color": "#ff7a1a"
+   }
+  ],
+  "items": [
+   [
+    "Table pushed gently, does not move",
+    "stat"
+   ],
+   [
+    "Before motion starts",
+    "stat"
+   ],
+   [
+    "Equal and opposite to the push",
+    "stat"
+   ],
+   [
+    "Grows as the push grows",
+    "stat"
+   ],
+   [
+    "No relative motion yet",
+    "stat"
+   ],
+   [
+    "Block at rest, small pull on balance",
+    "stat"
+   ],
+   [
+    "Balances a force smaller than the maximum",
+    "stat"
+   ],
+   [
+    "Adjusts automatically",
+    "stat"
+   ],
+   [
+    "The maximum frictional force",
+    "lim"
+   ],
+   [
+    "Block just begins to move",
+    "lim"
+   ],
+   [
+    "Force needed to just start motion",
+    "lim"
+   ],
+   [
+    "Newton balance reading as block starts",
+    "lim"
+   ],
+   [
+    "Increases with rougher sand paper",
+    "lim"
+   ],
+   [
+    "Increases with more blocks on top",
+    "lim"
+   ],
+   [
+    "Same on every face of the block",
+    "lim"
+   ],
+   [
+    "Depends on normal reaction",
+    "lim"
+   ],
+   [
+    "Includes small extra force to give velocity",
+    "lim"
+   ],
+   [
+    "Body already moving",
+    "dyn"
+   ],
+   [
+    "Slightly less than limiting friction",
+    "dyn"
+   ],
+   [
+    "Bodies in relative motion",
+    "dyn"
+   ],
+   [
+    "Acts after motion starts",
+    "dyn"
+   ],
+   [
+    "Friction on a sliding block",
+    "dyn"
+   ],
+   [
+    "Friction on a moving body",
+    "dyn"
+   ],
+   [
+    "Polishing surfaces",
+    "less"
+   ],
+   [
+    "Graphite",
+    "less"
+   ],
+   [
+    "Lubrication oil",
+    "less"
+   ],
+   [
+    "Grease",
+    "less"
+   ],
+   [
+    "Ball bearings",
+    "less"
+   ],
+   [
+    "Reducing roughness",
+    "less"
+   ],
+   [
+    "Balls rolling between surfaces",
+    "less"
+   ],
+   [
+    "Oil on a bicycle chain",
+    "less"
+   ],
+   [
+    "Smoother surface",
+    "less"
+   ],
+   [
+    "Walking without slipping",
+    "use"
+   ],
+   [
+    "Grooves on tyres",
+    "use"
+   ],
+   [
+    "Coir rope fibres hold",
+    "use"
+   ],
+   [
+    "Hard to untie coir knot",
+    "use"
+   ],
+   [
+    "Bicycle brake pads on the rim",
+    "use"
+   ],
+   [
+    "Disc brakes",
+    "use"
+   ],
+   [
+    "Brake pads pressed on a disc",
+    "use"
+   ],
+   [
+    "Stopping a moving vehicle",
+    "use"
+   ],
+   [
+    "Rubber brake pads",
+    "use"
+   ],
+   [
+    "Tyres gripping the road",
+    "use"
+   ],
+   [
+    "Tapped pencil slowing down on the table",
+    "dyn"
+   ],
+   [
+    "Wheels connected to axles with balls",
+    "less"
+   ]
+  ]
+ }
+}

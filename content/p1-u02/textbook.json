@@ -1,0 +1,190 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 2, Exercise 2.1, page 27",
+  "q": "A child starts from a point A and walks 40 m to the East until he reaches another point B and from B he walks 30 m to the North to reach the point C as shown in Figure 2.8. [Figure 2.8: A (starting point) to B 40 m, B to C 30 m, the straight line AC is marked 50 m.]",
+  "parts": [
+   {
+    "q": "What is the total distance traversed by the child?"
+   },
+   {
+    "q": "What is his displacement?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 2, Exercise 2.2, page 36, Q1",
+  "q": "If the velocity of an object increased uniformly from 0 to 12 m s-1 during 6 s, find the acceleration of the object.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 2, Exercise 2.2, page 36, Q2",
+  "q": "If the velocity of an object decreased uniformly from 16 m s-1 to 4 m s-1 during 4 s, calculate the deceleration of the object.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 2, Exercise 2.2, page 36, Q3",
+  "q": "Starting from rest, if an object travelled with an acceleration of 0.5 m s-2, for 10 s find the velocity of the object at the end of 10 s period.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 2, Exercise 2.2, page 36, Q4",
+  "q": "The velocity of an object moving on a straight line was 2 m s-1 at a certain instant. Its velocity changed to 6 m s-1, after accelerating for 4 s. Find the acceleration during the 4 s period.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb6",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 2 exercises, page 47, Q1",
+  "q": "1. (i) Explain the difference between distance and displacement.\n(ii) The path taken by a child in order to walk from a point A to a point C is shown in the figure below. [Figure: A to B 15 m, a right angle (90°) at B, B to C 20 m; a dashed line joins A and C.]",
+  "parts": [
+   {
+    "q": "(a) What is the total distance traversed by the child?"
+   },
+   {
+    "q": "(b) What is the displacement of the child?"
+   },
+   {
+    "q": "(c) If the child walked from A to C via B in 5 s, without stopping, find the (i) mean speed (ii) mean velocity of the child. over the 5 s period."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb7",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 2 exercises, pages 47 to 48, Q2",
+  "q": "2. (i) Briefly explain the difference between scalars and vectors.\n(ii) Classify the following physical quantities as scalars or vectors. Distance, displacement, speed, velocity\n(iii) The displacement-time graph of an object moving along a straight line is shown in the figure below. [Graph: displacement s (m) against time t (s): a straight line from 0 at 0 s up to 10 m at 4 s, level at 10 m from 4 s to 6 s, then a straight line down to 0 at 8 s.]",
+  "parts": [
+   {
+    "q": "(a) How far has the object moved after starting from rest?"
+   },
+   {
+    "q": "(b) How long has it taken to travel the above distance?"
+   },
+   {
+    "q": "(c) Find the maximum velocity of the object during that period."
+   },
+   {
+    "q": "(d) What can you say about the motion during the interval from 4 s to 6 s?"
+   },
+   {
+    "q": "(e) Comment on the motion during the interval from 6 s to 8 s."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb8",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 2 exercises, page 48, Q3",
+  "q": "3. (i) If the velocity of a body varied uniformly from 10 m s-1 to 25 m s-1 during a time interval of 5 s what was the acceleration of the body?\n(ii) Sketch the velocity - time graph for the above motion and find the distance travelled during the 5 s.\n(iii) The variation of the velocity of a certain object that travelled along a straight line is shown in the graph below. [Graph: v (m s-1) against t (s): a straight line from 0 at 0 s up to 6 m s-1 at 6 s, level at 6 m s-1 from 6 s to 12 s, then a straight line down to 0 at 15 s.]",
+  "parts": [
+   {
+    "q": "(a) Find the acceleration of the object during the first 6 s."
+   },
+   {
+    "q": "(b) Find the distance traversed by the object during the first 6 s."
+   },
+   {
+    "q": "(c) What is the distance traversed at a uniform velocity?"
+   },
+   {
+    "q": "(d) Find the deceleration during the last 3 s."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb9",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 2 exercises, page 49, Q4",
+  "q": "4. An object starting from rest and moving on a straight line at a constant acceleration acquires a velocity of 12 m s-1 in 8 s. Thereafter it moves for another 4 s at a uniform velocity of 12 m s-1. Ultimately it decelerates for 4 s and comes to rest.",
+  "parts": [
+   {
+    "q": "(i) Sketch the velocity - time graph for the above motion."
+   },
+   {
+    "q": "(ii) What is the acceleration of the object during the first 8 s?"
+   },
+   {
+    "q": "(iii) What is the distance traversed by the object during the first 8 s?"
+   },
+   {
+    "q": "(iv) What is the distance travelled at uniform velocity?"
+   },
+   {
+    "q": "(v) What is the deceleration of the object during the interval from 12 s to 16 s?"
+   },
+   {
+    "q": "(vi) What is the displacement of the object after 16 s?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb10",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 2 exercises, page 49, Q5",
+  "q": "5. An object starting from rest and travelling along a straight line takes 8 s to acquire a velocity of 16 m s-1. Next, it moves at a uniform velocity for 4 s and ultimately decelerates for 4 s before coming to rest.",
+  "parts": [
+   {
+    "q": "(i) Sketch a velocity-time graph for the above motion."
+   },
+   {
+    "q": "(ii) Find the deceleration during the first 8 s. [sic]"
+   },
+   {
+    "q": "(iii) What is the distance traversed by the object during the first 8 s?"
+   },
+   {
+    "q": "(iv) What is the distance traversed at a uniform velocity of 16 m s-1 ?"
+   },
+   {
+    "q": "(v) Find the deceleration during the last 4 s."
+   },
+   {
+    "q": "(vi) What is the distance moved during the last 4 s?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb11",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 2 exercises, page 49, Q6",
+  "q": "6. (i) A fruit in a tree that detaches from the stalk takes 4 s to fall to the ground\n(ii) An object is projected vertically upwards at an initial velocity of 30 m s-1.",
+  "parts": [
+   {
+    "q": "(i) (a) What is its velocity when it reaches the ground?"
+   },
+   {
+    "q": "(i) (b) What is the height that it fell from?"
+   },
+   {
+    "q": "(ii) (a) Find the time taken by the object to reach its maximum height."
+   },
+   {
+    "q": "(ii) (b) What is the maximum height reached by the object?"
+   },
+   {
+    "q": "(ii) (c) Sketch the velocity-time graph for the motion of the object from the time it was projected until it reaches the maximum height."
+   }
+  ],
+  "answer": null
+ }
+]

@@ -58,6 +58,8 @@
     return `<svg class="tube" viewBox="0 0 34 64" aria-hidden="true"><path d="M7 2 H27 V50 a10 10 0 0 1 -20 0 Z" fill="#fff" stroke="#9fb0bf" stroke-width="2"/><path class="liq" d="M9 26 H25 V50 a8 8 0 0 1 -16 0 Z" fill="${c}" style="transition:fill 1.2s ease"/><rect x="4" y="0" width="26" height="5" rx="2" fill="#9fb0bf"/></svg>`;
   }
   function testsBlock(lesson, opts = {}) {
+    /* formula units (physics) show plain cards: name, the formula, its unit. No test tube. */
+    if (lesson.short.testsKind === "formula") return `<div class="shortgrid">${lesson.short.tests.map(t => `<div class="testrow formula" style="display:block;border-left:6px solid ${esc(t.to || "#0f8a8c")}"><h4>${esc(t.name)}</h4><p style="font-size:1.15em;margin:6px 0"><b>${esc(t.reagent)}</b></p><p class="small" style="margin:0">${esc(t.result)}</p></div>`).join("")}</div>`;
     return `<div class="shortgrid">${lesson.short.tests.map((t, i) => `<div class="testrow" data-test="${i}">${tube(t, opts.static)}<div><h4>${esc(t.name)}</h4><p>${esc(t.reagent)}: <b>${esc(t.result)}</b></p>${opts.static ? "" : `<button class="btn small soft runtest" data-test="${i}">Run the test</button>`}</div></div>`).join("")}</div>`;
   }
   function termsBlock(lesson) {
@@ -68,7 +70,7 @@
       <p style="text-align:center;margin:0 0 6px">${esc(lesson.short.intro)}</p>
       <div class="fig">${mindmap(lesson, {}, { static: true })}</div>
       <div class="shortgrid">${lesson.short.branches.map(branchCard).join("")}</div>
-      <h2>Food tests at a glance</h2>${testsBlock(lesson, { static: true })}
+      ${(lesson.short.tests || []).length ? `<h2>${esc(lesson.short.testsTitle || "Tests and reactions")} at a glance</h2>${testsBlock(lesson, { static: true })}` : ""}
       <h2>Key terms</h2>${termsBlock(lesson)}${foot}</article>`;
   }
 
@@ -99,7 +101,7 @@
     const answered = [...P.questions, ...P.textbook].filter(q => q.answer);
     return `<article class="tsc-doc">${head(lesson.title, "Past paper questions")}
       ${block(P.questions, "Past paper questions", "Copied as printed in each paper. The source is under every question.")}
-      ${block(P.textbook, "Textbook exercises", "From the end of the unit in the Grade 10 Science Part I textbook.")}
+      ${block(P.textbook, "Textbook exercises", `From the end of the unit in the Grade 10 Science Part ${lesson.book === 2 ? "II" : "I"} textbook.`)}
       ${block(P.practice || [], "Practice questions", "Practice questions written from this lesson. These are not from past papers.")}
       ${answered.length ? `<h2 class="page">Answers given by the papers</h2><ol class="ans">${answered.map(q => `<li><b>${esc(q.source)}:</b> ${esc(q.answer)} <span class="small">(${esc(q.answer_source || "")})</span></li>`).join("")}</ol>` : ""}
       ${foot}</article>`;

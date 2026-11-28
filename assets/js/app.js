@@ -4,6 +4,8 @@
   const S = TSC.store, F = TSC.flowers, Rn = TSC.render, esc = Rn.esc;
   const CAT = window.TSC_CATALOG, LESSONS = window.TSC_LESSONS || {};
   const PARTS = CAT.parts;
+  /* a unit is ready as soon as its data file (data/pX-uNN.js) is loaded in index.html */
+  CAT.books.forEach(b => b.units.forEach(u => { const id = `p${b.id}-u${String(u.n).padStart(2, "0")}`; if (LESSONS[id]) { u.id = id; u.ready = true; } }));
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const app = $("#app");
   const GAME_T = [800, 2000, 3500];
@@ -69,6 +71,14 @@
   const ago = t => { const m = Math.round((Date.now() - t) / 60000); if (m < 1) return "just now"; if (m < 60) return m + " min ago"; const h = Math.round(m / 60); if (h < 24) return h + " h ago"; const d = Math.round(h / 24); return d === 1 ? "yesterday" : d + " days ago"; };
   const greet = () => { const h = new Date().getHours(); return h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening"; };
   const allUnits = () => CAT.books.flatMap(b => b.units.map(u => Object.assign({ book: b.id }, u)));
+  const readyUnits = () => allUnits().filter(u => u.ready && LESSONS[u.id]);
+  const unitLabel = id => { const u = allUnits().find(x => x.id === id); return u ? `Part ${u.book}, Unit ${u.n}` : ""; };
+  /* the lesson to continue: the first one started but not finished, else the first not finished */
+  function currentLesson(prog) {
+    const r = readyUnits(), pct = u => lessonPct(LESSONS[u.id], prog);
+    const u = r.find(x => pct(x) > 0 && pct(x) < 1) || r.find(x => pct(x) < 1) || r[0];
+    return LESSONS[u.id];
+  }
   const ring = (pct, size = 44, label) => {
     const r = 18, c = 2 * Math.PI * r, off = c * (1 - Math.max(0, Math.min(1, pct)));
     return `<svg class="ring" viewBox="0 0 44 44" width="${size}" height="${size}" aria-label="${Math.round(pct * 100)}% done"><circle class="bg" cx="22" cy="22" r="${r}"/><circle class="fg" cx="22" cy="22" r="${r}" stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}" transform="rotate(-90 22 22)"/><text x="22" y="26.5" text-anchor="middle">${label != null ? label : Math.round(pct * 100)}</text></svg>`;
@@ -248,7 +258,7 @@
   /* ---------- home ---------- */
   async function home() {
     const prog = await S.getProgress(ME.id), rw = await S.getRewards(ME.id), ann = await S.listAnnouncements();
-    const L = LESSONS["p1-u01"], lp = prog[L.id] || {};
+    const L = currentLesson(prog), lp = prog[L.id] || {};
     const nextPart = PARTS.find(p => !partDone(L, p.id, lp[p.id])) || PARTS[0];
     const pct = lessonPct(L, prog);
     const rarest = [...rw.flowers].sort((a, b) => F.tierIndex(F.list.find(x => x.id === b.id).tier) - F.tierIndex(F.list.find(x => x.id === a.id).tier))[0];
@@ -260,7 +270,7 @@
         <div class="greet"><h1>${greet()}, ${esc(ME.displayName)}</h1><p>${pct >= 1 ? "Lesson finished. Your bouquet thanks you." : "Pick up where you stopped."}</p></div>
         <a class="continue" href="#/lesson/${L.id}/${nextPart.id}">
           <svg class="mol" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="5"><circle cx="30" cy="30" r="12"/><circle cx="72" cy="40" r="10"/><circle cx="45" cy="76" r="14"/><path d="M40 36 62 40M36 41l6 22M66 49 55 65"/></g></svg>
-          <div class="k">Part 1, Unit 1</div><h2>${esc(L.title)}</h2>
+          <div class="k">${unitLabel(L.id)}</div><h2>${esc(L.title)}</h2>
           <div class="bar" aria-hidden="true"><i style="width:${Math.round(pct * 100)}%"></i></div>
           <div class="tiny" style="color:#fff;opacity:.85;margin-top:6px">${Math.round(pct * 100)}% of the lesson done</div>
           <span class="parts-row">${PARTS.map(pt => `<span class="pchip${partDone(L, pt.id, lp[pt.id]) ? " ok" : ""}">${partDone(L, pt.id, lp[pt.id]) ? I.tick : ""}${pt.label}</span>`).join("")}</span>
@@ -273,7 +283,7 @@
           <div class="stat leaf"><div class="v">${doneLessons}</div><div class="k">Lessons completed</div></div>
           <div class="stat sun"><div class="v">${pts}</div><div class="k">Points this month</div></div>
           <div class="stat iris"><div class="v">${myRank ? "#" + myRank : "-"}</div><div class="k">Class rank</div></div>
-          <div class="stat teal"><div class="v">${((lp.quiz || {}).best != null ? lp.quiz.best + "%" : "-")}</div><div class="k">Best quiz score</div></div>
+          <div class="stat teal"><div class="v">${(() => { const b = Object.values(prog).map(x => (x.quiz || {}).best).filter(v => v != null); return b.length ? Math.max(...b) + "%" : "-"; })()}</div><div class="k">Best quiz score</div></div>
         </div></section>
         <section class="section"><h2>From your teacher</h2>${ann.length ? ann.slice(0, 3).map(a => `<div class="news"><div class="when">${ago(a.at)}</div>${esc(a.text)}</div>`).join("") : `<div class="empty">No announcements yet.</div>`}</section>
         <section class="section"><h2>Your books</h2><div class="minibooks">${CAT.books.map(b => { const ready = b.units.filter(u => u.ready); const pc = ready.reduce((a, u) => a + lessonPct(LESSONS[u.id], prog), 0) / b.units.length; return `<a class="minibook" href="#/book/${b.id}"><span class="spine" style="background:${b.id === 1 ? "var(--teal)" : "var(--blue)"}">${b.id}</span><span><b>Science ${esc(b.name)}</b><span class="tiny">Units ${b.units[0].n} to ${b.units[b.units.length - 1].n}, ${ready.length} of ${b.units.length} ready</span><span class="bar" style="display:block;margin-top:6px"><i style="width:${Math.round(pc * 100)}%"></i></span></span></a>`; }).join("")}</div></section>
@@ -287,7 +297,7 @@
     const books = CAT.books.map(b => {
       const ready = b.units.filter(u => u.ready).length;
       return `<a class="book" href="#/book/${b.id}"><div class="cover" style="background:${b.id === 1 ? "var(--teal)" : "var(--blue)"}"><small>Grade 10</small>Science<br>${esc(b.name)}</div>
-        <div><h2>${esc(b.name)}</h2><p>Units ${b.units[0].n} to ${b.units[b.units.length - 1].n}. ${ready ? ready + " lesson ready, more coming soon." : "Lessons coming soon."}</p>
+        <div><h2>${esc(b.name)}</h2><p>Units ${b.units[0].n} to ${b.units[b.units.length - 1].n}. ${ready ? (ready === b.units.length ? "All " + ready + " lessons ready." : ready + (ready === 1 ? " lesson" : " lessons") + " ready, more coming soon.") : "Lessons coming soon."}</p>
         ${ready ? `<div class="bar"><i style="width:${Math.round(b.units.filter(u => u.ready).reduce((a, u) => a + lessonPct(LESSONS[u.id], prog), 0) / b.units.length * 100)}%"></i></div>` : ""}</div></a>`;
     }).join("");
     await shell("#/learn", `<div class="pagehead"><div class="crumbs"><span>Grade 10</span></div><h1>Grade 10 Science</h1><p>Choose a textbook.</p></div><div class="books">${books}</div>`);
@@ -341,7 +351,7 @@
     pane.innerHTML = `<div class="toolbar">${pdfLink(L, "short-notes")}${printLink(L, "short-notes")}</div>
       <div class="notice">${esc(L.short.intro)} Tap each topic on the map to open it.</div>
       <div class="shortgrid" style="align-items:start"><div class="mapwrap">${Rn.mindmap(L, seen)}</div><div id="bc"><div class="empty">Tap a topic on the map. ${Object.keys(seen).length} of ${L.short.branches.length} opened.</div></div></div>
-      <section class="section"><h2>Food tests</h2><p class="muted" style="margin-top:-6px">Run each test to see the colour change.</p>${Rn.testsBlock(L)}</section>
+      ${(L.short.tests || []).length ? `<section class="section"><h2>${esc(L.short.testsTitle || "Tests and reactions")}</h2>${L.short.testsKind === "formula" ? "" : `<p class="muted" style="margin-top:-6px">Tap each one to see the change.</p>`}${Rn.testsBlock(L)}</section>` : ""}
       <section class="section"><h2>Key terms</h2>${Rn.termsBlock(L)}</section>`;
     const open = async (bid, user = true) => {
       const b = L.short.branches.find(x => x.id === bid);
@@ -618,22 +628,23 @@
   async function admin() {
     if (ME.role !== "teacher") return notFound();
     const rows = await S.listStudents(), ann = await S.listAnnouncements(), act = await S.recentActivity(8), lb = await S.leaderboard();
-    const L = LESSONS["p1-u01"], mk = S._monthKey();
+    const ids = readyUnits().map(u => u.id), want = hq().get("u"), L = LESSONS[ids.includes(want) ? want : ids[0]], mk = S._monthKey(), UL = "Unit " + L.unit;
     const stu = rows.length ? rows.map(r => {
       const lp = r.progress[L.id] || {}, pct = lessonPct(L, r.progress);
       return `<details class="sturow" style="display:block"><summary style="display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;list-style:none;cursor:pointer">
         <span class="avatar av${r.user.avatar || 0}" style="width:40px;height:40px">${esc(initials(r.user.displayName))}</span>
-        <div><div class="nm">${esc(r.user.displayName)}</div><div class="sub">Grade ${esc(r.user.grade)}, ${r.rewards.flowers.length} flowers, Unit 1 ${Math.round(pct * 100)}%</div>
-        <div class="mini" aria-label="Unit 1 parts">${PARTS.map(pt => { const pc = partPct(L, pt.id, lp[pt.id]); return `<i class="${pc >= 1 ? "on" : pc > 0 ? "half" : ""}" title="${pt.label}"></i>`; }).join("")}</div></div>
+        <div><div class="nm">${esc(r.user.displayName)}</div><div class="sub">Grade ${esc(r.user.grade)}, ${r.rewards.flowers.length} flowers, ${UL} ${Math.round(pct * 100)}%</div>
+        <div class="mini" aria-label="${UL} parts">${PARTS.map(pt => { const pc = partPct(L, pt.id, lp[pt.id]); return `<i class="${pc >= 1 ? "on" : pc > 0 ? "half" : ""}" title="${pt.label}"></i>`; }).join("")}</div></div>
         <div class="pts">${(r.rewards.points || {})[mk] || 0}<small>points</small></div></summary>
         <div class="partgrid" style="margin-top:12px">${PARTS.map(pt => `<div class="partcell t-${pt.tone}" style="box-shadow:none;background:var(--paper)"><span class="nm">${pt.label}</span><div class="bar"><i style="width:${Math.round(partPct(L, pt.id, lp[pt.id]) * 100)}%"></i></div><span class="sv">${esc(partSummary(L, pt.id, lp[pt.id]))}</span></div>`).join("")}</div></details>`;
     }).join("") : `<div class="empty">No students on this device yet. Students sign up from the first screen.</div>`;
     const top = lb[0];
     await shell("#/admin", `<div class="demo-banner" role="note">${I.info}<span>Demo on this device. Student accounts, progress and announcements are saved in this browser only. Students on other phones will not show here until the site is connected to a real backend.</span></div>
-      <div class="pagehead"><h1>Your class</h1><p>${rows.length} student${rows.length === 1 ? "" : "s"}. Tap a student to see each part.</p></div>
+      <div class="pagehead"><h1>Your class</h1><p>${rows.length} student${rows.length === 1 ? "" : "s"}. Tap a student to see each part.</p>
+        ${ids.length > 1 ? `<label class="field" style="max-width:420px;margin-top:12px"><span>Showing</span><select id="unitpick">${ids.map(id => `<option value="${id}"${id === L.id ? " selected" : ""}>${esc(unitLabel(id))}: ${esc(LESSONS[id].title)}</option>`).join("")}</select></label>` : ""}</div>
       <div class="statgrid" style="margin-top:16px">
         <div class="stat teal"><div class="v">${rows.length}</div><div class="k">Students</div></div>
-        <div class="stat leaf"><div class="v">${rows.filter(r => lessonPct(L, r.progress) >= 1).length}</div><div class="k">Finished Unit 1</div></div>
+        <div class="stat leaf"><div class="v">${rows.filter(r => lessonPct(L, r.progress) >= 1).length}</div><div class="k">Finished ${UL}</div></div>
         <div class="stat sun"><div class="v">${rows.length ? Math.round(rows.reduce((a, r) => a + (((r.progress[L.id] || {}).quiz || {}).best || 0), 0) / rows.length) + "%" : "-"}</div><div class="k">Average best quiz</div></div>
         <div class="stat iris"><div class="v">${rows.reduce((a, r) => a + r.rewards.flowers.length, 0)}</div><div class="k">Flowers earned</div></div></div>
       <div class="admingrid section">
@@ -645,6 +656,7 @@
           <section class="section"><h2 style="font-size:22px;margin-bottom:12px">Best student of the month</h2>${top && top.points > 0 ? `<div class="bsm">${badgeSVG("bsm")}<div><h2>${esc(top.user.displayName)}</h2><p>${top.points} points so far in ${monthName(mk)}.</p></div></div>` : `<div class="empty">No points yet this month.</div>`}</section>
           <section class="section"><h2 style="font-size:22px;margin-bottom:12px">Recent activity</h2>${act.length ? act.map(a => { const u = rows.find(r => r.user.id === a.userId); return `<div class="tiny" style="padding:6px 0;border-bottom:1px solid var(--line)"><b style="color:var(--ink)">${esc(u ? u.user.displayName : "A student")}</b> ${esc(a.text)}, ${ago(a.at)}</div>`; }).join("") : `<div class="empty">Nothing yet.</div>`}</section>
         </div></div>`);
+    const up = $("#unitpick"); if (up) up.onchange = () => { location.hash = "#/admin?u=" + up.value; };
     $("#af").onsubmit = async e => { e.preventDefault(); try { await S.postAnnouncement(ME.id, new FormData(e.target).get("text")); toast("Announcement posted"); admin(); } catch (x) { $("#err").textContent = x.message; } };
     $$(".del").forEach(b => b.onclick = async () => { await S.deleteAnnouncement(b.dataset.id); toast("Announcement deleted"); admin(); });
   }
