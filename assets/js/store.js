@@ -37,6 +37,9 @@
   const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
   const norm = n => String(n || "").trim().replace(/\s+/g, " ");
   const monthKey = (d = new Date()) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0");
+  /* Built-in admin. The password lives in this file because accounts are stored in the browser, not on a server. */
+  const ADMIN_NAME = "Admin";
+  const ADMIN_PASSWORD = "science10";
 
   /* ---------- localStorage implementation ---------- */
   const local = {
@@ -45,6 +48,7 @@
     async signUp({ displayName, grade, password, role }) {
       displayName = norm(displayName);
       if (displayName.length < 2) throw new Error("Pick a display name with at least 2 letters.");
+      if (displayName.toLowerCase() === ADMIN_NAME.toLowerCase()) throw new Error("That name is reserved. Pick another display name.");
       if (!password || password.length < 4) throw new Error("Use a password with at least 4 characters.");
       const users = ls.get("users", []);
       if (users.some(u => u.displayName.toLowerCase() === displayName.toLowerCase()))
@@ -57,8 +61,10 @@
     },
 
     async logIn({ displayName, password }) {
+      const name = norm(displayName).toLowerCase();
       const users = ls.get("users", []);
-      const u = users.find(x => x.displayName.toLowerCase() === norm(displayName).toLowerCase());
+      const u = users.find(x => x.builtin && x.displayName.toLowerCase() === name)
+        || users.find(x => x.displayName.toLowerCase() === name);
       if (!u) throw new Error("No account with that name on this device. Check the spelling or sign up.");
       const pw = ls.get("pw", {});
       if (pw[u.id] !== await hash(password)) throw new Error("That password does not match. Try again.");
@@ -78,9 +84,14 @@
       const u = users.find(x => x.id === userId); if (!u) throw new Error("Account not found.");
       if (patch.displayName != null) {
         const n = norm(patch.displayName);
-        if (n.length < 2) throw new Error("Pick a display name with at least 2 letters.");
-        if (users.some(x => x.id !== userId && x.displayName.toLowerCase() === n.toLowerCase())) throw new Error("That name is taken on this device.");
-        u.displayName = n;
+        if (u.builtin) {
+          if (n.toLowerCase() !== u.displayName.toLowerCase()) throw new Error("The admin name stays Admin.");
+        } else {
+          if (n.length < 2) throw new Error("Pick a display name with at least 2 letters.");
+          if (n.toLowerCase() === ADMIN_NAME.toLowerCase()) throw new Error("That name is reserved. Pick another display name.");
+          if (users.some(x => x.id !== userId && x.displayName.toLowerCase() === n.toLowerCase())) throw new Error("That name is taken on this device.");
+          u.displayName = n;
+        }
       }
       if (patch.grade != null) u.grade = String(patch.grade);
       if (patch.avatar != null) u.avatar = patch.avatar;
@@ -88,6 +99,22 @@
     },
 
     async teacherExists() { return ls.get("users", []).some(u => u.role === "teacher"); },
+
+    /* Creates the admin account on this device so the admin log in always works. */
+    async ensureAdmin() {
+      if (memOnly) return null;
+      const users = ls.get("users", []);
+      let u = users.find(x => x.id === "admin");
+      if (!u) {
+        u = { id: "admin", displayName: ADMIN_NAME, grade: "10", role: "teacher", created: Date.now(), avatar: 3, builtin: true };
+        users.push(u);
+        ls.set("users", users);
+      }
+      const pw = ls.get("pw", {});
+      pw[u.id] = await hash(ADMIN_PASSWORD);
+      ls.set("pw", pw);
+      return u;
+    },
 
     /* progress: { [lessonId]: { notes:{done,pct}, short:{done}, past:{done,revealed}, bank:{done,...}, flash:{boxes:{}, done}, game:{best, plays}, quiz:{best, last, attempts} } } */
     async getProgress(userId) { return ls.get("progress." + userId, {}); },

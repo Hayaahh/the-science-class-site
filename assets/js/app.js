@@ -217,7 +217,7 @@
         <h1>Learn a lesson. Grow a bouquet.<small>Grade 10 Science, lesson by lesson: notes, short notes, past papers, flashcards, a game and quizzes. Every part you finish adds a flower.</small></h1>
         <div class="cta"><a class="btn teal" href="#/signup">Create a student account</a><a class="btn ghost" href="#/login">Log in</a></div>
         <p class="teacher"><a class="btn small ghost" href="#/home?demo=student" onclick="location.hash='#/home?demo=student';location.reload();return false">Just look around</a></p>
-        <p class="teacher muted">Teacher? <a href="#/teacher">Open the class view</a> or <a href="#/admin?demo=teacher" onclick="location.hash='#/admin?demo=teacher';location.reload();return false">peek at a sample class</a></p>
+        <p class="teacher muted"><a href="#/teacher">Admin log in</a> · <a href="#/admin?demo=teacher" onclick="location.hash='#/admin?demo=teacher';location.reload();return false">Sample class</a></p>
       </div><div class="art">${F.bouquet(demo, { animate: true })}</div></div></div>`;
   }
   function authForm(kind) {
@@ -226,8 +226,8 @@
       const tSetup = isT && !tExists;
       app.innerHTML = `<div class="welcome"><header class="topbar"><a class="brandmark" href="#/">The Science Class<span class="dots">.!!</span></a></header>
       <div class="panel authcard">
-        <h1>${isT ? (tSetup ? "Set up the class view" : "Teacher log in") : isUp ? "Create your account" : "Welcome back"}</h1>
-        <p class="muted" style="margin:0">${isT ? (tSetup ? "Make the teacher account for this class." : "Log in to see your students.") : isUp ? "Pick a display name. A nickname is fine." : "Log in with your display name."}</p>
+        <h1>${isT ? (tSetup ? "Set up the class view" : "Admin log in") : isUp ? "Create your account" : "Welcome back"}</h1>
+        <p class="muted" style="margin:0">${isT ? (tSetup ? "Make the teacher account for this class." : "Log in to see your class.") : isUp ? "Pick a display name. A nickname is fine." : "Log in with your display name."}</p>
         <div class="note">${isUp || tSetup ? "Only a display name and grade are kept. Do not use your full name, phone number or email." : "This demo keeps accounts on this device only."}</div>
         <form id="f" novalidate>
           <label class="field"><span>Display name</span><input name="displayName" autocomplete="username" maxlength="24" required></label>
@@ -237,7 +237,7 @@
           <p class="err" id="err" role="alert"></p>
           <button class="btn ${isT ? "iris" : "teal"}" style="width:100%">${isT ? (tSetup ? "Create teacher account" : "Log in") : isUp ? "Create account" : "Log in"}</button>
         </form>
-        <p class="tiny" style="text-align:center;margin-top:14px">${isUp ? `Have an account? <a href="#/login">Log in</a>` : isT ? `<a href="#/">Back</a>` : `New here? <a href="#/signup">Create an account</a>`}</p>
+        <p class="tiny" style="text-align:center;margin-top:14px">${isUp ? `Have an account? <a href="#/login">Log in</a>` : isT ? `<a href="#/">Back</a>` : `New here? <a href="#/signup">Create an account</a> · <a href="#/teacher">Admin log in</a>`}</p>
       </div></div>`;
       $("#f").onsubmit = async e => {
         e.preventDefault(); const fd = Object.fromEntries(new FormData(e.target)); const er = $("#err");
@@ -608,7 +608,7 @@
     const rw = ME.role === "student" ? await S.getRewards(ME.id) : null;
     await shell("#/me", `<div class="pagehead"><h1>Your profile</h1></div>
       <div class="panel" style="max-width:520px;margin-top:16px">
-        <div class="row" style="margin-bottom:16px"><span class="avatar av${ME.avatar || 0}" style="width:64px;height:64px;font-size:26px">${esc(initials(ME.displayName))}</span><div><h2 style="font-size:24px">${esc(ME.displayName)}</h2><div class="tiny">${ME.role === "teacher" ? "Teacher" : "Grade " + esc(ME.grade)}${rw ? ", " + rw.flowers.length + " flowers" : ""}</div></div></div>
+        <div class="row" style="margin-bottom:16px"><span class="avatar av${ME.avatar || 0}" style="width:64px;height:64px;font-size:26px">${esc(initials(ME.displayName))}</span><div><h2 style="font-size:24px">${esc(ME.displayName)}</h2><div class="tiny">${ME.role === "teacher" ? (ME.builtin ? "Admin" : "Teacher") : "Grade " + esc(ME.grade)}${rw ? ", " + rw.flowers.length + " flowers" : ""}</div></div></div>
         <form id="pf">
           <label class="field"><span>Display name</span><input name="displayName" value="${esc(ME.displayName)}" maxlength="24"></label>
           ${ME.role === "student" ? `<label class="field"><span>Grade</span><select name="grade"><option value="10"${ME.grade === "10" ? " selected" : ""}>Grade 10</option><option value="11"${ME.grade === "11" ? " selected" : ""}>Grade 11</option></select></label>` : ""}
@@ -714,5 +714,5 @@
       activity: [{ userId: "u1", text: "scored 100% in the quiz", at: now - 6e5 }, { userId: "u0", text: "earned a Lily", at: now - 18e5 }, { userId: "u2", text: "scored 950 in Molecule Sort Rush", at: now - 54e5 }, { userId: "u3", text: "joined the class", at: now - 864e5 }] }, prog, rew));
   }
   const demo = FLAGS.get("demo");
-  (demo ? seedDemo(demo) : Promise.resolve()).then(route);
+  (demo ? seedDemo(demo) : S.ensureAdmin()).then(route);
 })();
