@@ -1,0 +1,97 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 9, Exercise 9.1, page 159",
+  "q": "Exercise 9.1",
+  "parts": [
+   {
+    "q": "(1) Find the resultant force in each of following situations. (i) [a box pulled by 100 N and 200N along one line in the same direction] (ii) [a box pushed by 20 N from behind and pulled by 40 N in front, the same direction]"
+   },
+   {
+    "q": "(2) A child is pushing an object placed on a table with a force of 5 N in a certain dierection [sic] while another child is pulling it in the same direction with a force of 7 N. What is the resultant of these two forces?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 9, Exercise 9.2, page 162",
+  "q": "Exercise 9.2",
+  "parts": [
+   {
+    "q": "(1) The forces applied by two children in order to push a box resting on a horizontal plane is shown in the figure. [15 N pushes the box from the left, 11 N pushes it from the right.] Find the resultant of the two forces."
+   },
+   {
+    "q": "(2) A force of 10 N is applied towards the West, on an object placed on a table. If the object is drawn towards the West with a force of magnitude 5 N, what is the magnitude of the force X? [Figure: X acts on the box from the left, 10 N from the right, on a table.]"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 9, Exercise 9.3, Q(1), page 165",
+  "q": "Exercise 9.3 (1) When a trolley placed on a table is pulled by two strings attached to it keeping the two strings parallel to each other, the resultant force is 20 N. [Figure: string A 12N and string B X, both to the right.] The force exerted on the string A is 12 N. Find the force exerted by the string B.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 9, Miscellaneous exercises, Q(1), page 166",
+  "q": "(1) [Figure (i): an object on a surface pulled by two forces 10 N and 6 N along the same line in the same direction. Figure (ii): an object with 6 N to the left and 10 N to the right.]",
+  "parts": [
+   {
+    "q": "(i) If an object is pulled by two forces 10 N and 6 N along the same direction, what is the resultant of the two forces?"
+   },
+   {
+    "q": "(ii) If the two forces are applied along two opposite directions, what would be the resultant?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 9, Miscellaneous exercises, Q(2), page 166",
+  "q": "(2) [Figure: a trolley pulled by two parallel strings to the right, 6 N and 4 N.]",
+  "parts": [
+   {
+    "q": "(i) What is the resultant of the two parallel forces shown below?"
+   },
+   {
+    "q": "(ii) (a) What is the force that can be applied in the opposite direction so as to make the resultant zero."
+   },
+   {
+    "q": "(ii) (b) Illustrate it using a figure."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb6",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 9, Miscellaneous exercises, Q(3), page 166",
+  "q": "(3) One bull out of a pair of bulls tied to a plough for ploughing a paddy field, exerts a force of 100 N while the other bull exerts a force of 80 N. What is the resultant force that the plough is pulled with?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb7",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 9, Miscellaneous exercises, Q(4), page 166",
+  "q": "(4) When an object is held by a Newton balance, the reading was 80 N. If another object of mass 500 g was attached to the Newton balance, what would be the resultant force in Newtons?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb8",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 9, Miscellaneous exercises, Q(5), page 166",
+  "q": "(5) If a trolley is being pulled by two forces, one with a magnitude of 20 N along the East and the other with a magnitude of 15 N along the West, in which direction would it move? What is the resultant?",
+  "parts": [],
+  "answer": null
+ }
+]

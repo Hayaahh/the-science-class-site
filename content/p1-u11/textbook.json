@@ -1,0 +1,62 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 11, Exercise 11.1, Q(1), page 195",
+  "q": "A uniform rod AB is 0.8 m long. It was balanced after being suspended from the centre and then a weight of 2 N held at one end. In order to bring the rod back into equilibrium, how far from the balance point on the other side of the rod should a weight of 4 N be held? [Figure: rod AB pivoted at its centre, 0.4 m on each side; 2 N hangs at end A; 4 N hangs on the B side at distance x from the centre.]",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 11, Exercise 11.1, Q(2), page 196",
+  "q": "Some examples of using the moment of a force in day to day life is given below. Describe how the moment acts in each one of them. [Pictures: a spanner on a bicycle wheel nut; a cyclist pedalling; a wheel barrow diagram with the wheel axle, the load acting down and an upward force at the handles.]",
+  "parts": [
+   {
+    "q": "1. The use of a spanner to detach a nut."
+   },
+   {
+    "q": "2. Applying a force on the pedal of a bicycle"
+   },
+   {
+    "q": "3. The use of a wheel barrow"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 11, Exercise 11.2, Q(1), page 199",
+  "q": "Give two examples where force couples are acting.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 11, Miscellaneous exercises, Q(1), page 199",
+  "q": "The rod AB is 1.2 m long. It is kept in equilibrium by suspending it at the center. Now, if a weight of 10 N is held at the end A, what force held at a point 0.3 m away from the center of the rod would bring it back to equilibrium? [Figure: rod AB hung at its centre; 10 N downward at end A, 0.6m from the centre; a downward force on the B side, 0.3m from the centre.]",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part I textbook, Unit 11, Miscellaneous exercises, Q(2), page 199",
+  "q": "Determine the sum of moments of the three forces about, [Figure: a beam from A to C marked in four 2 m sections; 10 N acts downward 2 m from A; 20 N acts upward at B, 4 m from A; 10 N acts downward 6 m from A; C is 8 m from A.]",
+  "parts": [
+   {
+    "q": "(a) point A,"
+   },
+   {
+    "q": "(b) point B,"
+   },
+   {
+    "q": "(c) point C"
+   }
+  ],
+  "answer": null
+ }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "tb1",
+    "type": "structured",
+    "source": "Grade 10 Science Part I textbook, Unit 12 exercises, page 209, Q1",
+    "q": "",
+    "parts": [
+      {
+        "q": "(i) An object on a horizontal plane is pulled along a certain direction with a force of 20 N. In order to bring the object to rest, what is the force that should be applied on it in the direction opposite to the 20 N force?"
+      },
+      {
+        "q": "(ii) What would happen if a force of 25 N is applied on the above object in the opposite direction?"
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": "tb2",
+    "type": "structured",
+    "source": "Grade 10 Science Part I textbook, Unit 12 exercises, page 209, Q2",
+    "q": "If several people are trying to push a car whose engine is not functioning, in what manner should each one try to exert a force on the car?",
+    "parts": [],
+    "answer": null
+  },
+  {
+    "id": "tb3",
+    "type": "structured",
+    "source": "Grade 10 Science Part I textbook, Unit 12 exercises, page 209, Q3",
+    "q": "If the resultant force of the two forces applied by the spring balances B and C as shown in the figure below is known, what should be done in order to bring the ring to rest? [Figure: a ring pulled by three spring balances, B at the top, A at the lower left and C at the lower right.]",
+    "parts": [],
+    "answer": null
+  },
+  {
+    "id": "tb4",
+    "type": "structured",
+    "source": "Grade 10 Science Part I textbook, Unit 12 exercises, page 209, Q4",
+    "q": "A box is placed on a table. Although the gravitational attraction force is acting downwards on the box, why does it remain at rest without falling down?",
+    "parts": [],
+    "answer": null
+  },
+  {
+    "id": "tb5",
+    "type": "structured",
+    "source": "Grade 10 Science Part I textbook, Unit 12 exercises, page 209, Q5",
+    "q": "What can you say about the nature of the motion of an object on a horizontal table that is pulled in opposite directions with two unequal forces?",
+    "parts": [],
+    "answer": null
+  }
+]

@@ -1,0 +1,640 @@
+{
+ "id": "p1-u12",
+ "book": 1,
+ "unit": 12,
+ "title": "Equilibrium of forces",
+ "subject": "Physics",
+ "pages": "Textbook pages 201 to 210",
+ "short": {
+  "intro": "An object is in equilibrium when the resultant of the forces acting on it is zero, so it remains at rest. This unit looks at equilibrium under two, three and more forces.",
+  "branches": [
+   {
+    "id": "what",
+    "label": "What equilibrium is",
+    "color": "#0f8a8c",
+    "points": [
+     "Tug of war: equal pulls, the rope stays at rest",
+     "The sum of the two forces becomes zero",
+     "Larger pull wins: the rope moves that way",
+     "Equilibrium: resultant force on the object is zero",
+     "Objects can be in equilibrium under 2, 3 or many forces"
+    ]
+   },
+   {
+    "id": "two",
+    "label": "Two forces",
+    "color": "#2f6fd6",
+    "points": [
+     "Equal magnitudes",
+     "Opposite directions",
+     "Same line of action",
+     "Collinear: acting along the same line",
+     "Not on the same line: no equilibrium"
+    ]
+   },
+   {
+    "id": "act12",
+    "label": "Activities 1 and 2",
+    "color": "#7a5af8",
+    "points": [
+     "Ring pulled by two spring balances",
+     "At rest: the two readings are equal",
+     "Block of wood with rings on opposite faces",
+     "Nonzero resultant: the block moves",
+     "Zero resultant: the block stays stationary"
+    ]
+   },
+   {
+    "id": "pairs",
+    "label": "Weight and its partner",
+    "color": "#e2365b",
+    "points": [
+     "Spring balance: spring force up, weight down",
+     "Sphere on a string: tension T up, weight W down",
+     "The force applied by a string is its tension",
+     "Book on a table: perpendicular reaction R up",
+     "Weight acts vertically downwards"
+    ]
+   },
+   {
+    "id": "par",
+    "label": "Three parallel forces",
+    "color": "#f2a516",
+    "points": [
+     "All three forces coplanar",
+     "One force opposite to the other two",
+     "Resultant of any two = third, opposite",
+     "Horizontal rod: F1 + F2 = W",
+     "Example: 20 N balanced by 10 N + 10 N"
+    ]
+   },
+   {
+    "id": "parex",
+    "label": "Parallel examples",
+    "color": "#d98a1c",
+    "points": [
+     "Bunch of banana on a light horizontal rod",
+     "Light rod: weight negligibly small",
+     "Rod resting on two supports",
+     "Meter ruler on two spring balances (Activity 3)",
+     "Child on a swing: F1 + F2 = weight"
+    ]
+   },
+   {
+    "id": "nonpar",
+    "label": "Three non parallel forces",
+    "color": "#1f9d55",
+    "points": [
+     "Framed picture: tensions F1, F2 and weight W",
+     "Coplanar but not parallel",
+     "Lines of action meet at a common point",
+     "Resultant of any two = third, opposite",
+     "Resultant of A and B along C's line, opposite to C"
+    ]
+   },
+   {
+    "id": "cog",
+    "label": "Center of gravity",
+    "color": "#ff7a1a",
+    "points": [
+     "Point where the whole weight may be considered to act",
+     "Hang a laminar from three points in turn",
+     "Mark the vertical line along the string each time",
+     "The three lines cross at the center of gravity",
+     "Weight acts along the vertical through it"
+    ]
+   },
+   {
+    "id": "more",
+    "label": "More than three forces",
+    "color": "#c0392b",
+    "points": [
+     "Plank of wood hung by four strings",
+     "Strings at the four corners",
+     "Five forces: four tensions and the weight",
+     "Weight balanced by the four tensions",
+     "Apply forces appropriately for equilibrium"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Equilibrium of forces",
+    "The resultant of the forces on an object is zero, so it remains at rest"
+   ],
+   [
+    "Equilibrium of two forces",
+    "Equal magnitudes, opposite directions, same line of action"
+   ],
+   [
+    "Equilibrium of three parallel forces",
+    "Coplanar, one force opposite to the other two, resultant of any two equal and opposite to the third"
+   ],
+   [
+    "Equilibrium of three forces",
+    "Coplanar, lines of action meet at a common point, resultant of any two equal and opposite to the third"
+   ],
+   [
+    "Equilibrium of co-planer forces",
+    "Equilibrium under forces in the same plane (spelling as in the book)"
+   ],
+   [
+    "Collinear forces",
+    "Forces acting along the same line"
+   ],
+   [
+    "Coplanar",
+    "In the same plane"
+   ],
+   [
+    "Tension",
+    "The force applied by a string"
+   ],
+   [
+    "Perpendicular reaction",
+    "Upward force from a table that balances the weight of an object on it"
+   ],
+   [
+    "Light rod",
+    "A rod whose weight is negligibly small"
+   ],
+   [
+    "Center of gravity",
+    "The point at which the whole weight of a body may be considered to act"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Two forces",
+    "reagent": "F1 = F2, opposite, same line",
+    "result": "Resultant force = 0, the object stays at rest",
+    "from": "#cfe0f5",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Book on a table",
+    "reagent": "R = W",
+    "result": "Perpendicular reaction (up) balances the weight (down)",
+    "from": "#fde2e2",
+    "to": "#e2365b"
+   },
+   {
+    "name": "Object on a string",
+    "reagent": "T = W",
+    "result": "Tension of the string (up) balances the weight (down)",
+    "from": "#e6dcff",
+    "to": "#7a5af8"
+   },
+   {
+    "name": "Three parallel forces",
+    "reagent": "F1 + F2 = W",
+    "result": "Meter ruler on two balances, swing, rod on two supports",
+    "from": "#fdebd3",
+    "to": "#f2a516"
+   },
+   {
+    "name": "Summary example",
+    "reagent": "20 N = 10 N + 10 N",
+    "result": "20 N one way, two 10 N forces the other way: in equilibrium",
+    "from": "#fdebd3",
+    "to": "#d98a1c"
+   },
+   {
+    "name": "Three non parallel forces",
+    "reagent": "Resultant of A and B = C, opposite",
+    "result": "Coplanar, lines of action meet at a common point",
+    "from": "#d8f0e0",
+    "to": "#1f9d55"
+   }
+  ],
+  "testsTitle": "Equilibrium rules",
+  "testsKind": "formula"
+ },
+ "flashcards": [
+  [
+   "In a rope pulling competition, when does the rope move?",
+   "When the force in one direction is greater than the other; it moves in the direction of the larger force"
+  ],
+  [
+   "When does the rope in a tug of war stay at rest?",
+   "When both groups pull with equal forces in opposite directions"
+  ],
+  [
+   "What is the sum of the two forces when the rope stays at rest?",
+   "Zero"
+  ],
+  [
+   "What is meant by an object being in equilibrium?",
+   "The resultant force of the forces acting on it is zero"
+  ],
+  [
+   "Name the two forces on an object hung from a spring balance.",
+   "Its weight (downwards) and the upward force exerted by the spring"
+  ],
+  [
+   "Why does the weight of an object arise?",
+   "Due to the gravitational force"
+  ],
+  [
+   "What is the force applied by a string called?",
+   "Its tension"
+  ],
+  [
+   "Name the two forces on a sphere hung by a string.",
+   "The weight W (downwards) and the tension T (upwards)"
+  ],
+  [
+   "In which direction does the weight of a sphere act?",
+   "Vertically downwards"
+  ],
+  [
+   "What are collinear forces?",
+   "Forces acting along the same line"
+  ],
+  [
+   "What happens to the resultant when an object is also pulled by a force in the opposite direction?",
+   "The magnitude of the resultant force decreases"
+  ],
+  [
+   "Activity 1: what is pulled by two spring balances?",
+   "A ring, placed horizontally on a table"
+  ],
+  [
+   "Activity 1: what do you see about the readings when the ring is in equilibrium?",
+   "The readings of the two spring balances are equal"
+  ],
+  [
+   "Can two forces be in equilibrium if they are not along the same line?",
+   "No, it is impossible"
+  ],
+  [
+   "Activity 2: where are the two rings fixed on the block of wood?",
+   "At the centres of two opposite faces"
+  ],
+  [
+   "Activity 2: what happens to the block when there is a nonzero resultant force?",
+   "It moves in one direction"
+  ],
+  [
+   "Activity 2: when does the block remain stationary?",
+   "When the resultant force is zero"
+  ],
+  [
+   "Why doesn't a book on a table fall down?",
+   "Its weight is balanced by the perpendicular reaction force exerted vertically upwards by the table"
+  ],
+  [
+   "What force acts vertically upwards along the string holding an object?",
+   "A force equal to the weight of the object: the tension"
+  ],
+  [
+   "State the 3 conditions for equilibrium under two forces.",
+   "Equal magnitudes, two opposite directions, same line of action"
+  ],
+  [
+   "A 20 N force pulls an object. What force brings it to rest?",
+   "20 N in the opposite direction, along the same line"
+  ],
+  [
+   "What happens if two unequal forces pull an object in opposite directions?",
+   "The resultant is not zero, so the object is not in equilibrium; it moves towards the larger force"
+  ],
+  [
+   "What is a light rod?",
+   "A rod whose weight is negligibly small"
+  ],
+  [
+   "Banana bunch on a light rod: what is true of the rod and the three strings?",
+   "They are all in the same plane and the three strings are parallel"
+  ],
+  [
+   "How many forces act on the banana system if the rod's weight is considered?",
+   "Four"
+  ],
+  [
+   "Name the three forces on a rod resting on two supports.",
+   "The weight of the rod and the two perpendicular reaction forces"
+  ],
+  [
+   "What does coplanar mean?",
+   "In the same plane"
+  ],
+  [
+   "Activity 3: what items are needed?",
+   "Two spring balances, a meter ruler, two rubber bands"
+  ],
+  [
+   "Activity 3: how are the balance readings related to the weight of the meter ruler?",
+   "The sum of the two readings equals the weight of the meter ruler"
+  ],
+  [
+   "Activity 3: what is true every time the meter ruler is in equilibrium?",
+   "The two balances and the meter ruler are in the same plane"
+  ],
+  [
+   "State the 3 conditions for equilibrium under three parallel forces.",
+   "Coplanar; one force opposite to the other two; the resultant of any two equal in magnitude and opposite in direction to the third"
+  ],
+  [
+   "Why can a child stay in equilibrium on a swing?",
+   "The sum of the forces F1 and F2 from the two ropes equals the weight of the child"
+  ],
+  [
+   "A rod has 20 N to the left and 10 N and 10 N to the right. Is it in equilibrium?",
+   "Yes: 10 N + 10 N = 20 N, equal and opposite to the third force"
+  ],
+  [
+   "Why does a framed picture on a wall remain at rest?",
+   "The tensions of the two strings (F1, F2) and its weight (W) are in equilibrium"
+  ],
+  [
+   "Are the forces on a framed picture parallel?",
+   "No, they are coplanar but not parallel"
+  ],
+  [
+   "Activity 4: what items are needed?",
+   "A thin rectangular laminar and a string"
+  ],
+  [
+   "Activity 4: what can be used as the laminar?",
+   "A thin sheet of metal or a piece of cardboard"
+  ],
+  [
+   "Activity 4: what is marked on the laminar each time it is hung?",
+   "The vertical line that goes along the string"
+  ],
+  [
+   "What does the intersection of the three marked lines give?",
+   "The center of gravity of the laminar"
+  ],
+  [
+   "Define center of gravity.",
+   "The point at which the whole weight of a body may be considered to act"
+  ],
+  [
+   "Along which line does the weight of the laminar act?",
+   "The vertical line that goes through its centre of gravity"
+  ],
+  [
+   "Laminar hung by two strings: what is true of the three lines of action?",
+   "They lie on the same plane and pass through a common point"
+  ],
+  [
+   "What happens if the plane of the forces is changed?",
+   "Equilibrium returns only after the lines of action are readjusted so all three forces are on the same plane"
+  ],
+  [
+   "State the 3 conditions for equilibrium of three non parallel forces.",
+   "Coplanar; lines of action meet at a common point; the resultant of any two equal in magnitude and opposite in direction to the third"
+  ],
+  [
+   "Forces A, B and C act at a point. When are they in equilibrium?",
+   "When the resultant of A and B is equal in magnitude and opposite in direction to C"
+  ],
+  [
+   "Can there be equilibrium under more than three forces?",
+   "Yes, by applying forces appropriately"
+  ],
+  [
+   "How many forces act on a plank hung by four strings at its corners?",
+   "Five: four tensions and its weight"
+  ],
+  [
+   "Why does the plank hung by four strings stay in equilibrium?",
+   "Its weight acting vertically downwards is balanced by the tensions of the four strings"
+  ],
+  [
+   "Ring pulled by balances A, B and C: the resultant of B and C is known. What brings the ring to rest?",
+   "Balance A must pull with a force equal in magnitude and opposite in direction to that resultant"
+  ],
+  [
+   "Which equilibrium has the condition 'one force opposite to the other two'?",
+   "Equilibrium of three parallel forces"
+  ],
+  [
+   "Which equilibrium needs the lines of action to meet at a common point?",
+   "Equilibrium of three non parallel forces"
+  ],
+  [
+   "Object hung by a string: which two forces balance?",
+   "Its weight and the tension of the string"
+  ]
+ ],
+ "game": {
+  "name": "Balance or Budge",
+  "bins": [
+   {
+    "id": "two",
+    "label": "Two forces",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "par",
+    "label": "Three parallel forces",
+    "color": "#f2a516"
+   },
+   {
+    "id": "non",
+    "label": "Three non parallel forces",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "more",
+    "label": "More than three forces",
+    "color": "#c0392b"
+   },
+   {
+    "id": "cog",
+    "label": "Center of gravity",
+    "color": "#ff7a1a"
+   },
+   {
+    "id": "no",
+    "label": "Not in equilibrium",
+    "color": "#7a5af8"
+   }
+  ],
+  "items": [
+   [
+    "Ring between two spring balances",
+    "two"
+   ],
+   [
+    "Book on a table",
+    "two"
+   ],
+   [
+    "Sphere hung by a string",
+    "two"
+   ],
+   [
+    "Object hung from a spring balance",
+    "two"
+   ],
+   [
+    "Tug of war with equal pulls",
+    "two"
+   ],
+   [
+    "Block pulled by two equal opposite forces",
+    "two"
+   ],
+   [
+    "Tension up, weight down",
+    "two"
+   ],
+   [
+    "Perpendicular reaction balances weight",
+    "two"
+   ],
+   [
+    "Readings of the two balances equal",
+    "two"
+   ],
+   [
+    "Both forces on the same line of action",
+    "two"
+   ],
+   [
+    "Bunch of banana on a light rod",
+    "par"
+   ],
+   [
+    "Rod resting on two supports",
+    "par"
+   ],
+   [
+    "Meter ruler on two spring balances",
+    "par"
+   ],
+   [
+    "Child sitting on a swing",
+    "par"
+   ],
+   [
+    "F1 + F2 = W",
+    "par"
+   ],
+   [
+    "One force opposite to the other two",
+    "par"
+   ],
+   [
+    "20 N one way, 10 N + 10 N the other",
+    "par"
+   ],
+   [
+    "Sum of balance readings = weight of ruler",
+    "par"
+   ],
+   [
+    "Three parallel strings in one plane",
+    "par"
+   ],
+   [
+    "Two ropes hold up the weight",
+    "par"
+   ],
+   [
+    "Framed picture hanging on the wall",
+    "non"
+   ],
+   [
+    "Laminar hung by two strings",
+    "non"
+   ],
+   [
+    "Lines of action meet at a common point",
+    "non"
+   ],
+   [
+    "Tensions F1 and F2 slant towards the nail",
+    "non"
+   ],
+   [
+    "Resultant of A and B opposite to C",
+    "non"
+   ],
+   [
+    "Coplanar but not parallel",
+    "non"
+   ],
+   [
+    "Ring pulled by three balances A, B, C",
+    "non"
+   ],
+   [
+    "Three lines pass through one point",
+    "non"
+   ],
+   [
+    "Plank hung by four strings",
+    "more"
+   ],
+   [
+    "Five forces in equilibrium",
+    "more"
+   ],
+   [
+    "Four tensions balance the weight",
+    "more"
+   ],
+   [
+    "Strings at the four corners",
+    "more"
+   ],
+   [
+    "Forces applied appropriately",
+    "more"
+   ],
+   [
+    "Rope pulled harder one way",
+    "no"
+   ],
+   [
+    "Nonzero resultant force",
+    "no"
+   ],
+   [
+    "Two equal forces not on the same line",
+    "no"
+   ],
+   [
+    "20 N one way, 25 N the other",
+    "no"
+   ],
+   [
+    "Block moves in one direction",
+    "no"
+   ],
+   [
+    "Two unequal opposite forces",
+    "no"
+   ],
+   [
+    "Larger force wins the tug of war",
+    "no"
+   ],
+   [
+    "Point where the whole weight acts",
+    "cog"
+   ],
+   [
+    "Found by hanging from three points",
+    "cog"
+   ],
+   [
+    "Where the three vertical lines cross",
+    "cog"
+   ],
+   [
+    "Weight acts along the vertical through it",
+    "cog"
+   ],
+   [
+    "Marked on a thin laminar",
+    "cog"
+   ]
+  ]
+ }
+}

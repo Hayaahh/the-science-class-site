@@ -1,0 +1,673 @@
+{
+ "id": "p2-u15",
+ "book": 2,
+ "unit": 15,
+ "title": "Hydrostatic pressure and its applications",
+ "subject": "Physics",
+ "pages": "Textbook pages 63 to 85",
+ "short": {
+  "intro": "Pressure is force on a unit area. Liquids press in every direction, more with depth (P = hρg), and pass pressure on; air presses too, and fluids push up on what is put in them.",
+  "branches": [
+   {
+    "id": "pressure",
+    "label": "Pressure",
+    "color": "#2f6fd6",
+    "points": [
+     "Pressure = perpendicular force / area",
+     "Unit N m⁻² = Pascal (Pa), after Blaise Pascal",
+     "Pressure is a scalar: magnitude only",
+     "400 N on 0.2 m² gives 2000 Pa",
+     "Force = pressure × area"
+    ]
+   },
+   {
+    "id": "liquid",
+    "label": "Liquid pressure",
+    "color": "#0f8a8c",
+    "points": [
+     "Liquids press on the bottom and the walls",
+     "Acts in every direction (bag with holes)",
+     "Same at the same level",
+     "Increases with depth (lower holes, faster streams)",
+     "Does not depend on the shape of the column"
+    ]
+   },
+   {
+    "id": "hrg",
+    "label": "P = hρg",
+    "color": "#7a5af8",
+    "points": [
+     "h = height of liquid above the point (m)",
+     "ρ = density (kg m⁻³), g = 10 m s⁻²",
+     "Answer in N m⁻², that is Pa",
+     "Lake 1.5 m deep: 15 000 Pa",
+     "Sea 10 m deep (1050 kg m⁻³): 105 000 Pa"
+    ]
+   },
+   {
+    "id": "transmit",
+    "label": "Pressure transmission",
+    "color": "#e2365b",
+    "points": [
+     "Liquids are not compressed, so pressure is passed on",
+     "Hydraulic press: 20 N on 10 cm² gives 400 N on 200 cm²",
+     "Same pressure on both pistons; bigger piston, bigger force",
+     "Hoist and hydraulic jack lift vehicles with oil",
+     "Brakes: master cylinder to larger slave cylinder"
+    ]
+   },
+   {
+    "id": "gas",
+    "label": "Gas pressure",
+    "color": "#d98a1c",
+    "points": [
+     "Weight of a gas column: atmospheric pressure",
+     "Compressed gas trying to expand: balloon on a U-tube",
+     "Balloon on arm X: X falls, Y rises",
+     "Atmospheric pressure: weight of air above a point",
+     "First measured by Torricelli"
+    ]
+   },
+   {
+    "id": "baro",
+    "label": "Barometers",
+    "color": "#1f9d55",
+    "points": [
+     "Mercury barometer: about 76 cm Hg at sea level",
+     "Space above the mercury is a vacuum",
+     "Tilt or push deeper: vertical height stays 76 cm",
+     "76 cm Hg = 103 360 Pa, balances 10.336 m of water",
+     "Aneroid: evacuated metal cavity, indicator, scale",
+     "Lower higher up: Everest about 25 cm Hg"
+    ]
+   },
+   {
+    "id": "uses",
+    "label": "Atmospheric pressure at work",
+    "color": "#ff7a1a",
+    "points": [
+     "Straw: sucking lowers pressure inside the straw",
+     "Atmospheric pressure pushes the drink up",
+     "Siphon: tank A (higher) to tank B (lower)",
+     "Rubber sucker: less air inside, held by air outside",
+     "Sucker fails if air flows in at the edge"
+    ]
+   },
+   {
+    "id": "float",
+    "label": "Upthrust and floating",
+    "color": "#c9302c",
+    "points": [
+     "Upthrust: upward force of a fluid",
+     "Upthrust = weight in air - apparent weight",
+     "Archimedes: upthrust = weight of fluid displaced",
+     "Floating: weight = upthrust",
+     "Sinks if upthrust < weight",
+     "Hydrometer: sinks less in a denser liquid"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Pressure",
+    "The force acting on a unit area"
+   ],
+   [
+    "Pascal (Pa)",
+    "Unit of pressure, 1 Pa = 1 N m⁻²"
+   ],
+   [
+    "Hydrostatic pressure",
+    "Pressure due to liquids"
+   ],
+   [
+    "Hydraulic press",
+    "A machine working on transmission of pressure through a liquid"
+   ],
+   [
+    "Hydraulic jack",
+    "Lifts one side of a vehicle by pressure transmission through oil"
+   ],
+   [
+    "Atmosphere",
+    "The space around the earth containing air"
+   ],
+   [
+    "Atmospheric pressure",
+    "Pressure due to the weight of the air above a point; 76 cm Hg at sea level"
+   ],
+   [
+    "Mercury barometer",
+    "Instrument using mercury to measure atmospheric pressure"
+   ],
+   [
+    "Aneroid barometer",
+    "Barometer with no liquid; an evacuated metal cavity moves an indicator"
+   ],
+   [
+    "Upthrust",
+    "The upward force a fluid exerts on an object in it"
+   ],
+   [
+    "Archimedes' principle",
+    "Upthrust on a partly or fully submerged object = weight of fluid displaced"
+   ],
+   [
+    "Hydrometer",
+    "Glass float that measures the density of liquids and solutions"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Pressure",
+    "reagent": "P = F / A",
+    "result": "N m⁻² = Pa (F perpendicular to the area)",
+    "from": "#2f6fd6",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Force from pressure",
+    "reagent": "F = P × A",
+    "result": "N",
+    "from": "#0f8a8c",
+    "to": "#0f8a8c"
+   },
+   {
+    "name": "Liquid pressure",
+    "reagent": "P = h ρ g",
+    "result": "Pa (h in m, ρ in kg m⁻³, g in m s⁻²)",
+    "from": "#7a5af8",
+    "to": "#7a5af8"
+   },
+   {
+    "name": "Hydraulic press",
+    "reagent": "P = F / A on the small piston; force on the large piston = P × its area",
+    "result": "same pressure on both pistons",
+    "from": "#e2365b",
+    "to": "#e2365b"
+   },
+   {
+    "name": "Atmospheric pressure",
+    "reagent": "P = h ρ g (mercury, h = 0.76 m)",
+    "result": "103 360 Pa = 76 cm Hg",
+    "from": "#1f9d55",
+    "to": "#1f9d55"
+   },
+   {
+    "name": "Upthrust",
+    "reagent": "weight in air - apparent weight",
+    "result": "N; equals the weight of fluid displaced",
+    "from": "#d98a1c",
+    "to": "#d98a1c"
+   }
+  ],
+  "testsTitle": "Key formulas",
+  "testsKind": "formula"
+ },
+ "flashcards": [
+  [
+   "What is pressure?",
+   "The force acting on a unit area"
+  ],
+  [
+   "Formula for pressure",
+   "Pressure = perpendicular force applied (F) / area (A)"
+  ],
+  [
+   "Unit of pressure",
+   "Newtons per square meter (N m⁻²), named the Pascal (Pa)"
+  ],
+  [
+   "The unit of pressure is named after which scientist?",
+   "The French scientist Blaise Pascal"
+  ],
+  [
+   "Is pressure a scalar or a vector?",
+   "A scalar, since it has only a magnitude"
+  ],
+  [
+   "A 400 N box stands on 0.2 m². Pressure?",
+   "400 N / 0.2 m² = 2000 Pa"
+  ],
+  [
+   "150 Pa acts on 8 m² of ground. Force?",
+   "150 N m⁻² × 8 m² = 1200 N"
+  ],
+  [
+   "What is hydrostatic pressure?",
+   "Pressure due to liquids"
+  ],
+  [
+   "Why does a liquid exert pressure on the bottom of its container?",
+   "The force due to the weight of the liquid spreads over the bottom surface"
+  ],
+  [
+   "Besides the bottom, what else feels the pressure of a liquid?",
+   "The vertical walls of the vessel"
+  ],
+  [
+   "What does the polythene bag with holes show?",
+   "Water pressure acts in every direction"
+  ],
+  [
+   "Holes at the same level near the bottom of a bottle: what do the streams show?",
+   "They travel the same horizontal distance: pressure at the same level is the same"
+  ],
+  [
+   "Holes from top to bottom of a bottle: which stream is fastest?",
+   "The lowest; pressure increases with depth"
+  ],
+  [
+   "What does Activity 15.1 (tubes of different shapes on a PVC tube) show?",
+   "Water stands at the same height in all, so liquid pressure does not depend on the shape of the column"
+  ],
+  [
+   "Liquid pressure depends on the shape of the column. True or false?",
+   "False; it depends only on the vertical height of the column"
+  ],
+  [
+   "At a given point in a liquid, how does pressure vary with direction?",
+   "It is the same in all directions"
+  ],
+  [
+   "Formula for the pressure due to a liquid column",
+   "P = h ρ g"
+  ],
+  [
+   "In P = hρg, what is h?",
+   "The height of the liquid column above the point (in m)"
+  ],
+  [
+   "In P = hρg, what is ρ?",
+   "The density of the liquid (kg m⁻³)"
+  ],
+  [
+   "Weight of a liquid column of height h over a unit area",
+   "h ρ g"
+  ],
+  [
+   "Pressure at the bottom of a lake 1.5 m deep (ρ = 1000 kg m⁻³, g = 10 m s⁻²)",
+   "1.5 × 1000 × 10 = 15 000 Pa"
+  ],
+  [
+   "Pressure 10 m deep in sea water of density 1050 kg m⁻³",
+   "10 × 1050 × 10 = 105 000 Pa"
+  ],
+  [
+   "Why can pressure be transmitted through a liquid?",
+   "Liquids do not get compressed by forces exerted on them"
+  ],
+  [
+   "Name a machine built on the transmission of pressure through liquids",
+   "The hydraulic press"
+  ],
+  [
+   "20 N on a 10 cm² piston. Pressure on the liquid?",
+   "20 N / 10⁻³ m² = 2 × 10⁴ N m⁻² = 2 N cm⁻²"
+  ],
+  [
+   "In that press, force on the 200 cm² piston?",
+   "2 N cm⁻² × 200 cm² = 400 N"
+  ],
+  [
+   "Why is the weight of the liquid column ignored in hydraulic press sums?",
+   "The forces on the pistons are very high compared to it"
+  ],
+  [
+   "Which liquid is used in a vehicle hoist?",
+   "Oil"
+  ],
+  [
+   "In real service station hoists, what replaces the small piston?",
+   "A compressor that pumps oil into the small cylinder"
+  ],
+  [
+   "What is a hydraulic jack used for?",
+   "To lift one side of a vehicle when a wheel needs to be detached"
+  ],
+  [
+   "Brake system: where does the pedal's force go first?",
+   "To the piston in the master cylinder"
+  ],
+  [
+   "Brake system: why is the force on the brake pads greater than on the pedal?",
+   "The slave cylinder has a larger cross-sectional area than the master cylinder"
+  ],
+  [
+   "Two ways a gas produces pressure",
+   "By the weight of a column of gas, and when a compressed gas attempts to expand"
+  ],
+  [
+   "How is atmospheric pressure produced?",
+   "By the weight of the air above a point"
+  ],
+  [
+   "Balloon of air connected to arm X of a water U-tube: what happens?",
+   "Level in X goes down and level in Y goes up"
+  ],
+  [
+   "Why does the water move in the balloon activity?",
+   "The compressed air in the balloon exerts additional pressure on the water in arm X"
+  ],
+  [
+   "Who first measured the atmospheric pressure?",
+   "The Italian scientist Torricelli"
+  ],
+  [
+   "Height of the mercury column in a barometer at sea level",
+   "About 76 cm"
+  ],
+  [
+   "What is in the space above the mercury column?",
+   "A vacuum"
+  ],
+  [
+   "Barometer tube is inclined. What happens to the vertical height?",
+   "It stays at 76 cm; only the length of mercury increases"
+  ],
+  [
+   "Barometer tube is pushed deeper into the mercury. What happens?",
+   "The height stays at 76 cm; the space above the column is reduced"
+  ],
+  [
+   "Atmospheric pressure at the top of Everest",
+   "About 25 cm Hg"
+  ],
+  [
+   "Besides height, what else changes the atmospheric pressure?",
+   "The weather"
+  ],
+  [
+   "76 cm Hg in pascals (ρ = 13600 kg m⁻³, g = 10 m s⁻²)",
+   "0.76 × 13600 × 10 = 103 360 Pa"
+  ],
+  [
+   "Height of water column balanced by the atmospheric pressure",
+   "103 360 / 10 000 = 10.336 m"
+  ],
+  [
+   "What is an aneroid barometer?",
+   "A barometer without a liquid: an evacuated metal cavity whose walls move an indicator over a scale"
+  ],
+  [
+   "How does a straw work?",
+   "Sucking lowers the pressure inside the straw, so the atmospheric pressure pushes the liquid up"
+  ],
+  [
+   "Siphon: why does water flow from tank A to tank B?",
+   "Pressure at the tube end in A is atmospheric plus the water column, higher than the atmospheric pressure at B"
+  ],
+  [
+   "Why does a rubber sucker stick to glass?",
+   "Pressure inside is less than the atmospheric pressure outside, which holds it on"
+  ],
+  [
+   "When does a rubber sucker fail?",
+   "When air flows in between its edge and the glass surface"
+  ],
+  [
+   "What is the upthrust?",
+   "The upward force a fluid exerts on objects immersed in it"
+  ],
+  [
+   "A metal piece is lowered into water on a spring balance. The reading?",
+   "Decreases, because of the upthrust"
+  ],
+  [
+   "State Archimedes' principle",
+   "When an object is partially or completely submerged in a fluid, the upthrust acting on it is equal to the weight of the fluid displaced"
+  ],
+  [
+   "Weight 1.2 N in air, 0.9 N half in water. Upthrust?",
+   "1.2 - 0.9 = 0.3 N"
+  ],
+  [
+   "Upthrust on a floating object",
+   "Equal to the weight of the object"
+  ],
+  [
+   "Object fully immersed: upthrust less than weight",
+   "The object sinks"
+  ],
+  [
+   "Object fully immersed: upthrust equal to weight",
+   "It floats fully submerged"
+  ],
+  [
+   "What is a hydrometer used for?",
+   "To measure the density of liquids and solutions"
+  ],
+  [
+   "Why are lead shots or mercury put in a hydrometer's bulb?",
+   "So it floats vertically in the liquid"
+  ],
+  [
+   "In a denser liquid, a hydrometer sinks",
+   "Less (to a small depth), since less volume must be displaced"
+  ]
+ ],
+ "game": {
+  "name": "Under Pressure",
+  "bins": [
+   {
+    "id": "press",
+    "label": "Pressure basics",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "liq",
+    "label": "Liquid pressure",
+    "color": "#0f8a8c"
+   },
+   {
+    "id": "hyd",
+    "label": "Hydraulic machines",
+    "color": "#e2365b"
+   },
+   {
+    "id": "atm",
+    "label": "Air pressure",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "up",
+    "label": "Upthrust and floating",
+    "color": "#d98a1c"
+   }
+  ],
+  "items": [
+   [
+    "Force on a unit area",
+    "press"
+   ],
+   [
+    "Unit N m⁻²",
+    "press"
+   ],
+   [
+    "Pascal (Pa)",
+    "press"
+   ],
+   [
+    "Blaise Pascal",
+    "press"
+   ],
+   [
+    "A scalar quantity",
+    "press"
+   ],
+   [
+    "400 N / 0.2 m² = 2000 Pa",
+    "press"
+   ],
+   [
+    "Force = pressure × area",
+    "press"
+   ],
+   [
+    "Perpendicular force",
+    "press"
+   ],
+   [
+    "P = hρg",
+    "liq"
+   ],
+   [
+    "Acts in every direction",
+    "liq"
+   ],
+   [
+    "Same at the same level",
+    "liq"
+   ],
+   [
+    "Increases with depth",
+    "liq"
+   ],
+   [
+    "Not on the shape of the column",
+    "liq"
+   ],
+   [
+    "Polythene bag with holes",
+    "liq"
+   ],
+   [
+    "Lower hole, faster stream",
+    "liq"
+   ],
+   [
+    "Tubes on a PVC tube",
+    "liq"
+   ],
+   [
+    "Pressure on the walls of a vessel",
+    "liq"
+   ],
+   [
+    "Lake 1.5 m deep: 15 000 Pa",
+    "liq"
+   ],
+   [
+    "Liquids are not compressed",
+    "hyd"
+   ],
+   [
+    "Hydraulic press",
+    "hyd"
+   ],
+   [
+    "Small piston, large piston",
+    "hyd"
+   ],
+   [
+    "20 N gives 400 N",
+    "hyd"
+   ],
+   [
+    "Vehicle hoist",
+    "hyd"
+   ],
+   [
+    "Hydraulic jack",
+    "hyd"
+   ],
+   [
+    "Master cylinder",
+    "hyd"
+   ],
+   [
+    "Slave cylinder",
+    "hyd"
+   ],
+   [
+    "Brake pads",
+    "hyd"
+   ],
+   [
+    "Compressor pumps oil",
+    "hyd"
+   ],
+   [
+    "Torricelli",
+    "atm"
+   ],
+   [
+    "Mercury barometer",
+    "atm"
+   ],
+   [
+    "76 cm Hg",
+    "atm"
+   ],
+   [
+    "Vacuum above the mercury",
+    "atm"
+   ],
+   [
+    "Aneroid barometer",
+    "atm"
+   ],
+   [
+    "Drinking with a straw",
+    "atm"
+   ],
+   [
+    "Siphon method",
+    "atm"
+   ],
+   [
+    "Rubber sucker",
+    "atm"
+   ],
+   [
+    "Everest about 25 cm Hg",
+    "atm"
+   ],
+   [
+    "Balloon on a U-tube",
+    "atm"
+   ],
+   [
+    "103 360 Pa",
+    "atm"
+   ],
+   [
+    "Archimedes' principle",
+    "up"
+   ],
+   [
+    "Weight of fluid displaced",
+    "up"
+   ],
+   [
+    "Apparent weight",
+    "up"
+   ],
+   [
+    "Spring balance reading drops in water",
+    "up"
+   ],
+   [
+    "Floats: weight = upthrust",
+    "up"
+   ],
+   [
+    "Sinks: upthrust < weight",
+    "up"
+   ],
+   [
+    "Hydrometer",
+    "up"
+   ],
+   [
+    "Lead shots in the bulb",
+    "up"
+   ],
+   [
+    "Plank of wood pushes back up",
+    "up"
+   ]
+  ]
+ }
+}

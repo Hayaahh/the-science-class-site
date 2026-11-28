@@ -1,0 +1,585 @@
+{
+ "id": "p1-u09",
+ "book": 1,
+ "unit": 9,
+ "title": "Resultant force",
+ "subject": "Physics",
+ "pages": "Textbook pages 156 to 167",
+ "short": {
+  "intro": "The resultant force is the single force that gives the same result as all the forces acting together.",
+  "branches": [
+   {
+    "id": "meaning",
+    "label": "What a resultant is",
+    "color": "#0f8a8c",
+    "points": [
+     "One single force in place of many forces",
+     "Gives the same result as all the contributing forces",
+     "Many people pushing: forces add to a larger force",
+     "One person could not move the stalled car; three could",
+     "All forces must act in the direction of motion"
+    ]
+   },
+   {
+    "id": "kinds",
+    "label": "Kinds of forces",
+    "color": "#2f6fd6",
+    "points": [
+     "Collinear: same line of action",
+     "Parallel: parallel but different lines of action",
+     "Inclined: lines of action inclined to one another",
+     "Forces on objects can have various directions"
+    ]
+   },
+   {
+    "id": "same",
+    "label": "Same direction",
+    "color": "#1f9d55",
+    "points": [
+     "Collinear forces in the same direction",
+     "Resultant = sum of the two forces",
+     "Direction: the direction of the forces",
+     "8 N + 6 N = 14 N",
+     "Example: a group pulling a fishing net",
+     "Activity 1: reading of A = B + C"
+    ]
+   },
+   {
+    "id": "opp",
+    "label": "Opposite directions",
+    "color": "#e2365b",
+    "points": [
+     "Collinear forces in opposite directions",
+     "Resultant = difference of the two forces",
+     "Direction: the direction of the larger force",
+     "(5 N) + (-2 N) = 3 N",
+     "Example: pulling a rope at the Sinhala new year",
+     "Equal and opposite: resultant zero, no motion"
+    ]
+   },
+   {
+    "id": "act2",
+    "label": "Activity 2 (trolley)",
+    "color": "#d98a1c",
+    "points": [
+     "Two Newton balances, two smooth pulleys",
+     "4 N and 4 N: trolley does not move",
+     "Equal opposite forces: trolley in equilibrium",
+     "4 N on A, 6 N on B: moves towards B",
+     "Resultant 2 N in the direction of B",
+     "6 N and 6 N: resultant zero"
+    ]
+   },
+   {
+    "id": "par",
+    "label": "Parallel forces",
+    "color": "#7a5af8",
+    "points": [
+     "Act on two different points of the object",
+     "Same direction: add the two forces",
+     "Car: 150 N + 200 N = 350 N",
+     "Trolley strings: 8 N + 16 N = 24 N",
+     "Activity 3: reading of C = A + B",
+     "Keep the strip perpendicular to the balances"
+    ]
+   },
+   {
+    "id": "inc",
+    "label": "Inclined forces",
+    "color": "#f2a516",
+    "points": [
+     "Figure 9.11: P and Q on an irregular object",
+     "Two forces P and Q inclined to one another",
+     "Object does not move along P or along Q",
+     "Moves in a direction between the two forces"
+    ]
+   },
+   {
+    "id": "use",
+    "label": "Using resultants",
+    "color": "#ff7a1a",
+    "points": [
+     "Large net force: all forces in the same direction",
+     "Forces in various directions are not used productively",
+     "Push from behind and pull from the front",
+     "Go cart: pull and push together, large resultant",
+     "Many small forces in place of one large force"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Resultant force",
+    "The single force acting in place of many forces, giving the same result"
+   ],
+   [
+    "Collinear forces",
+    "Forces having the same line of action"
+   ],
+   [
+    "Parallel forces",
+    "Forces having parallel but different lines of action"
+   ],
+   [
+    "Inclined forces",
+    "Forces whose lines of action are inclined to one another"
+   ],
+   [
+    "Net force",
+    "The resultant of the forces applied along a direction"
+   ],
+   [
+    "Newton balance",
+    "The instrument used to apply and read forces in the activities"
+   ],
+   [
+    "Unbalanced force",
+    "Unequal forces in opposite directions: the object moves towards the larger force"
+   ],
+   [
+    "Opposite direction",
+    "Forces in opposite directions are subtracted to find the resultant"
+   ],
+   [
+    "Equilibrium",
+    "Equal forces in opposite directions: the trolley does not move"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Same direction (collinear)",
+    "reagent": "Resultant = F1 + F2",
+    "result": "N, in the direction of the forces",
+    "from": "#d8f0e0",
+    "to": "#1f9d55"
+   },
+   {
+    "name": "Opposite directions (collinear)",
+    "reagent": "Resultant = larger force - smaller force",
+    "result": "N, in the direction of the larger force",
+    "from": "#f7d0d9",
+    "to": "#e2365b"
+   },
+   {
+    "name": "Equal and opposite",
+    "reagent": "Resultant = F - F = 0",
+    "result": "no motion, equilibrium",
+    "from": "#fdebd3",
+    "to": "#d98a1c"
+   },
+   {
+    "name": "Parallel, same direction",
+    "reagent": "Resultant = F1 + F2",
+    "result": "N, e.g. 150 N + 200 N = 350 N",
+    "from": "#e6dcff",
+    "to": "#7a5af8"
+   },
+   {
+    "name": "Missing force",
+    "reagent": "X = resultant - known force",
+    "result": "N, e.g. 20 N - 12 N = 8 N",
+    "from": "#cfe0f5",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Inclined forces",
+    "reagent": "No adding: direction lies between P and Q",
+    "result": "direction only (this unit)",
+    "from": "#fff1cc",
+    "to": "#f2a516"
+   }
+  ],
+  "testsTitle": "Resultant force rules",
+  "testsKind": "formula"
+ },
+ "flashcards": [
+  [
+   "What is a resultant force?",
+   "The single force that gives the same result as all the contributing forces acting together"
+  ],
+  [
+   "Why did the stalled car not move when one person pushed it?",
+   "The force exerted was not sufficient to move it"
+  ],
+  [
+   "How many people were needed before the car in Figures 9.1 to 9.3 moved?",
+   "Three"
+  ],
+  [
+   "To move a car, in which direction must all the forces be applied?",
+   "In the direction that the car needs to be moved"
+  ],
+  [
+   "What happens to the individual forces when many people push a car the same way?",
+   "They combine to form a larger force in the same direction"
+  ],
+  [
+   "What are collinear forces?",
+   "Forces having the same line of action"
+  ],
+  [
+   "What are parallel forces (in this lesson)?",
+   "Forces having parallel but different lines of action"
+  ],
+  [
+   "Resultant of two collinear forces in the same direction?",
+   "The sum of the two forces, in the direction of the forces"
+  ],
+  [
+   "Resultant of two collinear forces in opposite directions?",
+   "Their difference, in the direction of the larger force"
+  ],
+  [
+   "Two children pull a box with 8 N and 6 N in the same direction. Resultant?",
+   "14 N, in the same direction"
+  ],
+  [
+   "A 5 N force and a 2 N force pull an object in opposite directions. Resultant?",
+   "3 N in the direction of the 5 N force"
+  ],
+  [
+   "How does the book write the working for 5 N and 2 N in opposite directions?",
+   "Resultant force = (5 N) + (-2 N) = 3 N"
+  ],
+  [
+   "Which everyday task shows collinear forces in the same direction?",
+   "A group of people pulling a fishing net"
+  ],
+  [
+   "Which sport shows collinear forces in opposite directions?",
+   "Pulling a rope (tug of war) at the Sinhala new year"
+  ],
+  [
+   "In rope pulling, which way is the rope dragged?",
+   "In the direction of the resultant, the direction of the larger force"
+  ],
+  [
+   "In Activity 1, what is found about the readings?",
+   "Reading of A = reading of B + reading of C"
+  ],
+  [
+   "What items are needed for Activity 1?",
+   "A trolley, three Newton balances, two pulleys, a ring"
+  ],
+  [
+   "What items are needed for Activity 2?",
+   "A trolley, two Newton balances, two smooth pulleys, measuring weights"
+  ],
+  [
+   "Activity 2: 4 N on each balance. What happens?",
+   "The trolley does not move; it is in equilibrium"
+  ],
+  [
+   "Activity 2: 4 N on A and 6 N on B. What happens?",
+   "The trolley moves towards B; resultant 2 N in the direction of B"
+  ],
+  [
+   "Activity 2: 6 N on A and 6 N on B. Resultant?",
+   "Zero; the trolley does not move"
+  ],
+  [
+   "What is the resultant of two equal forces in opposite directions?",
+   "Zero"
+  ],
+  [
+   "How can a large net force be obtained?",
+   "Only if all the contributing forces are applied in the same direction"
+  ],
+  [
+   "What is the result of applying forces in various directions?",
+   "The forces are not used productively"
+  ],
+  [
+   "How should a heavy object be dragged along the floor easily?",
+   "Push it from behind and pull it from the front"
+  ],
+  [
+   "Why is a go cart easier to move with a pull from the front and a push from the back?",
+   "A large resultant operates on the cart"
+  ],
+  [
+   "One person pushes a car with 150 N and another with 200 N, parallel. Resultant?",
+   "350 N"
+  ],
+  [
+   "Are the 150 N and 200 N pushes on the car collinear?",
+   "No, they are parallel forces acting on two different points of the car"
+  ],
+  [
+   "How do you find the resultant of two parallel forces in the same direction?",
+   "Add the two forces"
+  ],
+  [
+   "What items are needed for Activity 3?",
+   "A strip of wood with three holes, three Newton balances"
+  ],
+  [
+   "In Activity 3, what is found when the strip is at rest?",
+   "Reading of A + reading of B = reading of C"
+  ],
+  [
+   "In Activity 3, how must the strip be kept?",
+   "Perpendicular to the Newton balances"
+  ],
+  [
+   "Why does C read the sum of A and B in Activity 3?",
+   "The resultant of the forces on A and B is equal to the force on C"
+  ],
+  [
+   "Two parallel strings pull a trolley with 8 N and 16 N. Resultant?",
+   "24 N"
+  ],
+  [
+   "Resultant of two parallel strings is 20 N; string A pulls 12 N. Force on B?",
+   "8 N"
+  ],
+  [
+   "One of the best uses of knowing about resultant force?",
+   "To use a large number of small forces in place of a single large force"
+  ],
+  [
+   "What are inclined forces?",
+   "Forces whose lines of action are inclined to one another"
+  ],
+  [
+   "Does an object move along P or Q when two inclined forces P and Q act?",
+   "Neither; it moves in a direction between the two forces"
+  ],
+  [
+   "Direction of the resultant of two inclined forces?",
+   "A direction which lies between the two forces"
+  ],
+  [
+   "100 N and 200 N act in the same direction. Resultant?",
+   "300 N"
+  ],
+  [
+   "15 N and 11 N push a box in opposite directions. Resultant?",
+   "4 N, in the direction of the 15 N force"
+  ],
+  [
+   "Two bulls pull a plough with 100 N and 80 N. Resultant?",
+   "180 N (the forces act in the same direction)"
+  ],
+  [
+   "20 N East and 15 N West act on a trolley. Which way does it move?",
+   "East; resultant 5 N"
+  ],
+  [
+   "10 N and 6 N in opposite directions. Resultant?",
+   "4 N, in the direction of the 10 N force"
+  ],
+  [
+   "6 N and 4 N parallel forces in the same direction. Force needed opposite to make the resultant zero?",
+   "10 N in the opposite direction"
+  ],
+  [
+   "What instrument is used to measure the forces in this unit's activities?",
+   "The Newton balance"
+  ],
+  [
+   "What happens when two unequal forces act on a trolley in opposite directions?",
+   "It moves in the direction of the larger force"
+  ]
+ ],
+ "game": {
+  "name": "Push, Pull or Cancel",
+  "bins": [
+   {
+    "id": "same",
+    "label": "Collinear, same direction: add",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "opp",
+    "label": "Opposite directions: subtract",
+    "color": "#e2365b"
+   },
+   {
+    "id": "zero",
+    "label": "Resultant is zero",
+    "color": "#d98a1c"
+   },
+   {
+    "id": "par",
+    "label": "Parallel forces",
+    "color": "#7a5af8"
+   },
+   {
+    "id": "inc",
+    "label": "Inclined forces",
+    "color": "#f2a516"
+   }
+  ],
+  "items": [
+   [
+    "8 N and 6 N on one thread, same way",
+    "same"
+   ],
+   [
+    "People pulling a fishing net",
+    "same"
+   ],
+   [
+    "Activity 1: A = B + C",
+    "same"
+   ],
+   [
+    "100 N and 200 N on one line, same way",
+    "same"
+   ],
+   [
+    "A 5 N push and a 7 N pull, same direction",
+    "same"
+   ],
+   [
+    "Two bulls pulling one plough, 100 N and 80 N",
+    "same"
+   ],
+   [
+    "10 N and 6 N pulling one way: 16 N",
+    "same"
+   ],
+   [
+    "Push from behind, pull from the front",
+    "same"
+   ],
+   [
+    "Go cart pushed and pulled together",
+    "same"
+   ],
+   [
+    "Two forces with the same line of action, same way",
+    "same"
+   ],
+   [
+    "Rope pulled by two teams, one team stronger",
+    "opp"
+   ],
+   [
+    "5 N one way, 2 N the other: 3 N",
+    "opp"
+   ],
+   [
+    "Activity 2: 4 N on A, 6 N on B",
+    "opp"
+   ],
+   [
+    "15 N and 11 N pushing a box from both sides",
+    "opp"
+   ],
+   [
+    "20 N East and 15 N West",
+    "opp"
+   ],
+   [
+    "10 N and 6 N in opposite directions",
+    "opp"
+   ],
+   [
+    "Moves in the direction of the larger force",
+    "opp"
+   ],
+   [
+    "(5 N) + (-2 N)",
+    "opp"
+   ],
+   [
+    "10 N towards the West and X towards the East, 5 N West result",
+    "opp"
+   ],
+   [
+    "Resultant = the difference",
+    "opp"
+   ],
+   [
+    "Activity 2: 4 N on each balance",
+    "zero"
+   ],
+   [
+    "Activity 2: 6 N on A and 6 N on B",
+    "zero"
+   ],
+   [
+    "Two equal forces in opposite directions",
+    "zero"
+   ],
+   [
+    "Trolley stays in equilibrium",
+    "zero"
+   ],
+   [
+    "Rope at rest though both teams pull",
+    "zero"
+   ],
+   [
+    "6 N and 4 N parallel, plus 10 N opposite",
+    "zero"
+   ],
+   [
+    "Trolley does not move although both balances pull",
+    "zero"
+   ],
+   [
+    "150 N and 200 N pushing the car at two points",
+    "par"
+   ],
+   [
+    "Two strings on a trolley: 8 N and 16 N",
+    "par"
+   ],
+   [
+    "Activity 3: strip of wood with holes X, Y, Z",
+    "par"
+   ],
+   [
+    "Reading of C = A + B (strip at rest)",
+    "par"
+   ],
+   [
+    "Same direction, different lines of action",
+    "par"
+   ],
+   [
+    "String A 12 N, string B X, resultant 20 N",
+    "par"
+   ],
+   [
+    "6 N and 4 N strings pulling a trolley side by side",
+    "par"
+   ],
+   [
+    "Keep the strip perpendicular to the balances",
+    "par"
+   ],
+   [
+    "Two forces on different points of one car",
+    "par"
+   ],
+   [
+    "Forces P and Q at an angle (Figure 9.11)",
+    "inc"
+   ],
+   [
+    "Object moves between the two forces",
+    "inc"
+   ],
+   [
+    "Object does not move along P or along Q",
+    "inc"
+   ],
+   [
+    "Lines of action inclined to one another",
+    "inc"
+   ],
+   [
+    "Resultant direction lies between the forces",
+    "inc"
+   ],
+   [
+    "Two ropes pulling a box at an angle apart",
+    "inc"
+   ]
+  ]
+ }
+}

@@ -22,27 +22,51 @@
   }
 
   function mindmap(lesson, seen = {}, opts = {}) {
-    const B = lesson.short.branches, W = 360, H = 430, cx = 180, cy = 215, rx = 118, ry = 168;
+    // Pills are sized to their label (long labels wrap to two lines), placed on an ellipse,
+    // then nudged apart so none overlap each other or the centre, whatever the branch count.
+    const B = lesson.short.branches, W = 400, cx = 200, cy = 250, rx = 132, ry = 178, R = 62;
     const nodes = B.map((b, i) => {
       const a = -Math.PI / 2 + (i / B.length) * Math.PI * 2;
-      return { b, x: cx + Math.cos(a) * rx, y: cy + Math.sin(a) * ry };
+      const lines = b.label.length > 15 ? wrapLabel(b.label, 16) : [b.label];
+      const w = Math.min(150, Math.max(84, Math.max(...lines.map(l => l.length)) * 7.6 + 24)), h = lines.length * 17 + 23;
+      return { b, lines, w, h, x: cx + Math.cos(a) * rx, y: cy + Math.sin(a) * ry };
     });
+    for (let it = 0; it < 120; it++) {
+      let moved = false;
+      for (let i = 0; i < nodes.length; i++) {
+        const n = nodes[i];
+        for (let j = i + 1; j < nodes.length; j++) {
+          const m = nodes[j], ox = (n.w + m.w) / 2 + 6 - Math.abs(n.x - m.x), oy = (n.h + m.h) / 2 + 6 - Math.abs(n.y - m.y);
+          if (ox > 0 && oy > 0) {
+            moved = true;
+            if (ox < oy) { const d = (n.x < m.x ? -1 : 1) * ox / 2; n.x += d; m.x -= d; }
+            else { const d = (n.y < m.y ? -1 : 1) * oy / 2; n.y += d; m.y -= d; }
+          }
+        }
+        const ox = n.w / 2 + R + 4 - Math.abs(n.x - cx), oy = n.h / 2 + R + 4 - Math.abs(n.y - cy);
+        if (ox > 0 && oy > 0) { moved = true; if (ox < oy) n.x += (n.x < cx ? -1 : 1) * ox; else n.y += (n.y < cy ? -1 : 1) * oy; }
+        n.x = Math.min(W - n.w / 2 - 4, Math.max(n.w / 2 + 4, n.x));
+      }
+      if (!moved) break;
+    }
+    const top = Math.min(cy - R, ...nodes.map(n => n.y - n.h / 2)) - 8, bot = Math.max(cy + R, ...nodes.map(n => n.y + n.h / 2)) + 8;
     const links = nodes.map(({ b, x, y }) => {
       const mx = (cx + x) / 2 + (y - cy) * 0.12, my = (cy + y) / 2 - (x - cx) * 0.12;
       return `<path d="M${cx} ${cy} Q${mx.toFixed(1)} ${my.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)}" stroke="${b.color}" stroke-width="5" stroke-linecap="round" fill="none" opacity=".55"/>`;
     }).join("");
-    const nd = nodes.map(({ b, x, y }) => {
+    const nd = nodes.map(({ b, lines, w, h, x, y }) => {
       const on = !!seen[b.id];
+      const txt = lines.map((l, k) => `<text y="${(k - (lines.length - 1) / 2) * 17 + 5}" text-anchor="middle" font-family="Oswald, sans-serif" font-size="15" font-weight="600" fill="#fff">${esc(l)}</text>`).join("");
       return `<g class="node${on ? " seen" : ""}" data-branch="${b.id}" tabindex="${opts.static ? -1 : 0}" role="button" aria-label="${esc(b.label)}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})">
-        <rect x="-56" y="-21" width="112" height="42" rx="21" fill="${b.color}"/>
-        <text y="5" text-anchor="middle" font-family="Oswald, sans-serif" font-size="15" font-weight="600" fill="#fff">${esc(b.label)}</text>
-        ${opts.static ? "" : `<circle class="seen-dot" cx="50" cy="-17" r="8" fill="#fff" stroke="${b.color}" stroke-width="2" opacity="${on ? 1 : 0}"/><path d="M46 -17 l3 3 l5 -6" stroke="${b.color}" stroke-width="2" fill="none" opacity="${on ? 1 : 0}" class="seen-dot"/>`}
+        <rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="${Math.min(21, h / 2)}" fill="${b.color}"/>
+        ${txt}
+        ${opts.static ? "" : `<g transform="translate(${w / 2 - 6} ${-h / 2 + 4})"><circle class="seen-dot" r="8" fill="#fff" stroke="${b.color}" stroke-width="2" opacity="${on ? 1 : 0}"/><path d="M-4 0 l3 3 l5 -6" stroke="${b.color}" stroke-width="2" fill="none" opacity="${on ? 1 : 0}" class="seen-dot"/></g>`}
       </g>`;
     }).join("");
     const ttl = wrapLabel(lesson.title, 11);
-    const centre = `<circle cx="${cx}" cy="${cy}" r="62" fill="#15283a"/><circle cx="${cx}" cy="${cy}" r="62" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="4 7" opacity=".35"/>
-      ${ttl.map((t, i) => `<text x="${cx}" y="${cy + (i - (ttl.length - 1) / 2) * 21 + 7}" text-anchor="middle" font-family="Oswald, sans-serif" font-size="20" font-weight="700" fill="#fff">${esc(t)}</text>`).join("")}`;
-    return `<svg class="mindmap" viewBox="0 0 ${W} ${H}" role="group" aria-label="Mind map of ${esc(lesson.title)}">${links}${centre}${nd}</svg>`;
+    const centre = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#15283a"/><circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="4 7" opacity=".35"/>
+      ${ttl.map((t, i) => `<text x="${cx}" y="${cy + (i - (ttl.length - 1) / 2) * 21 + 7}" text-anchor="middle" font-family="Oswald, sans-serif" font-size="${ttl.length > 2 ? 17 : 20}" font-weight="700" fill="#fff">${esc(t)}</text>`).join("")}`;
+    return `<svg class="mindmap" viewBox="0 ${top.toFixed(0)} ${W} ${(bot - top).toFixed(0)}" role="group" aria-label="Mind map of ${esc(lesson.title)}">${links}${centre}${nd}</svg>`;
   }
 
   function soft(hex) { // a pale tint of a colour for card backgrounds

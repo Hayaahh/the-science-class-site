@@ -1,0 +1,674 @@
+{
+ "id": "p1-u08",
+ "book": 1,
+ "unit": 8,
+ "title": "Characteristics of organisms",
+ "subject": "Biology",
+ "pages": "Textbook pages 139 to 155",
+ "short": {
+  "intro": "External features alone cannot confirm life. All living units show one or few of 8 living characteristics.",
+  "branches": [
+   {
+    "id": "cells",
+    "label": "Cellular organization",
+    "color": "#0f8a8c",
+    "points": [
+     "Unicellular: cytoplasm and organelles in a plasma membrane",
+     "Chlamydomonas, Euglena, Amoeba, Paramecium",
+     "Unicellular: organelle level organization",
+     "Multicellular: starts from a zygote (egg + sperm)",
+     "Cell → tissue → organ → system → organism",
+     "Cell: smallest structural and functional unit"
+    ]
+   },
+   {
+    "id": "nutrition",
+    "label": "Nutrition",
+    "color": "#1f9d55",
+    "points": [
+     "Obtaining energy and materials to maintain life",
+     "Autotrophic: make their own food",
+     "Photoautotrophic: light energy, most plants",
+     "Chemoautotrophic: chemical reaction, most bacteria",
+     "Animals are heterotrophic",
+     "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light, chlorophyll)"
+    ]
+   },
+   {
+    "id": "respiration",
+    "label": "Respiration",
+    "color": "#e2365b",
+    "points": [
+     "Stored food transformed into energy inside cells",
+     "A series of biochemical reactions",
+     "Seen through respiratory movements",
+     "Inspiration: O₂ in; expiration: CO₂ out",
+     "CO₂ release: lime water turns milky",
+     "O₂ absorption: KOH + germinating seeds"
+    ]
+   },
+   {
+    "id": "irritability",
+    "label": "Irritability and Co-ordination",
+    "color": "#7a5af8",
+    "points": [
+     "Stimulus: a change strong enough to bring a response",
+     "Irritability: ability to respond to stimuli",
+     "Co-ordination: organs communicate while responding",
+     "Nerves, muscles and hormones",
+     "Mimosa folds when touched",
+     "Thora, Tamarind, Sesbania fold at night"
+    ]
+   },
+   {
+    "id": "excretion",
+    "label": "Excretion",
+    "color": "#d98a1c",
+    "points": [
+     "Removing waste products of metabolism",
+     "Urea, salts, CO₂ and water",
+     "Sweat; exhaled gas; urine",
+     "Human nitrogenous excretion: mainly kidney",
+     "Plants: CO₂ and O₂ through lenticels and stomata"
+    ]
+   },
+   {
+    "id": "movement",
+    "label": "Movement",
+    "color": "#2f6fd6",
+    "points": [
+     "For food, protection, reproduction",
+     "Unicellular: cilia, flagella, pseudopodia",
+     "Multicellular: muscles; fins, wings, legs",
+     "Shoot apex → light; root apex → gravity",
+     "Organisms move as a response to stimuli"
+    ]
+   },
+   {
+    "id": "growth",
+    "label": "Reproduction, Growth and Development",
+    "color": "#ff7a1a",
+    "points": [
+     "Reproduction: new generation to continue the species",
+     "Sexual: sperm + egg → zygote; asexual: one parent",
+     "Growth: irreversible increase of dry mass of a cell",
+     "Development: increase in complexity of the cell",
+     "Steps: size increase, cell division, differentiation",
+     "Auxanometer shows plant growth"
+    ]
+   },
+   {
+    "id": "virus",
+    "label": "Virus",
+    "color": "#c2255c",
+    "points": [
+     "Not a cell; neither clearly living nor non living",
+     "Nucleic acid (DNA or RNA) in a protein capsid",
+     "Seen only through the electron microscope",
+     "Active only inside host cells",
+     "Banana bunchy top, curly leaf of chilies",
+     "Influenza, common cold, Dengue, AIDS"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Nutrition",
+    "Process of obtaining energy and materials to maintain life"
+   ],
+   [
+    "Autotrophic",
+    "Organisms that produce their own food"
+   ],
+   [
+    "Heterotrophic",
+    "Organisms that use food made by plants or other living origins"
+   ],
+   [
+    "Photosynthesis",
+    "Making food in chloroplasts using chlorophyll and light energy"
+   ],
+   [
+    "Cellular respiration",
+    "Stored food is transformed into energy inside the cells"
+   ],
+   [
+    "Stimulus",
+    "A change strong enough to bring about a response"
+   ],
+   [
+    "Irritability",
+    "The ability to respond to stimuli"
+   ],
+   [
+    "Co-ordination",
+    "Communication between organs while responding to a stimulus"
+   ],
+   [
+    "Metabolism",
+    "Total of anabolism and catabolism in the living body"
+   ],
+   [
+    "Excretion",
+    "Removal of waste products of metabolism from the body"
+   ],
+   [
+    "Reproduction",
+    "Producing a new generation to continue the species"
+   ],
+   [
+    "Growth",
+    "Irreversible increase of dry mass of the cell"
+   ]
+  ],
+  "testsTitle": "Experiments in this unit",
+  "tests": [
+   {
+    "name": "CO₂ is released (Activity 02)",
+    "reagent": "Frog (or germinating seeds) in C; lime water in D",
+    "result": "Lime water in D turns milky",
+    "from": "#dbe9f6",
+    "to": "#f1f1f1"
+   },
+   {
+    "name": "CO₂ removed from incoming air",
+    "reagent": "KOH in bottle A",
+    "result": "Lime water in B does not change",
+    "from": "#dbe9f6",
+    "to": "#dbe9f6"
+   },
+   {
+    "name": "O₂ is absorbed (Activity 03, A)",
+    "reagent": "Germinating seeds + KOH in a closed flask",
+    "result": "Coloured water drawn up the glass tube",
+    "from": "#4dabf7",
+    "to": "#1864ab"
+   },
+   {
+    "name": "Control (Activity 03, B)",
+    "reagent": "Germinating seeds, no KOH",
+    "result": "No change in water level",
+    "from": "#4dabf7",
+    "to": "#4dabf7"
+   },
+   {
+    "name": "Plant growth (Activity 04)",
+    "reagent": "Auxanometer: thread from shoot apex over a pulley, weight",
+    "result": "Indicator moves on the scale (a greater scale)",
+    "from": "#b2f2bb",
+    "to": "#2f9e44"
+   }
+  ]
+ },
+ "flashcards": [
+  [
+   "The 8 common characteristics of living organisms",
+   "Cellular organization, nutrition, respiration, irritability and co-ordination, excretion, movement, reproduction, growth and development"
+  ],
+  [
+   "Can external features alone confirm life?",
+   "No. Only by observing external features, one cannot get a confirmation about life"
+  ],
+  [
+   "Why can a hen egg be thought of as living?",
+   "If it is incubated, after a few weeks a chick with living features is born"
+  ],
+  [
+   "What can be obtained from DNA of a thousand year old fossil?",
+   "New organisms with old characteristics, using gene technology"
+  ],
+  [
+   "What is a unicellular organism made of?",
+   "Cytoplasm and organelles enclosed by a plasma membrane"
+  ],
+  [
+   "Where can unicellular organisms be observed easily?",
+   "In a pond water sample or a hay extraction, under a microscope"
+  ],
+  [
+   "Four unicellular organisms in Figure 8.1",
+   "Chlamydomonas, Euglena, Amoeba, Paramecium"
+  ],
+  [
+   "Organization level seen in a unicellular organism",
+   "Organelle level organization"
+  ],
+  [
+   "The first cell of a multicellular organism",
+   "The zygote"
+  ],
+  [
+   "How is a zygote formed?",
+   "By fertilization of an egg with a sperm"
+  ],
+  [
+   "Organization levels of a multicellular organism",
+   "Tissue and system level organization"
+  ],
+  [
+   "Three examples of well developed organs",
+   "Tongue, eye, heart"
+  ],
+  [
+   "The smallest structural and functional unit at living condition",
+   "The cell"
+  ],
+  [
+   "What is a tissue?",
+   "A group of cells modified to perform a specific function"
+  ],
+  [
+   "The organisational levels in order",
+   "Cell, tissue, organ, system, organism"
+  ],
+  [
+   "Define nutrition",
+   "The process by which energy and materials are obtained for the maintenance of life"
+  ],
+  [
+   "Autotrophic organisms",
+   "Organisms that produce their own food or nutrients by themselves"
+  ],
+  [
+   "Photoautotrophic organisms use",
+   "Light energy. Most plants are photoautotrophic"
+  ],
+  [
+   "Chemoautotrophic organisms use",
+   "Energy from a chemical reaction. Most bacteria are chemoautotrophic"
+  ],
+  [
+   "Where does photosynthesis happen?",
+   "Inside the chloroplast of plant cells, using chlorophyll"
+  ],
+  [
+   "Balanced equation of photosynthesis",
+   "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light energy, chlorophyll)"
+  ],
+  [
+   "Where is food made in the leaves stored?",
+   "In stems, roots and fruits"
+  ],
+  [
+   "Why are animals heterotrophic?",
+   "They use food produced by plants or organic compounds with other living origins"
+  ],
+  [
+   "Define cellular respiration",
+   "The process by which stored food is transformed into energy inside the cells"
+  ],
+  [
+   "Inspiration and expiration",
+   "Inspiration: intake of oxygen for respiration. Expiration: removal of carbon dioxide"
+  ],
+  [
+   "Activity 02: why does lime water in B not change?",
+   "CO₂ in the air entering through P dissolves in the KOH of bottle A"
+  ],
+  [
+   "Activity 02: why does lime water in D turn milky?",
+   "Because of the CO₂ released by the frog during respiration"
+  ],
+  [
+   "Activity 02: the control experiment",
+   "The same set up without a frog in C"
+  ],
+  [
+   "Activity 02: what can replace the frog?",
+   "Germinating green gram / paddy / maize / bean seeds"
+  ],
+  [
+   "Activity 03: why is KOH put in flask A?",
+   "To absorb (dissolve) the CO₂ released by the seeds"
+  ],
+  [
+   "Activity 03: why does the water rise in A?",
+   "Seeds absorb O₂, the air volume falls, so air in the tube flows in and the water is drawn up"
+  ],
+  [
+   "Activity 03: why no change in B?",
+   "Absorbed volume of O₂ equals the released volume of CO₂"
+  ],
+  [
+   "The two assumptions in Activity 03",
+   "Volume of CO₂ in the flasks is negligible; O₂ absorbed = CO₂ released in volume"
+  ],
+  [
+   "Define stimulus",
+   "A change which is strong enough to bring about a response"
+  ],
+  [
+   "Define irritability",
+   "The ability to respond to stimuli received from an internal or external environment"
+  ],
+  [
+   "Define co-ordination",
+   "The communication between different organs during responding to a stimulus"
+  ],
+  [
+   "What is important in co-ordination?",
+   "Nerves, muscles and hormones"
+  ],
+  [
+   "Organs that detect stimuli",
+   "Eye, ear, nose, tongue and skin"
+  ],
+  [
+   "Mimosa leaves fold when touched. They are sensitive to",
+   "Touch"
+  ],
+  [
+   "Leaves that fold at night (sensitive to light)",
+   "Thora, Tamarind and Sesbania"
+  ],
+  [
+   "Define excretion",
+   "Removal of the waste products produced during metabolism from the body"
+  ],
+  [
+   "Main excretory materials of organisms",
+   "Urea, salts, CO₂ and water"
+  ],
+  [
+   "Sweat, exhaled gas and urine contain",
+   "Sweat: water, salt. Exhaled gas: CO₂, H₂O. Urine: urea, water, salt"
+  ],
+  [
+   "Main organ of nitrogenous excretion in humans",
+   "The kidney"
+  ],
+  [
+   "How do plants release CO₂ and O₂?",
+   "Through lenticels and stomata of the leaves"
+  ],
+  [
+   "Anabolism",
+   "Synthesis of complex compounds from simple ones; energy is stored"
+  ],
+  [
+   "Catabolism",
+   "Breaking down complex compounds into simple ones, releasing energy"
+  ],
+  [
+   "Metabolism",
+   "The total of anabolism and catabolism"
+  ],
+  [
+   "Movement structures of unicellular organisms",
+   "Cilia, flagella or pseudopodia"
+  ],
+  [
+   "The shoot apex grows towards ... and the root apex towards ...",
+   "Light; gravity"
+  ],
+  [
+   "Define reproduction",
+   "Production of a new generation by an organism for the continuation of their species"
+  ],
+  [
+   "Asexual reproduction",
+   "A single organism produces an identical offspring without another organism. E.g. vegetative propagation"
+  ],
+  [
+   "Define cell growth",
+   "The irreversible increase of dry mass of the cell"
+  ],
+  [
+   "Define development",
+   "The increase in the complexity of the cell"
+  ],
+  [
+   "Three steps of growth and development",
+   "Irreversible increase in size of the cell, increase in number of cells by cell division, cell differentiation"
+  ],
+  [
+   "Instrument used to show the growth of a plant",
+   "Auxanometer"
+  ],
+  [
+   "Yeast belongs to",
+   "Fungi. It is sold as a dried powder"
+  ],
+  [
+   "Structure of a virus",
+   "A nucleic acid (DNA or RNA) enclosed by a protein capsid"
+  ],
+  [
+   "Where does a virus become active?",
+   "Only inside the host cells"
+  ],
+  [
+   "Size of a virus",
+   "About 1/1000th of the size of a bacteria; seen only with the electron microscope"
+  ]
+ ],
+ "game": {
+  "name": "Life Signs Sort",
+  "bins": [
+   {
+    "id": "nut",
+    "label": "Nutrition",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "res",
+    "label": "Respiration",
+    "color": "#e2365b"
+   },
+   {
+    "id": "irr",
+    "label": "Irritability and co-ordination",
+    "color": "#7a5af8"
+   },
+   {
+    "id": "exc",
+    "label": "Excretion",
+    "color": "#d98a1c"
+   },
+   {
+    "id": "mov",
+    "label": "Movement",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "gro",
+    "label": "Reproduction and growth",
+    "color": "#ff7a1a"
+   }
+  ],
+  "items": [
+   [
+    "Photoautotrophic",
+    "nut"
+   ],
+   [
+    "Chemoautotrophic",
+    "nut"
+   ],
+   [
+    "Heterotrophic",
+    "nut"
+   ],
+   [
+    "Photosynthesis",
+    "nut"
+   ],
+   [
+    "Chlorophyll",
+    "nut"
+   ],
+   [
+    "Food stored in roots and fruits",
+    "nut"
+   ],
+   [
+    "Decaying by saprophytes",
+    "nut"
+   ],
+   [
+    "Energy to repair worn out structures",
+    "nut"
+   ],
+   [
+    "Lime water turns milky",
+    "res"
+   ],
+   [
+    "KOH absorbs CO₂",
+    "res"
+   ],
+   [
+    "Germinating seeds in a flask",
+    "res"
+   ],
+   [
+    "Inspiration",
+    "res"
+   ],
+   [
+    "Expiration",
+    "res"
+   ],
+   [
+    "Stored food into energy in cells",
+    "res"
+   ],
+   [
+    "Water drawn up the glass tube",
+    "res"
+   ],
+   [
+    "Frog in bottle C",
+    "res"
+   ],
+   [
+    "Stimulus",
+    "irr"
+   ],
+   [
+    "Response",
+    "irr"
+   ],
+   [
+    "Mimosa folds when touched",
+    "irr"
+   ],
+   [
+    "Tamarind leaves fold at night",
+    "irr"
+   ],
+   [
+    "Nerves, muscles, hormones",
+    "irr"
+   ],
+   [
+    "Closing ears at a loud sound",
+    "irr"
+   ],
+   [
+    "Eye, ear, nose, tongue, skin",
+    "irr"
+   ],
+   [
+    "Insects flying towards light",
+    "irr"
+   ],
+   [
+    "Urea",
+    "exc"
+   ],
+   [
+    "Urine",
+    "exc"
+   ],
+   [
+    "Sweat",
+    "exc"
+   ],
+   [
+    "Kidney",
+    "exc"
+   ],
+   [
+    "Lenticels",
+    "exc"
+   ],
+   [
+    "Waste products of metabolism",
+    "exc"
+   ],
+   [
+    "Exhaled CO₂ and H₂O",
+    "exc"
+   ],
+   [
+    "Salts removed from the body",
+    "exc"
+   ],
+   [
+    "Cilia",
+    "mov"
+   ],
+   [
+    "Flagella",
+    "mov"
+   ],
+   [
+    "Pseudopodia",
+    "mov"
+   ],
+   [
+    "Fins",
+    "mov"
+   ],
+   [
+    "Wings",
+    "mov"
+   ],
+   [
+    "Shoot apex towards light",
+    "mov"
+   ],
+   [
+    "Root apex towards gravity",
+    "mov"
+   ],
+   [
+    "Muscles",
+    "mov"
+   ],
+   [
+    "Zygote",
+    "gro"
+   ],
+   [
+    "Sperm and egg unite",
+    "gro"
+   ],
+   [
+    "Vegetative propagation",
+    "gro"
+   ],
+   [
+    "Auxanometer",
+    "gro"
+   ],
+   [
+    "Irreversible increase of dry mass",
+    "gro"
+   ],
+   [
+    "Cell differentiation",
+    "gro"
+   ],
+   [
+    "Increase in number of cells",
+    "gro"
+   ],
+   [
+    "Mushrooms",
+    "gro"
+   ]
+  ]
+ }
+}

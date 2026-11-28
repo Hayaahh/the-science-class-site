@@ -1,0 +1,77 @@
+[
+ {
+  "id": "tb1",
+  "type": "mcq",
+  "source": "Grade 10 Science Part II textbook, Unit 20 exercises, page 191, Q1",
+  "q": "Red - green colour blindness is an inherited disease. Select the correct genotype of a carrier female.",
+  "options": [
+   "1) XᵒXᵒ",
+   "2) XᶜXᵒ",
+   "3) XᶜY",
+   "4) XᶜXᶜ"
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "mcq",
+  "source": "Grade 10 Science Part II textbook, Unit 20 exercises, page 191, Q2",
+  "q": "What is the percentage of parental genotypes received to the progeny if BB x bb cross is done ?",
+  "options": [
+   "1) 100%",
+   "2) 75%",
+   "3) 50%",
+   "4) 0%"
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 20 exercises, page 191, Q3",
+  "q": "Parents with normal complexion, got a child with white skin.",
+  "parts": [
+   {
+    "q": "i) Is it possible to happen?"
+   },
+   {
+    "q": "ii) Explain your answer with the knowledge of genetics."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "mcq",
+  "source": "Grade 10 Science Part II textbook, Unit 20 exercises, page 191, Q4",
+  "q": "An improved organism by recombinant DNA technology has,",
+  "options": [
+   "1. Changed its genotype only",
+   "2. Changed its phenotype only",
+   "3. Changed its genotype and phenotype both",
+   "4. No effect on genotype and phenotype both"
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 20 exercises, page 192, Q5",
+  "q": "If you are given with a homozygous yellow seed plant where the green colour (G) is dominant and yellow colour (g) is recessive. How do you find out the genotype of the green coloured seed plant? Explain your answer.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb6",
+  "type": "mcq",
+  "source": "Grade 10 Science Part II textbook, Unit 20 exercises, page 192, Q6",
+  "q": "Sum of the genes in an organism is known as “genome”. Under human genome project, it has started to arrange the base sequence of genes (map) in chromosomes. Which is the statement that shows the harmful effect of the above to human?",
+  "options": [
+   "1. Use of gene technology as a remedy for genetic disorders.",
+   "2. Ability to produce human with special features.",
+   "3. Ability of the life insurance firms to identify the applicants, health conditions easily.",
+   "4. As a remedy for food problem using improved plants and animals by gene technology."
+  ],
+  "answer": null
+ }
+]

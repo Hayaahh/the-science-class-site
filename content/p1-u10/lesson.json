@@ -1,0 +1,667 @@
+{
+ "id": "p1-u10",
+ "book": 1,
+ "unit": 10,
+ "title": "Chemical bonds",
+ "subject": "Chemistry",
+ "pages": "Textbook pages 168 to 188",
+ "short": {
+  "intro": "Atoms bond to get a stable noble gas configuration: by losing, gaining or sharing valence electrons.",
+  "branches": [
+   {
+    "id": "why",
+    "label": "Why bond",
+    "color": "#0f8a8c",
+    "points": [
+     "He, Ne, Ar: noble gases, single atoms, no compounds",
+     "Valence shell = outermost shell with electrons",
+     "8 electrons in the valence shell = stable configuration",
+     "Loss, gain or sharing of valence electrons",
+     "Two types: ionic bonds and covalent bonds"
+    ]
+   },
+   {
+    "id": "ions",
+    "label": "Ions",
+    "color": "#e2365b",
+    "points": [
+     "Ion: an atom or group of atoms with a charge",
+     "Lose electrons → positive ion (cation)",
+     "Gain electrons → negative ion (anion)",
+     "Na 2,8,1 → Na⁺ 2,8; Cl 2,8,7 → Cl⁻ 2,8,8",
+     "Polyatomic ions: NH₄⁺, SO₄²⁻, NO₃⁻"
+    ]
+   },
+   {
+    "id": "ionic",
+    "label": "Ionic bonds",
+    "color": "#f2a516",
+    "points": [
+     "Strong electrostatic attraction between + and - ions",
+     "Also called electrovalent bonds",
+     "Low electronegativity atom + high electronegativity atom",
+     "NaCl, Li₂O, MgS, CaCl₂, KF; CuSO₄, CaCO₃, NH₄Cl",
+     "Ionic lattice: 6 Cl⁻ round each Na⁺ and 6 Na⁺ round each Cl⁻"
+    ]
+   },
+   {
+    "id": "covalent",
+    "label": "Covalent",
+    "color": "#2f6fd6",
+    "points": [
+     "Sharing electrons between a pair of atoms",
+     "Homoatomic: H₂, F₂, O₂, N₂",
+     "Heteroatomic: H₂O, CH₄, NH₃, HCl, CCl₄",
+     "Single bond = 1 shared pair",
+     "O₂ double bond (2 pairs); N₂ triple bond (3 pairs)"
+    ]
+   },
+   {
+    "id": "diagrams",
+    "label": "Diagrams",
+    "color": "#7a5af8",
+    "points": [
+     "Dot and cross: one atom's electrons dots, the other's crosses",
+     "Lewis dot diagram: valence electrons only by dots",
+     "Lewis structure: line = bond pair, dots = lone pair",
+     "NH₃: 3 bond pairs, 1 lone pair; H₂O: 2 and 2",
+     "Octet complete except H; AlCl₃: 6 round Al; PCl₅: 10 round P"
+    ]
+   },
+   {
+    "id": "lattice",
+    "label": "Lattices",
+    "color": "#1f9d55",
+    "points": [
+     "Atoms covalently bonded in a lattice",
+     "Graphite and diamond: allotropic forms of carbon",
+     "Graphite: each C to 3, layers slide, lubricant",
+     "Diamond: each C to 4, hardest substance in nature",
+     "High melting and boiling points"
+    ]
+   },
+   {
+    "id": "polarity",
+    "label": "Polarity",
+    "color": "#d98a1c",
+    "points": [
+     "Electronegativity: pull of an atom on bond electrons",
+     "Equal pull (H₂): non-polar; unequal (HF): polar, δ+ H, δ- F",
+     "Water: polar O-H bonds, angular shape",
+     "Intermolecular bond: δ+ H of one molecule to δ- O of the next",
+     "Weaker than covalent bonds; keep water liquid",
+     "High boiling point, high specific heat, water denser than ice"
+    ]
+   },
+   {
+    "id": "props",
+    "label": "Properties",
+    "color": "#5b6b7f",
+    "points": [
+     "Ionic: high melting and boiling points, mostly solids",
+     "Ionic: conduct when fused or in aqueous solution, not as solids",
+     "Ionic: most soluble in water",
+     "Covalent: low melting and boiling points, liquids or gases",
+     "Covalent: solutions do not conduct; some soluble in water",
+     "Salt, CuSO₄ solutions light the bulb; sugar, distilled water do not"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Chemical bond",
+    "Attraction among atoms or ions from rearranging valence electrons"
+   ],
+   [
+    "Valence shell",
+    "The outermost shell carrying electrons in an atom"
+   ],
+   [
+    "Ion",
+    "An atom or a group of atoms with an electrical charge"
+   ],
+   [
+    "Cation",
+    "A positive ion, formed by losing electrons"
+   ],
+   [
+    "Anion",
+    "A negative ion, formed by gaining electrons"
+   ],
+   [
+    "Ionic bond",
+    "Strong electrostatic attraction between positive and negative ions"
+   ],
+   [
+    "Covalent bond",
+    "Joining of atoms by sharing electrons between a pair of atoms"
+   ],
+   [
+    "Lone pair",
+    "Non-bonding electron pair, shown by dots"
+   ],
+   [
+    "Bond pair",
+    "Shared electron pair, shown by a line"
+   ],
+   [
+    "Allotropic forms",
+    "Graphite and diamond, two atomic lattices of carbon"
+   ],
+   [
+    "Electronegativity",
+    "Tendency of an atom to attract bond electrons to itself"
+   ],
+   [
+    "Polar covalent bond",
+    "Covalent bond between atoms of unequal electronegativity"
+   ],
+   [
+    "Intermolecular bond",
+    "Attraction among molecules"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Common salt solution (A)",
+    "reagent": "Carbon rods, bulb and battery",
+    "result": "Bulb lights: ionic, conducts",
+    "from": "#e3eef9",
+    "to": "#ffd84d"
+   },
+   {
+    "name": "Copper sulphate solution (B)",
+    "reagent": "Carbon rods, bulb and battery",
+    "result": "Bulb lights: ionic, conducts",
+    "from": "#3b8fd9",
+    "to": "#ffd84d"
+   },
+   {
+    "name": "Sugar solution (C)",
+    "reagent": "Carbon rods, bulb and battery",
+    "result": "Bulb does not light: covalent",
+    "from": "#f3efe1",
+    "to": "#f3efe1"
+   },
+   {
+    "name": "Distilled water (D)",
+    "reagent": "Carbon rods, bulb and battery",
+    "result": "Bulb does not light: covalent",
+    "from": "#eef5fb",
+    "to": "#eef5fb"
+   },
+   {
+    "name": "Fused common salt",
+    "reagent": "Molten, in the circuit",
+    "result": "Conducts electricity",
+    "from": "#f2e6d8",
+    "to": "#ffd84d"
+   },
+   {
+    "name": "Solid ionic compound",
+    "reagent": "Solid, in the circuit",
+    "result": "Does not conduct",
+    "from": "#e9e9e9",
+    "to": "#e9e9e9"
+   }
+  ],
+  "testsTitle": "Conductivity tests"
+ },
+ "flashcards": [
+  [
+   "Name three noble gases",
+   "Helium, neon and argon"
+  ],
+  [
+   "Why do noble gases not form compounds?",
+   "Their stable electronic configuration (8 electrons in the valence shell for Ne and Ar) makes their reactivity very low"
+  ],
+  [
+   "What is the valence shell?",
+   "The outermost shell carrying electrons in an atom"
+  ],
+  [
+   "Define chemical bonds",
+   "Attractive forces among atoms or ions from rearranging valence shell electrons to stabilize the atoms"
+  ],
+  [
+   "Two types of chemical bonds",
+   "Ionic bonds and covalent bonds"
+  ],
+  [
+   "Electronic configuration of Na and of Na⁺",
+   "Na 2, 8, 1; Na⁺ 2, 8"
+  ],
+  [
+   "Electronic configuration of Cl and of Cl⁻",
+   "Cl 2, 8, 7; Cl⁻ 2, 8, 8"
+  ],
+  [
+   "Charge on a sodium atom",
+   "0: 11 protons (+11) and 11 electrons (-11)"
+  ],
+  [
+   "Number of electrons in a Cl⁻ ion",
+   "18 (with 17 protons, so charge -1)"
+  ],
+  [
+   "Define an ion",
+   "An atom or a group of atoms with an electrical charge"
+  ],
+  [
+   "What is a cation?",
+   "A positive ion, formed when an atom loses electrons"
+  ],
+  [
+   "What is an anion?",
+   "A negative ion, formed when an atom gains electrons"
+  ],
+  [
+   "Give three polyatomic ions from the book",
+   "NH₄⁺, SO₄²⁻, NO₃⁻"
+  ],
+  [
+   "Define an ionic bond",
+   "Strong electrostatic attraction between the positive and negative ions produced by the exchange of electrons"
+  ],
+  [
+   "Another name for the ionic bond",
+   "Electrovalent bond"
+  ],
+  [
+   "Ionic bonds mostly form between which atoms?",
+   "Atoms of low electronegativity (give + ions) and atoms of high electronegativity (give - ions)"
+  ],
+  [
+   "In the NaCl lattice, how many Cl⁻ ions surround each Na⁺?",
+   "Six (and six Na⁺ surround each Cl⁻)"
+  ],
+  [
+   "What is an ionic lattice?",
+   "A regular three dimensional array of positive and negative ions"
+  ],
+  [
+   "Formulae of lithium oxide and calcium chloride",
+   "Li₂O and CaCl₂"
+  ],
+  [
+   "Ionic compounds formed from ionic radicals (book examples)",
+   "CuSO₄, CaCO₃, NH₄Cl, NH₄NO₃"
+  ],
+  [
+   "Define a covalent bond",
+   "Joining of atoms by sharing electrons between a pair of atoms"
+  ],
+  [
+   "What is a homoatomic molecule? Example",
+   "Electrons shared between atoms of the same kind: H₂, F₂, O₂, N₂"
+  ],
+  [
+   "What is a heteroatomic molecule? Example",
+   "Electrons shared between atoms of different elements: H₂O, CH₄, NH₃"
+  ],
+  [
+   "How many pairs of electrons are shared in F₂?",
+   "One pair (a single bond)"
+  ],
+  [
+   "Each H atom in H₂ gets the configuration of which noble gas?",
+   "Helium"
+  ],
+  [
+   "How many single bonds in H₂O, NH₃ and CH₄?",
+   "H₂O: 2; NH₃: 3; CH₄: 4"
+  ],
+  [
+   "Bond in the O₂ molecule",
+   "Double bond: two pairs of electrons shared"
+  ],
+  [
+   "Bond in the N₂ molecule",
+   "Triple bond: three pairs of electrons shared"
+  ],
+  [
+   "Pairs shared in CCl₄",
+   "Four pairs, between one carbon atom and four chlorine atoms"
+  ],
+  [
+   "Dot and cross diagram",
+   "Electrons of one atom shown by dots, of the other atom by crosses"
+  ],
+  [
+   "Lewis dot diagram",
+   "Covalent bonds shown with valence electrons only by dots"
+  ],
+  [
+   "Lewis structure",
+   "Bond pair shown by a short line, lone pair by dots"
+  ],
+  [
+   "Lone pair and bond pair",
+   "Lone pair: dots, not bonding. Bond pair: line, shared"
+  ],
+  [
+   "Bond pairs and lone pairs on N in NH₃",
+   "3 bond pairs and 1 lone pair"
+  ],
+  [
+   "Bond pairs and lone pairs on O in H₂O",
+   "2 bond pairs and 2 lone pairs"
+  ],
+  [
+   "Central and peripheral atoms in NH₃",
+   "N is the central atom; the H atoms are peripheral"
+  ],
+  [
+   "Which atom does not complete an octet in normal molecules?",
+   "Hydrogen"
+  ],
+  [
+   "How many electrons around Al in AlCl₃?",
+   "Six (octet not complete)"
+  ],
+  [
+   "How many electrons around P in PCl₅?",
+   "Ten (expanded octet)"
+  ],
+  [
+   "What is an atomic lattice?",
+   "A lattice in which the atoms are covalently bonded"
+  ],
+  [
+   "Two allotropic forms of carbon",
+   "Graphite and diamond"
+  ],
+  [
+   "Why is graphite a lubricant?",
+   "Its layers are held by weak forces, so one layer slides over another"
+  ],
+  [
+   "Bonds made by each C atom in diamond",
+   "Four single bonds with four other carbon atoms"
+  ],
+  [
+   "Hardest substance found in nature",
+   "Diamond"
+  ],
+  [
+   "Why do diamond and graphite have high melting points?",
+   "Because of their atomic lattice structure"
+  ],
+  [
+   "Define electronegativity",
+   "The tendency of an atom to attract the electrons of a chemical bond towards itself"
+  ],
+  [
+   "Why is H₂ non-polar?",
+   "Both H atoms have equal electronegativity, so the bond pair is symmetrical"
+  ],
+  [
+   "In HF, which atom gets δ-?",
+   "Fluorine (more electronegative than hydrogen)"
+  ],
+  [
+   "Polar covalent bond",
+   "Covalent bond between atoms of unequal electronegativity; electrons asymmetric"
+  ],
+  [
+   "Shape of the water molecule",
+   "Angular"
+  ],
+  [
+   "What are intermolecular bonds?",
+   "Attractions among molecules, e.g. δ+ H of one water molecule to δ- O of another"
+  ],
+  [
+   "Without intermolecular forces, water at room temperature would be",
+   "A gas"
+  ],
+  [
+   "Three properties of water due to intermolecular forces",
+   "High boiling point, high specific heat capacity, higher density than ice"
+  ],
+  [
+   "Which solutions lit the bulb in the conductivity activity?",
+   "Common salt and copper sulphate solutions"
+  ],
+  [
+   "When do ionic compounds conduct electricity?",
+   "In aqueous solution and in the fused (molten) state, not as solids"
+  ],
+  [
+   "Melting and boiling points of sodium chloride",
+   "801 °C and 1413 °C"
+  ],
+  [
+   "Melting and boiling points of covalent compounds",
+   "Generally low; they are mostly liquids or gases at room temperature"
+  ]
+ ],
+ "game": {
+  "name": "Bond Sort Rush",
+  "bins": [
+   {
+    "id": "ionic",
+    "label": "Ionic compound",
+    "color": "#f2a516"
+   },
+   {
+    "id": "cov",
+    "label": "Covalent molecule",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "lat",
+    "label": "Atomic lattice",
+    "color": "#1f9d55"
+   },
+   {
+    "id": "ion",
+    "label": "Ion",
+    "color": "#e2365b"
+   }
+  ],
+  "items": [
+   [
+    "Sodium chloride",
+    "ionic"
+   ],
+   [
+    "Li₂O",
+    "ionic"
+   ],
+   [
+    "MgS",
+    "ionic"
+   ],
+   [
+    "CaCl₂",
+    "ionic"
+   ],
+   [
+    "KF",
+    "ionic"
+   ],
+   [
+    "CuSO₄",
+    "ionic"
+   ],
+   [
+    "CaCO₃",
+    "ionic"
+   ],
+   [
+    "NH₄Cl",
+    "ionic"
+   ],
+   [
+    "NH₄NO₃",
+    "ionic"
+   ],
+   [
+    "Calcium oxide",
+    "ionic"
+   ],
+   [
+    "Potassium chloride",
+    "ionic"
+   ],
+   [
+    "Electrovalent bond",
+    "ionic"
+   ],
+   [
+    "Conducts when fused",
+    "ionic"
+   ],
+   [
+    "Six ions round each ion",
+    "ionic"
+   ],
+   [
+    "Melts at 801 °C",
+    "ionic"
+   ],
+   [
+    "H₂",
+    "cov"
+   ],
+   [
+    "F₂",
+    "cov"
+   ],
+   [
+    "O₂",
+    "cov"
+   ],
+   [
+    "N₂",
+    "cov"
+   ],
+   [
+    "H₂O",
+    "cov"
+   ],
+   [
+    "CH₄",
+    "cov"
+   ],
+   [
+    "NH₃",
+    "cov"
+   ],
+   [
+    "HCl",
+    "cov"
+   ],
+   [
+    "CCl₄",
+    "cov"
+   ],
+   [
+    "CO₂",
+    "cov"
+   ],
+   [
+    "AlCl₃",
+    "cov"
+   ],
+   [
+    "PCl₅",
+    "cov"
+   ],
+   [
+    "Ethyl alcohol",
+    "cov"
+   ],
+   [
+    "Sulphur dioxide",
+    "cov"
+   ],
+   [
+    "Sugar",
+    "cov"
+   ],
+   [
+    "Triple bond",
+    "cov"
+   ],
+   [
+    "Shared pair of electrons",
+    "cov"
+   ],
+   [
+    "Diamond",
+    "lat"
+   ],
+   [
+    "Graphite",
+    "lat"
+   ],
+   [
+    "Hardest substance in nature",
+    "lat"
+   ],
+   [
+    "Lubricant",
+    "lat"
+   ],
+   [
+    "Each C bonded to four C",
+    "lat"
+   ],
+   [
+    "Layers that slide",
+    "lat"
+   ],
+   [
+    "Allotropic forms of carbon",
+    "lat"
+   ],
+   [
+    "Na⁺",
+    "ion"
+   ],
+   [
+    "Cl⁻",
+    "ion"
+   ],
+   [
+    "Mg²⁺",
+    "ion"
+   ],
+   [
+    "O²⁻",
+    "ion"
+   ],
+   [
+    "N³⁻",
+    "ion"
+   ],
+   [
+    "NH₄⁺",
+    "ion"
+   ],
+   [
+    "SO₄²⁻",
+    "ion"
+   ],
+   [
+    "NO₃⁻",
+    "ion"
+   ],
+   [
+    "Cation",
+    "ion"
+   ],
+   [
+    "Anion",
+    "ion"
+   ],
+   [
+    "2, 8, 8 chloride",
+    "ion"
+   ]
+  ]
+ }
+}

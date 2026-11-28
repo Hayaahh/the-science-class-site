@@ -1,0 +1,90 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 18, Exercise 18.1, page 127",
+  "q": "Copy the table given below in your exercise book and fill in the blanks.\n[Table with columns Force | Displacement of force | Work done. Rows: 20 N | 2 m | ............ ; .......... | 80 cm | 24 J ; 15 N | ........... | 22.5 J ; 0.75 N | 8 m | ............. ]",
+  "parts": [
+   {
+    "q": "Row 1: Force 20 N, Displacement of force 2 m, Work done ............"
+   },
+   {
+    "q": "Row 2: Force .........., Displacement of force 80 cm, Work done 24 J"
+   },
+   {
+    "q": "Row 3: Force 15 N, Displacement of force ..........., Work done 22.5 J"
+   },
+   {
+    "q": "Row 4: Force 0.75 N, Displacement of force 8 m, Work done ............."
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 18, Exercise 18.2, Q(1), page 129",
+  "q": "The mass of a dog is 10 kg. If its kinetic energy is 20 J at a certain instant, what would be the velocity it is running at?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 18, Exercise 18.2, Q(2), page 129",
+  "q": "The kinetic energy of an object of mass 500 g is 9 J when it is moving with a certain velocity. Calculate the velocity of the object at that instant.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 18, Miscellaneous exercises, Q(1), page 137",
+  "q": "",
+  "parts": [
+   {
+    "q": "(i) A child lifts a bag of mass 4 kg to a height of 1.5 m. What is the work done? (g = 10 m s-2)"
+   },
+   {
+    "q": "(ii) If the child took 3 seconds to do the work above, what is the rate of doing work (power)?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 18, Miscellaneous exercises, Q(2), page 137",
+  "q": "A mass of 800 g was projected vertically upwards at a velocity of 20 m s-1.",
+  "parts": [
+   {
+    "q": "(i) What is the kinetic energy of the object just as it is projected?"
+   },
+   {
+    "q": "(ii) How long will it take to reach the maximum height?"
+   },
+   {
+    "q": "(iii) What is the maximum height it would reach?"
+   },
+   {
+    "q": "(iv) What is its potential energy at the maximum height?"
+   }
+  ],
+  "answer": null
+ },
+ {
+  "id": "tb6",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 18, Miscellaneous exercises, Q(3), page 138",
+  "q": "A child of mass 35 kg climbs up a stair case to a vertical height of 4 m.\n[Picture: a man climbing a staircase.]",
+  "parts": [
+   {
+    "q": "(i) What is the amount of work he does?"
+   },
+   {
+    "q": "(ii) If he took 1 minute to climb the stairs, what is his rate of doing work or power?"
+   }
+  ],
+  "answer": null
+ }
+]

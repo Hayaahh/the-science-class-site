@@ -1,0 +1,665 @@
+{
+ "id": "p2-u16",
+ "book": 2,
+ "unit": 16,
+ "title": "Changes in matter",
+ "subject": "Chemistry",
+ "pages": "Textbook pages 86 to 114",
+ "short": {
+  "intro": "Matter changes physically (no new substance) or chemically (new substances). Metals react differently, and gases are made and tested in the lab.",
+  "branches": [
+   {
+    "id": "changes",
+    "label": "Physical or chemical",
+    "color": "#0f8a8c",
+    "points": [
+     "Physical: only the arrangement of particles changes",
+     "Physical: melting wax, crushing stone, condensation",
+     "Chemical: new substances form",
+     "Chemical: burning firewood, rusting, heating limestone",
+     "Evidence: flame, heat, effervescence, colour change, precipitate"
+    ]
+   },
+   {
+    "id": "types",
+    "label": "Reaction types",
+    "color": "#e2365b",
+    "points": [
+     "Combination: A + B → C (2Mg + O₂ → 2MgO)",
+     "Decomposition: A → B + C (CaCO₃ → CaO + CO₂)",
+     "Single displacement: A + BC → AC + B (Zn + CuSO₄)",
+     "Double displacement: AB + CD → AD + CB (BaCl₂ + Na₂SO₄)",
+     "Reactants → products"
+    ]
+   },
+   {
+    "id": "equations",
+    "label": "Equations",
+    "color": "#7a5af8",
+    "points": [
+     "Reactants on the left, products on the right",
+     "Same number of each atom on both sides (conservation of mass)",
+     "Balance with coefficients only: 2Mg + O₂ → 2MgO",
+     "Inspection method: 2Al + 6HCl → 2AlCl₃ + 3H₂",
+     "Fe₂O₃ + 3CO → 2Fe + 3CO₂: 160 g gives 112 g Fe",
+     "⇌ means reversible; s, l, g, aq show states"
+    ]
+   },
+   {
+    "id": "reactivity",
+    "label": "Metal reactions",
+    "color": "#f2a516",
+    "points": [
+     "Air: Na tarnishes fast; Ag, Pt, Au never form oxides",
+     "Cold water: Na violent, gives NaOH + H₂",
+     "Mg: hot water and steam; Al, Zn, Fe: steam only",
+     "Dilute HCl: Mg, Al, Zn fast; Fe slow; Cu none",
+     "Zn displaces Cu from CuSO₄; Cu cannot displace Zn"
+    ]
+   },
+   {
+    "id": "series",
+    "label": "Activity series",
+    "color": "#2f6fd6",
+    "points": [
+     "K Na Ca Mg Al Zn Fe Sn Pb H Cu Hg Ag Pt Au",
+     "Na, K, Ca stored in kerosene or liquid paraffin",
+     "Zn or Mg on iron prevents rusting",
+     "Helps choose metals for electrochemical cells",
+     "Top: electrolysis; middle: reduction; bottom: physical methods"
+    ]
+   },
+   {
+    "id": "iron",
+    "label": "Iron and gold",
+    "color": "#c0392b",
+    "points": [
+     "Blast furnace about 60 m high, 1000 °C to 1900 °C",
+     "Raw materials: haematite Fe₂O₃, limestone CaCO₃, coke C",
+     "CO reduces Fe₂O₃ to liquid iron",
+     "Slag CaSiO₃ + CaAl₂O₄ floats on molten iron",
+     "Gold is native; dense, settles first in a drain of water"
+    ]
+   },
+   {
+    "id": "h2o2",
+    "label": "Hydrogen and oxygen",
+    "color": "#1f9d55",
+    "points": [
+     "H₂: lightest gas, Mr 2, combustible",
+     "H₂ from Zn + dilute HCl; squeaky pop test",
+     "H₂ uses: rocket fuel, margarine, ammonia",
+     "O₂: about 20% of air, Mr 32, supports combustion",
+     "O₂ from heating KMnO₄; glowing splint relights",
+     "O₂ uses: respiration, diving, welding"
+    ]
+   },
+   {
+    "id": "co2",
+    "label": "Carbon dioxide",
+    "color": "#6b7280",
+    "points": [
+     "0.03% of air, Mr 44, denser than air",
+     "Neither burns nor supports combustion",
+     "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
+     "Lime water turns milky; more CO₂ clears it",
+     "Dry ice -77 °C: food preservation, artificial rain",
+     "Uses: fire extinguishing, fizzy drinks"
+    ]
+   }
+  ],
+  "terms": [
+   [
+    "Physical change",
+    "Only the physical state changes; no new substance"
+   ],
+   [
+    "Chemical change",
+    "New substances are formed from the existing ones"
+   ],
+   [
+    "Reactants",
+    "Substances taking part in a chemical change"
+   ],
+   [
+    "Products",
+    "New substances produced by a chemical change"
+   ],
+   [
+    "Chemical equation",
+    "Symbolic representation of a reaction using formulae"
+   ],
+   [
+    "Balancing",
+    "Equating the number of atoms of reactants and products"
+   ],
+   [
+    "Inspection method",
+    "Balancing by checking atoms and adding coefficients"
+   ],
+   [
+    "Activity series",
+    "Metals in descending order of reactivity"
+   ],
+   [
+    "Extraction",
+    "Separating a metal from its natural ore"
+   ],
+   [
+    "Reversible reaction",
+    "Products can form the reactants again (⇌)"
+   ],
+   [
+    "Blast furnace",
+    "Furnace about 60 m high used to extract iron"
+   ],
+   [
+    "Slag",
+    "Calcium silicate and calcium aluminate floating on molten iron"
+   ],
+   [
+    "Dry ice",
+    "Solid carbon dioxide; turns straight to gas"
+   ]
+  ],
+  "tests": [
+   {
+    "name": "Hydrogen",
+    "reagent": "Lighted ekel",
+    "result": "Burns with a squeaky pop",
+    "from": "#fff3c4",
+    "to": "#f08a24"
+   },
+   {
+    "name": "Oxygen",
+    "reagent": "Glowing splint",
+    "result": "Splint relights",
+    "from": "#f6d39a",
+    "to": "#e2365b"
+   },
+   {
+    "name": "Carbon dioxide",
+    "reagent": "Lime water, shake",
+    "result": "Turns milky",
+    "from": "#e3f2fd",
+    "to": "#f2f2ee"
+   },
+   {
+    "name": "Carbon dioxide",
+    "reagent": "Lighted ekel",
+    "result": "Flame goes out at once",
+    "from": "#f08a24",
+    "to": "#6b7280"
+   },
+   {
+    "name": "Sodium in water",
+    "reagent": "Red litmus paper",
+    "result": "Turns blue (alkaline)",
+    "from": "#e2365b",
+    "to": "#2f6fd6"
+   },
+   {
+    "name": "Zinc in copper sulphate",
+    "reagent": "Clean zinc granule",
+    "result": "Blue fades, brown powder",
+    "from": "#2f6fd6",
+    "to": "#a0612d"
+   }
+  ],
+  "testsTitle": "Gas tests and observations"
+ },
+ "flashcards": [
+  [
+   "What is a physical change?",
+   "Only the physical state (arrangement of particles) changes; no new substance forms"
+  ],
+  [
+   "What is a chemical change?",
+   "A change in which new substances are formed"
+  ],
+  [
+   "Is melting of wax physical or chemical?",
+   "Physical (solid to liquid)"
+  ],
+  [
+   "Is rusting of iron physical or chemical?",
+   "Chemical (rust forms)"
+  ],
+  [
+   "Moth ball on a hot spoon: what happens?",
+   "It melts and vaporizes; a white solid layer forms on the cold spoon. A physical change"
+  ],
+  [
+   "Five pieces of evidence of a chemical reaction",
+   "Burning with a flame, evolution of heat, effervescence, change in colour, precipitation"
+  ],
+  [
+   "Reactants and products",
+   "Reactants take part in a reaction; products are the new substances formed"
+  ],
+  [
+   "The four types of chemical reactions",
+   "Combination, decomposition, single displacement, double displacement"
+  ],
+  [
+   "General form of a combination reaction",
+   "A + B → C"
+  ],
+  [
+   "General form of a decomposition reaction",
+   "A → B + C"
+  ],
+  [
+   "General form of a single displacement reaction",
+   "A + BC → AC + B"
+  ],
+  [
+   "General form of a double displacement reaction",
+   "AB + CD → AD + CB"
+  ],
+  [
+   "Type: 2KMnO₄ → K₂MnO₄ + MnO₂ + O₂",
+   "Decomposition (on heating)"
+  ],
+  [
+   "Type: Zn + CuSO₄ → ZnSO₄ + Cu",
+   "Single displacement"
+  ],
+  [
+   "Type: BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl",
+   "Double displacement"
+  ],
+  [
+   "Another name for double displacement",
+   "Double decomposition"
+  ],
+  [
+   "What is a chemical equation?",
+   "The symbolic representation of a chemical reaction using chemical formulae"
+  ],
+  [
+   "Which law makes us balance equations?",
+   "Law of conservation of mass: atoms are neither created nor destroyed"
+  ],
+  [
+   "Why not write MgO₂ to balance Mg + O₂ → MgO?",
+   "The formula of magnesium oxide is MgO; only coefficients may change"
+  ],
+  [
+   "Balanced equation for Mg burning",
+   "2Mg + O₂ → 2MgO"
+  ],
+  [
+   "Balanced equation for Al with dilute HCl",
+   "2Al + 6HCl → 2AlCl₃ + 3H₂"
+  ],
+  [
+   "Name of the balancing method used in the book",
+   "Inspection method"
+  ],
+  [
+   "What does ⇌ mean?",
+   "The reaction is reversible"
+  ],
+  [
+   "Molar masses of Fe₂O₃, CO and CO₂",
+   "160, 28 and 44 g mol⁻¹"
+  ],
+  [
+   "Fe₂O₃ + 3CO → 2Fe + 3CO₂: iron from 160 g haematite",
+   "112 g (2 mol of Fe)"
+  ],
+  [
+   "Mass of CO needed for 160 g of haematite",
+   "84 g (3 × 28 g)"
+  ],
+  [
+   "Freshly cut sodium in air",
+   "Its shiny surface quickly becomes dull: it reacts fast with air"
+  ],
+  [
+   "Metals not converted to oxides however strongly heated",
+   "Silver, platinum, gold"
+  ],
+  [
+   "Sodium in water: observations",
+   "Darts about with a hissing sound, may catch fire, red litmus turns blue"
+  ],
+  [
+   "Equation for sodium and cold water",
+   "2Na + 2H₂O → 2NaOH + H₂"
+  ],
+  [
+   "Magnesium with hot water gives",
+   "Magnesium hydroxide and hydrogen"
+  ],
+  [
+   "Iron heated in steam gives",
+   "Fe₃O₄ and hydrogen (3Fe + 4H₂O ⇌ Fe₃O₄ + 4H₂)"
+  ],
+  [
+   "Which metal gives no bubbles with dilute HCl?",
+   "Copper"
+  ],
+  [
+   "Which metals react violently with dilute acids and must not be tried?",
+   "Potassium, sodium, calcium"
+  ],
+  [
+   "Zinc in copper sulphate solution: observation",
+   "Blue colour fades and a brown powder (copper) forms"
+  ],
+  [
+   "Why can Cu not displace Zn from ZnSO₄?",
+   "Copper is less reactive than zinc"
+  ],
+  [
+   "Define the activity series",
+   "Metals arranged in the descending order of their reactivity"
+  ],
+  [
+   "The activity series in order",
+   "K Na Ca Mg Al Zn Fe Sn Pb H Cu Hg Ag Pt Au"
+  ],
+  [
+   "Where are Na, K and Ca stored?",
+   "In kerosene or liquid paraffin"
+  ],
+  [
+   "How is rusting of iron prevented using the series?",
+   "Keep iron in contact with a more reactive metal such as zinc or magnesium"
+  ],
+  [
+   "How are Na and K extracted?",
+   "Electrolysis of their fused (molten) chloride"
+  ],
+  [
+   "How are Fe, Sn, Zn and Pb extracted?",
+   "By reducing their compounds with other elements or compounds"
+  ],
+  [
+   "How are Ag, Au and Pt extracted?",
+   "Physical methods; they occur as native metals"
+  ],
+  [
+   "Main iron compound in iron ore",
+   "Haematite, Fe₂O₃"
+  ],
+  [
+   "Raw materials of the blast furnace",
+   "Iron ore (Fe₂O₃), limestone (CaCO₃), coke (C)"
+  ],
+  [
+   "Height and temperature of the blast furnace",
+   "About 60 m; 1000 °C to 1900 °C"
+  ],
+  [
+   "Which gas reduces haematite in the blast furnace?",
+   "Carbon monoxide (CO)"
+  ],
+  [
+   "What is slag?",
+   "A mixture of calcium silicate (CaSiO₃) and calcium aluminate (CaAl₂O₄)"
+  ],
+  [
+   "Why is gold found as the native metal?",
+   "Its reactivity is very low; it does not react with the air"
+  ],
+  [
+   "Physical way to separate gold",
+   "Powder the ore, mix into a drain of water; dense gold settles first"
+  ],
+  [
+   "Test for hydrogen",
+   "A lighted ekel: the gas burns with a squeaky pop"
+  ],
+  [
+   "Test for oxygen",
+   "A glowing splint relights"
+  ],
+  [
+   "Test for carbon dioxide",
+   "Lime water turns milky (a flame is also put out)"
+  ],
+  [
+   "Why does lime water turn milky?",
+   "White calcium carbonate forms and stays suspended"
+  ],
+  [
+   "Why does milkiness disappear with excess CO₂?",
+   "Water soluble calcium hydrogen carbonate, Ca(HCO₃)₂, forms"
+  ],
+  [
+   "Collecting method that suits hydrogen only",
+   "Downward displacement of air (H₂ is less dense than air)"
+  ],
+  [
+   "Collecting method for CO₂ using air",
+   "Upward displacement of air (CO₂ is denser than air)"
+  ],
+  [
+   "What is dry ice and its temperature?",
+   "Solid carbon dioxide, -77 °C"
+  ],
+  [
+   "Uses of hydrogen",
+   "Rocket fuel, margarine, ammonia, reduction of organic compounds"
+  ],
+  [
+   "Uses of oxygen",
+   "Respiration, combustion, diving and space travel, welding, making sulphuric and nitric acid"
+  ]
+ ],
+ "game": {
+  "name": "Reaction Type Rush",
+  "bins": [
+   {
+    "id": "phys",
+    "label": "Physical change",
+    "color": "#0f8a8c"
+   },
+   {
+    "id": "comb",
+    "label": "Combination",
+    "color": "#e2365b"
+   },
+   {
+    "id": "dec",
+    "label": "Decomposition",
+    "color": "#f2a516"
+   },
+   {
+    "id": "single",
+    "label": "Single displacement",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "double",
+    "label": "Double displacement",
+    "color": "#7a5af8"
+   }
+  ],
+  "items": [
+   [
+    "Melting of wax",
+    "phys"
+   ],
+   [
+    "Crushing stone",
+    "phys"
+   ],
+   [
+    "Vaporization of water",
+    "phys"
+   ],
+   [
+    "Condensation of water vapour",
+    "phys"
+   ],
+   [
+    "Moth ball melting and vaporizing",
+    "phys"
+   ],
+   [
+    "Ice melting",
+    "phys"
+   ],
+   [
+    "Evaporation of Eau de cologne",
+    "phys"
+   ],
+   [
+    "Naphthalene vapour solidifying on a cold spoon",
+    "phys"
+   ],
+   [
+    "No new substance formed",
+    "phys"
+   ],
+   [
+    "2Mg + O₂ → 2MgO",
+    "comb"
+   ],
+   [
+    "C + O₂ → CO₂",
+    "comb"
+   ],
+   [
+    "CO₂ + C → 2CO",
+    "comb"
+   ],
+   [
+    "CaO + H₂O → Ca(OH)₂",
+    "comb"
+   ],
+   [
+    "H₂ + Cl₂ → 2HCl",
+    "comb"
+   ],
+   [
+    "4Na + O₂ → 2Na₂O",
+    "comb"
+   ],
+   [
+    "2Zn + O₂ → 2ZnO",
+    "comb"
+   ],
+   [
+    "iron + sulphur → iron sulphide",
+    "comb"
+   ],
+   [
+    "SiO₂ + CaO → CaSiO₃",
+    "comb"
+   ],
+   [
+    "Al₂O₃ + CaO → CaAl₂O₄",
+    "comb"
+   ],
+   [
+    "A + B → C",
+    "comb"
+   ],
+   [
+    "2KMnO₄ → K₂MnO₄ + MnO₂ + O₂",
+    "dec"
+   ],
+   [
+    "CaCO₃ → CaO + CO₂",
+    "dec"
+   ],
+   [
+    "2H₂O₂ → 2H₂O + O₂",
+    "dec"
+   ],
+   [
+    "2Ag₂O → 4Ag + O₂",
+    "dec"
+   ],
+   [
+    "2KNO₃ → 2KNO₂ + O₂",
+    "dec"
+   ],
+   [
+    "2KClO₃ → 2KCl + 3O₂",
+    "dec"
+   ],
+   [
+    "2Ag₂CO₃ → 4Ag + 2CO₂ + O₂",
+    "dec"
+   ],
+   [
+    "A → B + C",
+    "dec"
+   ],
+   [
+    "Zn + CuSO₄ → ZnSO₄ + Cu",
+    "single"
+   ],
+   [
+    "Mg + CuSO₄ → MgSO₄ + Cu",
+    "single"
+   ],
+   [
+    "Mg + 2HCl → MgCl₂ + H₂",
+    "single"
+   ],
+   [
+    "2KBr + Cl₂ → 2KCl + Br₂",
+    "single"
+   ],
+   [
+    "2Al + 6HCl → 2AlCl₃ + 3H₂",
+    "single"
+   ],
+   [
+    "Zn + 2HCl → ZnCl₂ + H₂",
+    "single"
+   ],
+   [
+    "Fe + 2HCl → FeCl₂ + H₂",
+    "single"
+   ],
+   [
+    "Mg + H₂SO₄ → MgSO₄ + H₂",
+    "single"
+   ],
+   [
+    "Zn + H₂SO₄ → ZnSO₄ + H₂",
+    "single"
+   ],
+   [
+    "A + BC → AC + B",
+    "single"
+   ],
+   [
+    "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl",
+    "double"
+   ],
+   [
+    "FeSO₄ + 2NaOH → Fe(OH)₂ + Na₂SO₄",
+    "double"
+   ],
+   [
+    "CaCl₂ + Na₂CO₃ → CaCO₃ + 2NaCl",
+    "double"
+   ],
+   [
+    "NaCl + AgNO₃ → AgCl + NaNO₃",
+    "double"
+   ],
+   [
+    "lead nitrate + sulphuric acid → lead sulphate + nitric acid",
+    "double"
+   ],
+   [
+    "Radicals swap between two compounds",
+    "double"
+   ],
+   [
+    "AB + CD → AD + CB",
+    "double"
+   ]
+  ]
+ }
+}

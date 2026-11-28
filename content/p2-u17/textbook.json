@@ -1,0 +1,46 @@
+[
+ {
+  "id": "tb1",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 17 exercises, page 124, Q1",
+  "q": "1. What do you mean by the rate of a chemical reaction ?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb2",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 17 exercises, page 124, Q2",
+  "q": "2. One factor that affects the rate of reactions is the presence of catalysts. State three other factors that affect the rate of reactions.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb3",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 17 exercises, page 124, Q3",
+  "q": "3. Briefly explain, how each factor you stated above, changes the rate of a reaction.",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb4",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 17 exercises, page 124, Q4",
+  "q": "4. What is a catalyst ?",
+  "parts": [],
+  "answer": null
+ },
+ {
+  "id": "tb5",
+  "type": "structured",
+  "source": "Grade 10 Science Part II textbook, Unit 17 exercises, page 124, Q5",
+  "q": "5. Equal masses of calcium carbonate chips and powder are separately reacted with equal volumes of dilute hydrochloric acid. Time taken and mass of calcium carbonate used up are given in the table below.\nTime /min: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12\nMass of CaCO₃ used up/g, Chips: 2.1, 2.9, 3.5, 3.9, 4.2, 4.4, 4.5, 4.6, 4.7, 4.8, 4.8, 4.8\nMass of CaCO₃ used up/g, Powder: 3.1, 4.0, 4.4, 4.6, 4.7, 4.8, 4.8, 4.8, 4.8, 4.8, 4.8, 4.8",
+  "parts": [
+   {"q": "I. Draw the graphs for both instances above, on the same grid."},
+   {"q": "II. In which instance, is the rate of reaction higher?"},
+   {"q": "III. Explain the reasons for the difference of rates of reaction in these two instances."}
+  ],
+  "answer": null
+ }
+]
