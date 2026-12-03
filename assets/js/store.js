@@ -37,6 +37,54 @@
   const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
   const norm = n => String(n || "").trim().replace(/\s+/g, " ");
   const monthKey = (d = new Date()) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0");
+
+  /* Streak days are Tuesday and Friday on the Asia/Colombo calendar, not the device clock. */
+  const STREAK_WEEKDAYS = [2, 5];
+  const WEEKDAY_NAME = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  function colomboKey(d) {
+    const parts = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Colombo", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(d);
+    const g = type => parts.find(p => p.type === type).value;
+    return g("year") + "-" + g("month").padStart(2, "0") + "-" + g("day").padStart(2, "0");
+  }
+  const weekdayOfKey = key => { const [y, m, d] = key.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d)).getUTCDay(); };
+  const shiftKey = (key, days) => {
+    const [y, m, d] = key.split("-").map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d + days));
+    return dt.getUTCFullYear() + "-" + String(dt.getUTCMonth() + 1).padStart(2, "0") + "-" + String(dt.getUTCDate()).padStart(2, "0");
+  };
+  const dayGap = (a, b) => {
+    const [y1, m1, d1] = a.split("-").map(Number), [y2, m2, d2] = b.split("-").map(Number);
+    return Math.round((Date.UTC(y2, m2 - 1, d2) - Date.UTC(y1, m1 - 1, d1)) / 86400000);
+  };
+  /* A missed streak day is a Tuesday or Friday strictly after the last check-in and strictly before today. */
+  function missedStreakDay(last, today) {
+    if (!last || last >= today) return false;
+    if (dayGap(last, today) >= 7) return true;
+    for (let k = shiftKey(last, 1); k < today; k = shiftKey(k, 1)) {
+      if (STREAK_WEEKDAYS.includes(weekdayOfKey(k))) return true;
+    }
+    return false;
+  }
+  function nextStreakName(today, checkedToday) {
+    const wd = weekdayOfKey(today);
+    const start = STREAK_WEEKDAYS.includes(wd) && !checkedToday ? 0 : 1;
+    for (let i = start; i < start + 7; i++) {
+      const n = (wd + i) % 7;
+      if (STREAK_WEEKDAYS.includes(n)) return WEEKDAY_NAME[n];
+    }
+    return "Tuesday";
+  }
+  function storedStreak(userId) {
+    const s = ls.get("streak." + userId, {}) || {};
+    const current = Math.max(0, Math.floor(+s.current || 0));
+    const best = Math.max(current, Math.floor(+s.best || 0));
+    const last = typeof s.last === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s.last) ? s.last : null;
+    return { current, best, last };
+  }
+  function streakView(s, now) {
+    const today = colomboKey(now);
+    return { current: s.current, best: s.best, last: s.last, next: nextStreakName(today, s.last === today) };
+  }
   /* Built-in admin. The password lives in this file because accounts are stored in the browser, not on a server. */
   const ADMIN_NAME = "Admin";
   const ADMIN_PASSWORD = "science10";
@@ -140,6 +188,24 @@
       ls.set("rewards." + userId, r); return r.points[m];
     },
 
+    /* streak: { current, best, last }. last is the Colombo date (YYYY-MM-DD) of the last Tuesday or Friday visit. best never falls. */
+    async getStreak(userId, now = new Date()) { return streakView(storedStreak(userId), now); },
+    async recordStreak(userId, now = new Date()) {
+      const s = storedStreak(userId);
+      const today = colomboKey(now);
+      let checkedIn = false, changed = false;
+      if (missedStreakDay(s.last, today) && s.current !== 0) { s.current = 0; changed = true; }
+      if (STREAK_WEEKDAYS.includes(weekdayOfKey(today)) && s.last !== today) {
+        s.current += 1;
+        s.last = today;
+        if (s.current > s.best) s.best = s.current;
+        checkedIn = true;
+        changed = true;
+      }
+      if (changed) ls.set("streak." + userId, { current: s.current, best: s.best, last: s.last });
+      return Object.assign(streakView(s, now), { checkedIn });
+    },
+
     async logActivity(userId, text) {
       const a = ls.get("activity", []); a.unshift({ userId, text, at: Date.now() });
       ls.set("activity", a.slice(0, 200));
@@ -149,7 +215,7 @@
     /* teacher views */
     async listStudents() {
       const users = ls.get("users", []).filter(u => u.role === "student");
-      return Promise.all(users.map(async u => ({ user: u, progress: await local.getProgress(u.id), rewards: await local.getRewards(u.id) })));
+      return Promise.all(users.map(async u => ({ user: u, progress: await local.getProgress(u.id), rewards: await local.getRewards(u.id), streak: await local.getStreak(u.id) })));
     },
     async leaderboard(month = monthKey()) {
       const rows = await local.listStudents();

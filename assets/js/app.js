@@ -10,7 +10,7 @@
   const app = $("#app");
   const GAME_T = [800, 2000, 3500];
   const POINTS = { notes: 50, short: 30, past: 60, bank: 80, flash: 60 };
-  let ME = null;
+  let ME = null, streakBannerFor = null;
 
   /* ---------- preview / demo flags (hash query: ?demo=student|teacher|new&still=1) ---------- */
   const hq = () => new URLSearchParams((location.hash.split("?")[1] || ""));
@@ -34,6 +34,7 @@
     quiz: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M13 3 5 13h6l-1 8 8-10h-6z"/></svg>',
     tick: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
     info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg>',
+    flame: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2s-1 4-4 6c-2 1.4-3 3.2-3 5.2C5 17.4 8.1 21 12 21s7-3.6 7-7.8c0-2.2-1-4-2.4-5.6C14.8 9.2 13 8 13 5.5 13 4 12.6 3 12 2Z"/></svg>',
     download: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>',
     print: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6M7 17H4v-6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6h-3"/><rect x="7" y="14" width="10" height="7"/></svg>'
   };
@@ -56,8 +57,13 @@
     { id: "lesson", name: "Lesson complete", desc: "Finish all seven parts of a lesson" },
     { id: "bouquet10", name: "Bouquet builder", desc: "Collect 10 flowers" },
     { id: "rarehunter", name: "Rare hunter", desc: "Collect a legendary or mythic flower" },
-    { id: "bsm", name: "Best student of the month", desc: "Top of the class leaderboard for a month" }
+    { id: "bsm", name: "Best student of the month", desc: "Top of the class leaderboard for a month" },
+    { id: "streak4", name: "4-day streak", desc: "Reach a streak of 4" },
+    { id: "streak8", name: "8-day streak", desc: "Reach a streak of 8" },
+    { id: "streak12", name: "12-day streak", desc: "Reach a streak of 12" }
   ];
+  const BADGE_NUM = { bouquet10: "10", streak4: "4", streak8: "8", streak12: "12" };
+  const STREAK_BADGES = [[4, "streak4", "4-day streak"], [8, "streak8", "8-day streak"], [12, "streak12", "12-day streak"]];
   const badgeSVG = (kind, n) => `<svg viewBox="0 0 56 56" aria-hidden="true"><path d="M17 34 11 52l9-4 5 7 3-17M39 34l6 18-9-4-5 7-3-17" fill="${kind === "bsm" ? "#ffc233" : "#b9a8ff"}"/><circle cx="28" cy="24" r="20" fill="${kind === "bsm" ? "#7a5af8" : "#9a82fb"}"/><circle cx="28" cy="24" r="15" fill="none" stroke="#fff" stroke-width="2" opacity=".6"/>${kind === "bsm" ? '<path d="M18 28 16 17l6 5 6-8 6 8 6-5-2 11Z" fill="#ffc233"/>' : `<text x="28" y="31" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="${n && n.length > 2 ? 14 : 19}" fill="#fff">${n || ""}</text>`}</svg>`;
 
   /* ---------- helpers ---------- */
@@ -182,7 +188,7 @@
       art = F.card(g.id); title = "You earned a " + f.name; sub = f.fact; tier = `<span class="tier" style="background:${t.color}">${t.name} flower</span>`;
     } else if (g.type === "sticker") {
       const s = STICKERS.find(x => x.id === g.id); art = stickerSVG(s); title = "New sticker: " + s.name; sub = "Stuck on your sticker page.";
-    } else { art = badgeSVG(g.id.startsWith("bsm") ? "bsm" : "b", g.id.startsWith("lesson") ? "1" : ""); title = g.name; sub = "A new badge for your profile."; }
+    } else { art = badgeSVG(g.id.startsWith("bsm") ? "bsm" : "b", g.id.startsWith("lesson") ? "1" : (BADGE_NUM[g.id] || "")); title = g.name; sub = "A new badge for your profile."; }
     const el = document.createElement("div"); el.className = "reward"; el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true");
     el.innerHTML = `<div class="box">${art}<div>${tier}</div><h2>${esc(title)}</h2><p>${esc(sub)}</p><button class="btn primary" style="width:100%">${rewardQueue.length ? "Next" : "Add to my collection"}</button></div>`;
     document.body.appendChild(el);
@@ -204,7 +210,7 @@
         ${rw ? `<a class="pill" href="#/bouquet" aria-label="${rw.flowers.length} flowers collected">${F.chip("tulip")}${rw.flowers.length}</a>` : ""}
         ${ME ? avatar(ME) : ""}</header>
       <nav class="siderail" aria-label="Main">${nav.map(([h, l, ic, t]) => `<a class="${t}${active === h ? " on" : ""}" href="${h}">${ic}${l}</a>`).join("")}<div class="foot">Grade 10 Science</div></nav>
-      <main id="main" tabindex="-1">${inner}</main>
+      <main id="main" tabindex="-1">${ME && streakBannerFor === ME.id ? `<div class="streak-banner" role="status">It's a streak day! You're checked in.</div>` : ""}${inner}</main>
       <nav class="bottomnav" aria-label="Main" style="grid-template-columns:repeat(${nav.length},1fr)">${nav.map(([h, l, ic, t]) => `<a class="${t}${active === h ? " on" : ""}" href="${h}"><span class="ic">${ic}</span>${l}</a>`).join("")}</nav>
     </div>`;
   }
@@ -257,7 +263,7 @@
 
   /* ---------- home ---------- */
   async function home() {
-    const prog = await S.getProgress(ME.id), rw = await S.getRewards(ME.id), ann = await S.listAnnouncements();
+    const prog = await S.getProgress(ME.id), rw = await S.getRewards(ME.id), ann = await S.listAnnouncements(), st = await S.getStreak(ME.id);
     const L = currentLesson(prog), lp = prog[L.id] || {};
     const nextPart = PARTS.find(p => !partDone(L, p.id, lp[p.id])) || PARTS[0];
     const pct = lessonPct(L, prog);
@@ -268,6 +274,7 @@
     await shell("#/home", `
       <section class="hello">
         <div class="greet"><h1>${greet()}, ${esc(ME.displayName)}</h1><p>${pct >= 1 ? "Lesson finished. Your bouquet thanks you." : "Pick up where you stopped."}</p></div>
+        <div class="streakcard"><div class="flame" aria-hidden="true">${I.flame}</div><div><div class="v">${st.current}</div><div class="k">Current streak</div><div class="k">Best streak: ${st.best}</div><div class="next">Next streak day: ${esc(st.next)}</div></div></div>
         <a class="continue" href="#/lesson/${L.id}/${nextPart.id}">
           <svg class="mol" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="5"><circle cx="30" cy="30" r="12"/><circle cx="72" cy="40" r="10"/><circle cx="45" cy="76" r="14"/><path d="M40 36 62 40M36 41l6 22M66 49 55 65"/></g></svg>
           <div class="k">${unitLabel(L.id)}</div><h2>${esc(L.title)}</h2>
@@ -563,7 +570,7 @@
     const st = STICKERS.map(s => { const has = (rw.stickers || []).some(x => x.id === s.id); return `<div class="sticker${has ? "" : " locked"}">${stickerSVG(s)}${esc(s.name)}</div>`; }).join("");
     const bd = BADGES.map(b => {
       const has = (rw.badges || []).filter(x => x.id === b.id || x.id.startsWith(b.id + ":") || x.id.startsWith(b.id + "-"));
-      return `<div class="badge${has.length ? "" : " locked"}">${badgeSVG(b.id === "bsm" ? "bsm" : "b", b.id === "lesson" ? String(has.length || "") : b.id === "bouquet10" ? "10" : "")}<div><h4>${esc(has[0] ? has[0].name : b.name)}</h4><p>${esc(b.desc)}</p></div></div>`;
+      return `<div class="badge${has.length ? "" : " locked"}">${badgeSVG(b.id === "bsm" ? "bsm" : "b", b.id === "lesson" ? String(has.length || "") : (BADGE_NUM[b.id] || ""))}<div><h4>${esc(has[0] ? has[0].name : b.name)}</h4><p>${esc(b.desc)}</p></div></div>`;
     }).join("");
     await shell("#/bouquet", `<div class="pagehead"><h1>Your bouquet</h1><p>Every flower is a part of a lesson you finished. Rare ones take your best work.</p></div>
       <div class="bqhero" style="margin-top:14px"><div class="count"><b>${rw.flowers.length}</b>flowers</div>${F.bouquet(rw.flowers.map(f => f.id), { animate: true })}</div>
@@ -633,7 +640,7 @@
       const lp = r.progress[L.id] || {}, pct = lessonPct(L, r.progress);
       return `<details class="sturow" style="display:block"><summary style="display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;list-style:none;cursor:pointer">
         <span class="avatar av${r.user.avatar || 0}" style="width:40px;height:40px">${esc(initials(r.user.displayName))}</span>
-        <div><div class="nm">${esc(r.user.displayName)}</div><div class="sub">Grade ${esc(r.user.grade)}, ${r.rewards.flowers.length} flowers, ${UL} ${Math.round(pct * 100)}%</div>
+        <div><div class="nm">${esc(r.user.displayName)}</div><div class="sub">Grade ${esc(r.user.grade)}, ${r.rewards.flowers.length} flowers, ${UL} ${Math.round(pct * 100)}%, streak ${(r.streak || {}).current || 0}, best ${(r.streak || {}).best || 0}</div>
         <div class="mini" aria-label="${UL} parts">${PARTS.map(pt => { const pc = partPct(L, pt.id, lp[pt.id]); return `<i class="${pc >= 1 ? "on" : pc > 0 ? "half" : ""}" title="${pt.label}"></i>`; }).join("")}</div></div>
         <div class="pts">${(r.rewards.points || {})[mk] || 0}<small>points</small></div></summary>
         <div class="partgrid" style="margin-top:12px">${PARTS.map(pt => `<div class="partcell t-${pt.tone}" style="box-shadow:none;background:var(--paper)"><span class="nm">${pt.label}</span><div class="bar"><i style="width:${Math.round(partPct(L, pt.id, lp[pt.id]) * 100)}%"></i></div><span class="sv">${esc(partSummary(L, pt.id, lp[pt.id]))}</span></div>`).join("")}</div></details>`;
@@ -663,10 +670,27 @@
 
   function notFound() { return shell("", `<div class="empty">That page does not exist. <a href="#/home">Go home</a></div>`); }
 
+  /* One visit on a Tuesday or Friday in Colombo adds 1. A missed streak day resets to 0 on the next visit, then that visit counts if it is itself a streak day. */
+  async function syncStreak() {
+    if (!ME || ME.role !== "student") return;
+    const st = await S.recordStreak(ME.id);
+    if (!st.checkedIn) return;
+    streakBannerFor = ME.id;
+    let rw = await S.getRewards(ME.id), got = [];
+    for (const [n, id, name] of STREAK_BADGES) {
+      if (st.current >= n && !(rw.badges || []).some(b => b.id === id)) {
+        rw = await S.addReward(ME.id, "badges", { id, name });
+        got.push({ type: "badge", id, name });
+      }
+    }
+    if (got.length) showRewards(got);
+  }
+
   /* ---------- router ---------- */
   async function route() {
     const path = (location.hash.replace(/^#/, "").split("?")[0] || "/").split("/").filter(Boolean);
     ME = await S.currentUser();
+    if (ME && ME.role === "student") await syncStreak();
     const open = ["signup", "login", "teacher"];
     if (!ME && !open.includes(path[0])) return welcome();
     if (!path.length) { location.replace(ME.role === "teacher" ? "#/admin" : "#/home"); return; }
